@@ -64,12 +64,12 @@
   "kb": 18
  },
  "manvantar": {
-  "file": "File:Manu and Saptarishi.jpg",
-  "desc": "https://commons.wikimedia.org/wiki/File:Manu_and_Saptarishi.jpg",
+  "file": "File:Matsya and Manu.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Matsya_and_Manu.jpg",
   "lic": "Public domain",
   "licurl": "",
   "artist": "Unknown authorUnknown author",
-  "kb": 20
+  "kb": 17
  },
  "matsya-avatar": {
   "file": "File:Matsya Avatar of Vishnu Printed by Ravi Varma Press - Vintage Poster.jpg",
@@ -176,11 +176,11 @@
   "kb": 27
  },
  "sita-haran-jatayu": {
-  "file": "File:Raja Ravi Varma, Jatayu vadha, 1906.jpg",
-  "desc": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma,_Jatayu_vadha,_1906.jpg",
-  "lic": "Public domain",
-  "licurl": "",
-  "artist": "Raja Ravi Varma",
+  "file": "File:Sita Haran, c 1720 CE, attributed to Pandit Seu, Nurpur School of Art.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Sita_Haran,_c_1720_CE,_attributed_to_Pandit_Seu,_Nurpur_School_of_Art.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "SpeakingArch",
   "kb": 20
  },
  "ram-setu-rameshwaram": {
@@ -416,20 +416,20 @@
   "kb": 42
  },
  "ujjain-simhastha-2028": {
-  "file": "File:Mahakaleshwar Temple, Ujjain.jpg",
-  "desc": "https://commons.wikimedia.org/wiki/File:Mahakaleshwar_Temple,_Ujjain.jpg",
-  "lic": "CC BY-SA 4.0",
-  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "artist": "Ashverse",
-  "kb": 28
+  "file": "File:Devotees taking holy dip for Shahi Snan during Simhastha Kumbh (2004), Ujjain on April 22, 2004.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Devotees_taking_holy_dip_for_Shahi_Snan_during_Simhastha_Kumbh_(2004),_Ujjain_on_April_22,_2004.jpg",
+  "lic": "GODL-India",
+  "licurl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+  "artist": "Government of India",
+  "kb": 41
  },
  "sankirtan": {
-  "file": "File:Chaitanya sankirtan.jpg",
-  "desc": "https://commons.wikimedia.org/wiki/File:Chaitanya_sankirtan.jpg",
+  "file": "File:Popular print, album (BM 2003,1022,0.17).jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Popular_print,_album_(BM_2003,1022,0.17).jpg",
   "lic": "Public domain",
   "licurl": "",
-  "artist": "Calcutta Art Studio",
-  "kb": 37
+  "artist": "https://www.britishmuseum.org/collection/object/A_2003-1022-0-17",
+  "kb": 33
  },
  "kalyug": {
   "file": "File:Kali.png",
@@ -440,12 +440,12 @@
   "kb": 7
  },
  "nashik-kumbh-2027": {
-  "file": "File:Trimbakeshwar Temple-Nashik-Maharashtra-1.jpg",
-  "desc": "https://commons.wikimedia.org/wiki/File:Trimbakeshwar_Temple-Nashik-Maharashtra-1.jpg",
-  "lic": "CC BY-SA 4.0",
-  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "artist": "Abhideo21",
-  "kb": 20
+  "file": "File:Nashik during 1989 Kumbh Mela.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Nashik_during_1989_Kumbh_Mela.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "AnandKatgaonkar",
+  "kb": 29
  },
  "kalki-avatar": {
   "file": "File:Kalki Avatar by Ravi Varma.jpg",
@@ -1200,12 +1200,12 @@
   "kb": 23
  },
  "kalyug-ant": {
-  "file": "File:Kalki Avatar by Ravi Varma.jpg",
-  "desc": "https://commons.wikimedia.org/wiki/File:Kalki_Avatar_by_Ravi_Varma.jpg",
+  "file": "File:Painting of Kalki, the future incarnation of Vishnu, alongside his white-stallion, Chamba School, ca.1690.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Painting_of_Kalki,_the_future_incarnation_of_Vishnu,_alongside_his_white-stallion,_Chamba_School,_ca.1690.jpg",
   "lic": "Public domain",
   "licurl": "",
-  "artist": "Raja Ravi Varma",
-  "kb": 34
+  "artist": "Unknown authorUnknown author",
+  "kb": 33
  },
  "satyug-wapsi": {
   "file": "File:Brooklyn Museum - A Vision of Vishnu (Vaikuntha Darshana).jpg",
@@ -2614,5 +2614,805 @@
   "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
   "artist": "Bernard Gagnon",
   "kb": 20
+ },
+ "gargi-yajnavalkya": {
+  "file": "File:Yajnavalkya - Special Cover released by India Post, 2018.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Yajnavalkya_-_Special_Cover_released_by_India_Post,_2018.jpg",
+  "lic": "GODL-India",
+  "licurl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+  "artist": "India Post",
+  "kb": 11
+ },
+ "udayagiri-caves-varaha": {
+  "file": "File:401 CE Udayagiri Varaha Relief annotated.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:401_CE_Udayagiri_Varaha_Relief_annotated.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Ms Sarah Welch",
+  "kb": 39
+ },
+ "totakacharya-hastamalaka": {
+  "file": "File:Painting of Adi Shankaracharya seated under a canopy holding a pennon in his left hand with his right hand in the gesture of discourse with four disciples seated on his right, Tanjore, circa 19th century.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Painting_of_Adi_Shankaracharya_seated_under_a_canopy_holding_a_pennon_in_his_left_hand_with_his_right_hand_in_the_gesture_of_discourse_with_four_disciples_seated_on_his_right,_Tanjore,_circa_19th_century.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Unknown authorUnknown author",
+  "kb": 56
+ },
+ "shankara-sarvajna-peetha": {
+  "file": "File:Sharda Peeth 4.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Sharda_Peeth_4.jpg",
+  "lic": "CC BY-SA 2.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Muhammad Adnan (madnan)",
+  "kb": 60
+ },
+ "chand-baori-abhaneri": {
+  "file": "File:Chand Baori, stepwell.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Chand_Baori,_stepwell.jpg",
+  "lic": "CC BY 2.0",
+  "licurl": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Pablo Nicolás Taibi Cicare",
+  "kb": 41
+ },
+ "sapta-puri": {
+  "file": "File:Aarti at Har ki Pauri on Explore.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Aarti_at_Har_ki_Pauri_on_Explore.jpg",
+  "lic": "CC BY 2.0",
+  "licurl": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Ramesh Lalwani",
+  "kb": 28
+ },
+ "tiruvarur-thyagaraja-temple": {
+  "file": "File:Thyagarajar temple, Tiruvarur (9).jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Thyagarajar_temple,_Tiruvarur_(9).jpg",
+  "lic": "CC BY 4.0",
+  "licurl": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Ssriram mt",
+  "kb": 24
+ },
+ "yadavaprakasha-ramanuja": {
+  "file": "File:Varadaraja Perumal Temple Kanchipuram (29).jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Varadaraja_Perumal_Temple_Kanchipuram_(29).jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Ssriram mt",
+  "kb": 17
+ },
+ "rajarani-brahmeswara-temple": {
+  "file": "File:Rajarani Temple 03.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Rajarani_Temple_03.jpg",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Bernard Gagnon",
+  "kb": 39
+ },
+ "ambarnath-shiv-mandir": {
+  "file": "File:11th century Ambernath Shiva temple ruins, Thane district, Maharashtra.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:11th_century_Ambernath_Shiva_temple_ruins,_Thane_district,_Maharashtra.jpg",
+  "lic": "CC0",
+  "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Ms Sarah Welch",
+  "kb": 49
+ },
+ "rani-ki-vav-patan": {
+  "file": "File:Rani ki vav - Patan - Gujarat - Wall Decorations.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Rani_ki_vav_-_Patan_-_Gujarat_-_Wall_Decorations.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Snehrashmi",
+  "kb": 38
+ },
+ "ramanuja-melkote": {
+  "file": "File:Melukote Yoganarasimha Temple.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Melukote_Yoganarasimha_Temple.jpg",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Sbblr0803",
+  "kb": 35
+ },
+ "ambubachi-mela": {
+  "file": "File:Ambubachi Mela at Kamakhya Temple by Vikramjit Kakati.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Ambubachi_Mela_at_Kamakhya_Temple_by_Vikramjit_Kakati.jpg",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Vikramjit Kakati",
+  "kb": 48
+ },
+ "thousand-pillar-temple": {
+  "file": "File:Thousand pillar temple Hanamkonda.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Thousand_pillar_temple_Hanamkonda.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Adbh266",
+  "kb": 26
+ },
+ "bathukamma-festival": {
+  "file": "File:Bathukamma in telangana.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Bathukamma_in_telangana.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Happie1Soul",
+  "kb": 18
+ },
+ "madhvacharya-antardhan": {
+  "file": "File:Shri Ananteshwara temple, Udupi.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Shri_Ananteshwara_temple,_Udupi.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Matrix Dharwad",
+  "kb": 19
+ },
+ "vidyapati": {
+  "file": "File:Stamp of India - 1965 - Colnect 371672 - Vidyapati Commemoration.jpeg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Stamp_of_India_-_1965_-_Colnect_371672_-_Vidyapati_Commemoration.jpeg",
+  "lic": "GODL-India",
+  "licurl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+  "artist": "Post of India",
+  "kb": 18
+ },
+ "chandidas": {
+  "file": "File:Chandidas Bhita at Nanoor 04.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Chandidas_Bhita_at_Nanoor_04.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Pinakpani",
+  "kb": 43
+ },
+ "pipa-dhanna-sain": {
+  "file": "File:Painting of Bhagat Pipa, from a folio within an illustrated manuscript of the Prem Ambodh Pothi.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Painting_of_Bhagat_Pipa,_from_a_folio_within_an_illustrated_manuscript_of_the_Prem_Ambodh_Pothi.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Unknown authorUnknown author",
+  "kb": 24
+ },
+ "arunagirinathar-thiruppugazh": {
+  "file": "File:Stamp of India - 1975 - Colnect 372804 - 600th Birth Anniv of Saint Arunagirinathar.jpeg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Stamp_of_India_-_1975_-_Colnect_372804_-_600th_Birth_Anniv_of_Saint_Arunagirinathar.jpeg",
+  "lic": "GODL-India",
+  "licurl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+  "artist": "Post of India",
+  "kb": 14
+ },
+ "ezhuthachan-adhyatma-ramayanam": {
+  "file": "File:Thunchan Parambu, Tirur vr13062k26 (15).jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Thunchan_Parambu,_Tirur_vr13062k26_(15).jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Vinayaraj",
+  "kb": 49
+ },
+ "ekambareswarar-varadaraja-kanchipuram": {
+  "file": "File:Ekambareswarar Temple at night in Kanchipuram 01.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Ekambareswarar_Temple_at_night_in_Kanchipuram_01.jpg",
+  "lic": "CC BY 4.0",
+  "licurl": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Pinakpani",
+  "kb": 12
+ },
+ "nityananda-advaita-acharya": {
+  "file": "File:Śrīnityānandamahāprabhū, one of Caitainya’s companions, Bhaktamal illustration, Bundelkhand, circa late 18th century (cropped).jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:%C5%9Ar%C4%ABnity%C4%81nandamah%C4%81prabh%C5%AB,_one_of_Caitainya%E2%80%99s_companions,_Bhaktamal_illustration,_Bundelkhand,_circa_late_18th_century_(cropped).jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Unknown authorUnknown author",
+  "kb": 23
+ },
+ "chaitanya-vrindavan": {
+  "file": "File:Radha Kund and Shyam Kund.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Radha_Kund_and_Shyam_Kund.jpg",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Aliva Sahoo",
+  "kb": 25
+ },
+ "vallabhacharya-jalsamadhi": {
+  "file": "File:Painting of Vallabhacharya and Vitthalnath of the Vallabha Sampraday and disciples, circa mid-18th century.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Painting_of_Vallabhacharya_and_Vitthalnath_of_the_Vallabha_Sampraday_and_disciples,_circa_mid-18th_century.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Unknown authorUnknown author",
+  "kb": 47
+ },
+ "chaitanya-antardhan-puri": {
+  "file": "File:Tota Gopinath Temple, Chatak Parbat in Puri 04.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Tota_Gopinath_Temple,_Chatak_Parbat_in_Puri_04.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Pinakpani",
+  "kb": 38
+ },
+ "setu-ganga-yatra-kashi-rameshwaram": {
+  "file": "File:Dhanushkodi Beach 2a.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Dhanushkodi_Beach_2a.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Rangan Datta Wiki",
+  "kb": 25
+ },
+ "madan-mohan-temple-vrindavan": {
+  "file": "File:MadanMohanmandir.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:MadanMohanmandir.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "GourangaUK at English Wikipedia",
+  "kb": 31
+ },
+ "bishnupur-terracotta-temples": {
+  "file": "File:Terracotta finesse of Shyam Rai Temple, Bishnupur.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Terracotta_finesse_of_Shyam_Rai_Temple,_Bishnupur.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Bhaskar Ghosh",
+  "kb": 60
+ },
+ "mysore-dasara": {
+  "file": "File:Mysore Palace Dussehra Illumination.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Mysore_Palace_Dussehra_Illumination.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "V N GUPTA",
+  "kb": 18
+ },
+ "jagdish-temple-udaipur": {
+  "file": "File:Jagdish Temple Udaipur.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Jagdish_Temple_Udaipur.jpg",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Ingo Mehling",
+  "kb": 25
+ },
+ "sivasagar-sivadol": {
+  "file": "File:Shiva Dol, 18th Century Brick Hindu Temple, Sivasagar, Assam.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Shiva_Dol,_18th_Century_Brick_Hindu_Temple,_Sivasagar,_Assam.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Shrikant Bansod",
+  "kb": 24
+ },
+ "sadasiva-brahmendra": {
+  "file": "File:Sadasiva Brahmendra samathi - சதாசிவ பிரம்மேந்திரர் சமாதி.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Sadasiva_Brahmendra_samathi_-_%E0%AE%9A%E0%AE%A4%E0%AE%BE%E0%AE%9A%E0%AE%BF%E0%AE%B5_%E0%AE%AA%E0%AE%BF%E0%AE%B0%E0%AE%AE%E0%AF%8D%E0%AE%AE%E0%AF%87%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AE%B0%E0%AF%8D_%E0%AE%9A%E0%AE%AE%E0%AE%BE%E0%AE%A4%E0%AE%BF.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Jagadeeswarann99",
+  "kb": 27
+ },
+ "guru-ghasidas": {
+  "file": "File:Guru Ghasidas 1987 stamp of India.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Guru_Ghasidas_1987_stamp_of_India.jpg",
+  "lic": "GODL-India",
+  "licurl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+  "artist": "India Post, Government of India",
+  "kb": 29
+ },
+ "thrissur-pooram": {
+  "file": "File:Elephants at Thrissur Pooram.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Elephants_at_Thrissur_Pooram.jpg",
+  "lic": "CC0",
+  "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Fenomenon123",
+  "kb": 26
+ },
+ "bonalu-festival": {
+  "file": "File:Telangana Bonalu.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Telangana_Bonalu.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Sarvendhri",
+  "kb": 33
+ },
+ "trailanga-swami": {
+  "file": "File:Trailanga Swami.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Trailanga_Swami.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Unknown authorUnknown author",
+  "kb": 17
+ },
+ "bhaktivinoda-thakur": {
+  "file": "File:Bhaktivinoda Thakura.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Bhaktivinoda_Thakura.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Unknown",
+  "kb": 12
+ },
+ "narayana-guru-aruvippuram": {
+  "file": "File:Narayana Guru.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Narayana_Guru.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Unknown authorUnknown author",
+  "kb": 6
+ },
+ "vivekananda-kanyakumari-rock": {
+  "file": "File:Vivekananda Rock Memorial, Kanyakumari, India 2.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Vivekananda_Rock_Memorial,_Kanyakumari,_India_2.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Mr. Debapriya Hore",
+  "kb": 10
+ },
+ "kanchi-paramacharya": {
+  "file": "File:Jagadguru Shri Chandrasekharendra Saraswati Mahaswamy.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Jagadguru_Shri_Chandrasekharendra_Saraswati_Mahaswamy.jpg",
+  "lic": "CC0",
+  "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Harikesavan Dheenadhayalan",
+  "kb": 17
+ },
+ "attukal-pongala": {
+  "file": "File:Attukal Temple pongala Festival Tvm Kerala India (54952).jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Attukal_Temple_pongala_Festival_Tvm_Kerala_India_(54952).jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Sujithshivam511",
+  "kb": 51
+ },
+ "nabakalebara-puri": {
+  "file": "File:Nabakalebara Puri 2015.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Nabakalebara_Puri_2015.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Aditya Mahar",
+  "kb": 26
+ },
+ "adiyogi-coimbatore": {
+  "file": "File:ADIYOGI Statue, Coimbatore.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:ADIYOGI_Statue,_Coimbatore.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Lokeswaran Kaliyappan",
+  "kb": 4
+ },
+ "kashi-vishwanath-dham-corridor": {
+  "file": "File:Kashi Vishwanath Corridor Gate.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Kashi_Vishwanath_Corridor_Gate.jpg",
+  "lic": "CC0",
+  "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "RishabhSinghIND",
+  "kb": 17
+ },
+ "statue-of-equality-ramanuja": {
+  "file": "File:Statue of Equality, Telangana, Hyderabad 3.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Statue_of_Equality,_Telangana,_Hyderabad_3.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Yakshitha",
+  "kb": 18
+ },
+ "mahakal-lok-ujjain": {
+  "file": "File:Mahakal Lok ujjain 2.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Mahakal_Lok_ujjain_2.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Krishnakant",
+  "kb": 26
+ },
+ "shumbha-nishumbha-vadh": {
+  "file": "File:Kali Attacking Nisumbha, c. 1740.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Kali_Attacking_Nisumbha,_c._1740.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Unknown artistUnknown artist",
+  "kb": 32
+ },
+ "maharaas": {
+  "file": "File:Anonymous - The Rasa Mandala Dance of Krishna and the Gopis, an illustration from book 10 of a Bhagavata Purana serie - 2001.138.36 - Yale University Art Gallery.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Anonymous_-_The_Rasa_Mandala_Dance_of_Krishna_and_the_Gopis,_an_illustration_from_book_10_of_a_Bhagavata_Purana_serie_-_2001.138.36_-_Yale_University_Art_Gallery.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "anonymous",
+  "kb": 34
+ },
+ "samaveda": {
+  "file": "File:1672 CE manuscript copy, 10th century BCE Samaveda Kauthuma Samhita Veyagana, Schoyen Collection Norway.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:1672_CE_manuscript_copy,_10th_century_BCE_Samaveda_Kauthuma_Samhita_Veyagana,_Schoyen_Collection_Norway.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Ms Sarah Welch",
+  "kb": 37
+ },
+ "yajurveda": {
+  "file": "File:Taittiriya Samhita Vedas, Devanagari script, Sanskrit pliv.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Taittiriya_Samhita_Vedas,_Devanagari_script,_Sanskrit_pliv.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Ms Sarah Welch",
+  "kb": 47
+ },
+ "atharvaveda": {
+  "file": "File:Prashna Upanishad sample manuscript page, Sanskrit, Devanagari script.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Prashna_Upanishad_sample_manuscript_page,_Sanskrit,_Devanagari_script.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Ms Sarah Welch",
+  "kb": 40
+ },
+ "chandogya-upanishad-tat-tvam-asi": {
+  "file": "File:Chandogya Upanishad verses 1.1.1-1.1.9, Samaveda, Sanskrit, Devanagari script, 1849 CE manuscript.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Chandogya_Upanishad_verses_1.1.1-1.1.9,_Samaveda,_Sanskrit,_Devanagari_script,_1849_CE_manuscript.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Ms Sarah Welch",
+  "kb": 33
+ },
+ "taittiriya-upanishad": {
+  "file": "File:1836 CE July purchase, Taittiriya Upanishad bhasya, Adi Shankara, Whish manuscript collection, Kahle-Austin Foundation, Sanskrit, Grantha script.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:1836_CE_July_purchase,_Taittiriya_Upanishad_bhasya,_Adi_Shankara,_Whish_manuscript_collection,_Kahle-Austin_Foundation,_Sanskrit,_Grantha_script.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Ms Sarah Welch",
+  "kb": 7
+ },
+ "isha-upanishad": {
+  "file": "File:Isha Upanishad Verses 1 to 3, Shukla Yajurveda, Sanskrit, Devanagari.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Isha_Upanishad_Verses_1_to_3,_Shukla_Yajurveda,_Sanskrit,_Devanagari.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Ms Sarah Welch",
+  "kb": 48
+ },
+ "mundaka-upanishad-satyameva-jayate": {
+  "file": "File:Indian national emblem.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Indian_national_emblem.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Roshni chaubey J",
+  "kb": 18
+ },
+ "brahma-sutra-badarayana": {
+  "file": "File:The sage Vyasa with disciples observes his son Sukya approaching them like a ball of fire.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:The_sage_Vyasa_with_disciples_observes_his_son_Sukya_approaching_them_like_a_ball_of_fire.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Banwari (artist)",
+  "kb": 20
+ },
+ "mandukya-upanishad": {
+  "file": "File:ॐ Om.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E0%A5%90_Om.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Gaurav Dhwaj Khadka",
+  "kb": 4
+ },
+ "gudi-padwa-ugadi": {
+  "file": "File:A new year procession on Gudi Padwa festival, Dombivli Maharashtra.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:A_new_year_procession_on_Gudi_Padwa_festival,_Dombivli_Maharashtra.jpg",
+  "lic": "CC BY 2.0",
+  "licurl": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Abhijit Tembhekar from Pune, INDIA",
+  "kb": 40
+ },
+ "vishnu-purana": {
+  "file": "File:Vishnu and Lakshmi on Shesha in the milky ocean.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Vishnu_and_Lakshmi_on_Shesha_in_the_milky_ocean.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Ian Pereira",
+  "kb": 32
+ },
+ "basant-panchami-saraswati-puja": {
+  "file": "File:Goddess Saraswati by Raja Ravi Varma, 1896.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Goddess_Saraswati_by_Raja_Ravi_Varma,_1896.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Raja Ravi Varma",
+  "kb": 27
+ },
+ "durga-saptashati-devi-mahatmya": {
+  "file": "File:Devi slaying an asura, Devi Mahatamya, 1600-1700, West Bengal, Ashmolean Museum.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Devi_slaying_an_asura,_Devi_Mahatamya,_1600-1700,_West_Bengal,_Ashmolean_Museum.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "SpeakingArch",
+  "kb": 23
+ },
+ "guru-purnima": {
+  "file": "File:Guru Purnima celebration.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Guru_Purnima_celebration.jpg",
+  "lic": "CC0",
+  "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Neehar Haldar",
+  "kb": 31
+ },
+ "deepawali-diwali": {
+  "file": "File:Diwali lamps in India 09.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Diwali_lamps_in_India_09.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Pinakpani",
+  "kb": 11
+ },
+ "holi-holika-dahan": {
+  "file": "File:Lathmar Holi at Barsana.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Lathmar_Holi_at_Barsana.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Mondalsaibal",
+  "kb": 70
+ },
+ "matsyendranath": {
+  "file": "File:Rato Machhindranath Temple, Patan.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Rato_Machhindranath_Temple,_Patan.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Sanjib Chaudhary",
+  "kb": 39
+ },
+ "teli-ka-mandir-gwalior": {
+  "file": "File:Teli Ka Mandir, Gwalior Fort.JPG",
+  "desc": "https://commons.wikimedia.org/wiki/File:Teli_Ka_Mandir,_Gwalior_Fort.JPG",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Sanchari5491",
+  "kb": 21
+ },
+ "masroor-rock-cut-temple": {
+  "file": "File:Full view of Masroor temple.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Full_view_of_Masroor_temple.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Dhruvaeng",
+  "kb": 33
+ },
+ "bhagavata-purana": {
+  "file": "File:Bhagavata Purana (Ancient Stories of the Lord) Manuscript LACMA M.88.134.4 (1 of 2).jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Bhagavata_Purana_(Ancient_Stories_of_the_Lord)_Manuscript_LACMA_M.88.134.4_(1_of_2).jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Image: http://collections.lacma.org/sites/default/files/remote_images/piction/ma-31973398-O3.jpg\nGallery: http://collect",
+  "kb": 11
+ },
+ "chausath-yogini-bhedaghat": {
+  "file": "File:Chausath Yogini temple Bhedaghat.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Chausath_Yogini_temple_Bhedaghat.jpg",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Dinesh Sharma",
+  "kb": 33
+ },
+ "raksha-bandhan-rakhi": {
+  "file": "File:Rakhi on hand 01.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Rakhi_on_hand_01.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Suyash.dwivedi",
+  "kb": 21
+ },
+ "periya-puranam-sekkizhar": {
+  "file": "File:Sekkizhar.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Sekkizhar.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Fxpremji",
+  "kb": 21
+ },
+ "potana-bhagavatam": {
+  "file": "File:Portrait of Pothana.JPG",
+  "desc": "https://commons.wikimedia.org/wiki/File:Portrait_of_Pothana.JPG",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "రహ్మానుద్దీన్",
+  "kb": 15
+ },
+ "vyasatirtha-vyasaraja": {
+  "file": "File:Vyasatheertha story.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Vyasatheertha_story.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Annie Gracy",
+  "kb": 18
+ },
+ "appayya-dikshita": {
+  "file": "File:Appayya Dikshitar samadhi.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Appayya_Dikshitar_samadhi.jpg",
+  "lic": "CC BY 3.0",
+  "licurl": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Vivek7de",
+  "kb": 24
+ },
+ "madhusudana-saraswati": {
+  "file": "File:Bhagavad Gita Gudartha Deepika, Madhusudana Saraswati, 2.56–57, Sanskrit, Devanagari.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Bhagavad_Gita_Gudartha_Deepika,_Madhusudana_Saraswati,_2.56%E2%80%9357,_Sanskrit,_Devanagari.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Ms Sarah Welch",
+  "kb": 88
+ },
+ "govardhan-parikrama": {
+  "file": "File:Govardhan hill, Govardhan.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Govardhan_hill,_Govardhan.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Ekabhishek",
+  "kb": 52
+ },
+ "kullu-dussehra": {
+  "file": "File:Kullu Dussehra - main procession.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Kullu_Dussehra_-_main_procession.jpg",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Kondephy",
+  "kb": 42
+ },
+ "pandharpur-wari": {
+  "file": "File:Pilgrims in Wari.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Pilgrims_in_Wari.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Nikhilkelkar",
+  "kb": 38
+ },
+ "gangaur-festival": {
+  "file": "File:20120326 Mewar Gangaur Festival Udaipur India.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:20120326_Mewar_Gangaur_Festival_Udaipur_India.jpg",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Ggia",
+  "kb": 30
+ },
+ "syama-sastri": {
+  "file": "File:Shyama Shastri 1985 stamp of India.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Shyama_Shastri_1985_stamp_of_India.jpg",
+  "lic": "GODL-India",
+  "licurl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+  "artist": "India Post, Government of India",
+  "kb": 17
+ },
+ "swathi-thirunal": {
+  "file": "File:SREE PADMANABHADASA SWATHI THIRUNAL.JPG",
+  "desc": "https://commons.wikimedia.org/wiki/File:SREE_PADMANABHADASA_SWATHI_THIRUNAL.JPG",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Unknown\n\n(Life time: December 27, 1846)",
+  "kb": 21
+ },
+ "ramnagar-ramlila": {
+  "file": "File:Ram Leela Mela As Performed before at Ram Nugur before the Raja of Benares by James Prinsep 1834.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Ram_Leela_Mela_As_Performed_before_at_Ram_Nugur_before_the_Raja_of_Benares_by_James_Prinsep_1834.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "James Prinsep (1799-1840)",
+  "kb": 26
+ },
+ "totapuri-ramakrishna": {
+  "file": "File:Dakshineswar Kali Temple, Dakshineswar, North 24 Parganas district, India.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Dakshineswar_Kali_Temple,_Dakshineswar,_North_24_Parganas_district,_India.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Ravi Dwivedi",
+  "kb": 46
+ },
+ "vallalar-vadalur": {
+  "file": "File:Vadalur Sathya Gnana Sabai.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Vadalur_Sathya_Gnana_Sabai.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "S.Vaishnavi Jyothi",
+  "kb": 14
+ },
+ "ganeshotsav-tilak": {
+  "file": "File:Ganesh idol in Dagdusheth Halwai Ganapati Temple, Pune.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Ganesh_idol_in_Dagdusheth_Halwai_Ganapati_Temple,_Pune.jpg",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Siddheshnampurkar",
+  "kb": 59
+ },
+ "dev-deepawali-varanasi": {
+  "file": "File:Dev Deepawali Celebration at Lali Ghat 35.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Dev_Deepawali_Celebration_at_Lali_Ghat_35.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Goutam1962",
+  "kb": 15
+ },
+ "padmanabhaswamy-temple-vaults": {
+  "file": "File:Padmanabhaswamy Temple Gopuram.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Padmanabhaswamy_Temple_Gopuram.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Shishirdasika",
+  "kb": 24
+ },
+ "kedarnath-bhim-shila": {
+  "file": "File:Bhim shila, Kedarnath temple, Uttrakhand.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Bhim_shila,_Kedarnath_temple,_Uttrakhand.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Rohit Sharma",
+  "kb": 53
+ },
+ "durga-puja-kolkata": {
+  "file": "File:Making of Durga idol in Kumartuli 02.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Making_of_Durga_idol_in_Kumartuli_02.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Pinakpani",
+  "kb": 21
+ },
+ "yadadri-temple": {
+  "file": "File:Yadagirigutta temple main Gopuram.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Yadagirigutta_temple_main_Gopuram.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Adityamadhav83",
+  "kb": 19
+ },
+ "pavagadh-kalika-mata-flag": {
+  "file": "File:Kalika-mata-temple.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Kalika-mata-temple.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Abhishek199892",
+  "kb": 26
+ },
+ "statue-of-oneness-omkareshwar": {
+  "file": "File:Gufa temple Omkareshwar, Govinda Bhagavatpada Adi Shankara, Madhya Pradesh 08.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Gufa_temple_Omkareshwar,_Govinda_Bhagavatpada_Adi_Shankara,_Madhya_Pradesh_08.jpg",
+  "lic": "CC0",
+  "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Ms Sarah Welch",
+  "kb": 42
+ },
+ "garba-navratri-gujarat": {
+  "file": "File:Navratri garba at Ambaji temple.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Navratri_garba_at_Ambaji_temple.jpg",
+  "lic": "CC BY 2.0",
+  "licurl": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "anurag agnihotri",
+  "kb": 21
+ },
+ "puri-srimandir-parikrama": {
+  "file": "File:SinhaDwara Puri Jagannath Temple.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:SinhaDwara_Puri_Jagannath_Temple.jpg",
+  "lic": "CC BY 4.0",
+  "licurl": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Government of Odisha",
+  "kb": 33
+ },
+ "ram-mandir-dhwajarohan": {
+  "file": "File:Ram Mandir Flag.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Ram_Mandir_Flag.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "ParvJain1008",
+  "kb": 9
+ },
+ "shankara-kumarila-prayag": {
+  "file": "File:Triveni Sangam in Prayagraj.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Triveni_Sangam_in_Prayagraj.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Imakanksha",
+  "kb": 10
+ },
+ "ramanuja-paramapadam-srirangam": {
+  "file": "File:India Tamil Nadu 15th C - Ramanuja the philosopher of Shri Vaishnava cult - bronze IMG 9572 Museum of Asian Civilisation.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:India_Tamil_Nadu_15th_C_-_Ramanuja_the_philosopher_of_Shri_Vaishnava_cult_-_bronze_IMG_9572_Museum_of_Asian_Civilisation.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Bjoertvedt",
+  "kb": 7
+ },
+ "sarvabhauma-chaitanya-puri": {
+  "file": "File:Chaitanya-Mahabrabhu-at-Jagannath.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Chaitanya-Mahabrabhu-at-Jagannath.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Self",
+  "kb": 6
+ },
+ "satyakama-jabala": {
+  "file": "File:Chandogya Upanishad sample iii, Samaveda, Sanskrit, Devanagari script, 1865 CE manuscript.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Chandogya_Upanishad_sample_iii,_Samaveda,_Sanskrit,_Devanagari_script,_1865_CE_manuscript.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Ms Sarah Welch",
+  "kb": 34
  }
 }
