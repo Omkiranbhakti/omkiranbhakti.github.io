@@ -1,2 +1,2 @@
-build
-# batch-06 swap 5
+cand
+# batch-07: 50 new cards + 6 duplicate-image fixes

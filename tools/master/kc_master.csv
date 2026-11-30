@@ -112,7 +112,7 @@ okb-041,OKB,live,1,m,OKB addition,Kurukshetra,-3137.92,,Bhishma teaches the Vish
 03-87,TRY,pending,1,-,"Arts, sciences & letters",North India,-800,c. 800 BCE,Āyurveda's roots in the Atharvaveda,,8,,,स्रोत Tryambak में,
 03-121,TRY,pending,1,t,Temples & tīrthas,Sarasvatī,-800,c. 800 BCE,Sarasvatī sattras along the sacred river,,8,,,स्रोत Tryambak में,
 03-35,TRY,pending,1,-,Scriptures & texts,Videha,-700,c. 700 BCE,Bṛhadāraṇyaka Upaniṣad and Yājñavalkya's teaching,,7,,,स्रोत Tryambak में,
-03-36,TRY,pending,1,s,"Ācāryas, saints & seers",Mithilā,-700,c. 700 BCE,Gārgī questions Yājñavalkya,,7,,,स्रोत Tryambak में,
+03-36,TRY,live,1,s,"Ācāryas, saints & seers",Mithilā,-700,c. 700 BCE,Gārgī questions Yājñavalkya,गार्गी और याज्ञवल्क्य का शास्त्रार्थ,7,gargi-yajnavalkya,नहीं,स्रोत Tryambak में,match 8.00; live: Gargi Questions Yajnavalkya
 03-37,TRY,live,1,s,"Ācāryas, saints & seers",Videha,-700,c. 700 BCE,Yājñavalkya and Maitreyī on the Self,याज्ञवल्क्य-मैत्रेयी संवाद,7,yajnavalkya-maitreyi,हाँ,स्रोत Tryambak में,match 8.00; live: Yajnavalkya and Maitreyi
 03-38,TRY,pending,1,-,Scriptures & texts,Kuru–Pāñcāla,-700,c. 700 BCE,Chāndogya Upaniṣad and tat tvam asi,,8,,,स्रोत Tryambak में,
 03-40,TRY,pending,1,s,"Ācāryas, saints & seers",Kuru–Pāñcāla,-700,c. 700 BCE,Satyakāma Jābāla admitted as student,,8,,,स्रोत Tryambak में,
@@ -171,15 +171,15 @@ okb-041,OKB,live,1,m,OKB addition,Kurukshetra,-3137.92,,Bhishma teaches the Vish
 20-1,TRY,live,1,t,Temples & tīrthas,Bhāratavarṣa,400,c. 400 CE,Mahāśivarātri and Ekādaśī vratas,महाशिवरात्रि और एकादशी व्रत,9,shivratri-ekadashi-vrat,हाँ,स्रोत Tryambak में,match 8.00; live: Mahashivaratri and Ekadashi Vows
 06-60,TRY,pending,1,t,Temples & tīrthas,North India,400,c. 400 CE,Gaṅgā and Yamunā at temple doors,,8,,,स्रोत Tryambak में,
 20-4,TRY,live,1,u,Temples & tīrthas,Pan-India,400,c. 400 CE,Ratha-yātrā festivals,रथ यात्रा,8,rath-yatra,हाँ,स्रोत Tryambak में,match 8.00; live: Ratha Yatra
-06-8,TRY,pending,1,t,Temples & tīrthas,Vidiśā,401,401 CE,Udayagiri caves,,8,,,स्रोत Tryambak में,
+06-8,TRY,live,1,t,Temples & tīrthas,Vidiśā,401,401 CE,Udayagiri caves,उदयगिरि की गुफाएँ और वराह,8,udayagiri-caves-varaha,नहीं,स्रोत Tryambak में,match 8.00; live: Udayagiri Caves and the Varaha
 06-25,TRY,pending,1,t,Temples & tīrthas,Central India,415,c. 415 CE,Temple 17 at Sāñcī and Tigawa,,9,,,स्रोत Tryambak में,
 17-5,TRY,pending,1,t,Temples & tīrthas,Uttar Pradesh,415,415 CE,Gupta temple inscriptions at Bilsad and Gadhwa,,8,,,स्रोत Tryambak में,
 06-24,TRY,pending,1,t,Temples & tīrthas,Daśapura,436,436 CE,Mandasor silk-weavers' Sun temple,,8,,,स्रोत Tryambak में,
 06-27,TRY,pending,1,t,Temples & tīrthas,Vidarbha,450,c. 450 CE,Rāmṭek temples,,8,,,स्रोत Tryambak में,
 20-23,TRY,pending,1,t,Temples & tīrthas,Kathmandu valley,464,464 CE,Mānadeva's Cāṅgu Nārāyaṇa pillar,,6,,,स्रोत Tryambak में,
 06-32,TRY,pending,1,t,Temples & tīrthas,Eraṇ,484,484 CE,Budhagupta's Eraṇ pillar,,9,,,स्रोत Tryambak में,
-06-61,TRY,live,1,s,"Ācāryas, saints & seers",Tamil Nadu,500,c. 500 CE,"Kāraikkāl Ammaiyār, Śaiva poet-saint",कारैक्काल अम्मैयार,9,karaikkal-ammaiyar,नहीं,स्रोत Tryambak में,match 8.00; live: Karaikkal Ammaiyar
-06-33,TRY,live,1,t,Temples & tīrthas,Bundelkhand,500,c. 500 CE,"Daśāvatāra temple, Deogarh",देवगढ़ का दशावतार मंदिर,9,deogarh-dashavatara-temple,नहीं,स्रोत Tryambak में,"match 8.00; live: Dashavatara Temple, Deogarh"
+06-61,TRY,live,1,s,"Ācāryas, saints & seers",Tamil Nadu,500,c. 500 CE,"Kāraikkāl Ammaiyār, Śaiva poet-saint",कारैक्काल अम्मैयार,9,karaikkal-ammaiyar,हाँ,स्रोत Tryambak में,match 8.00; live: Karaikkal Ammaiyar
+06-33,TRY,live,1,t,Temples & tīrthas,Bundelkhand,500,c. 500 CE,"Daśāvatāra temple, Deogarh",देवगढ़ का दशावतार मंदिर,9,deogarh-dashavatara-temple,हाँ,स्रोत Tryambak में,"match 8.00; live: Dashavatara Temple, Deogarh"
 06-34,TRY,pending,1,t,Temples & tīrthas,Kanpur region,500,c. 500 CE,Bhitargaon brick temple,,9,,,स्रोत Tryambak में,
 06-35,TRY,pending,1,t,Temples & tīrthas,Bundelkhand,500,c. 500 CE,Nachna and Bhumara Śiva temples,,9,,,स्रोत Tryambak में,
 06-80,TRY,live,1,t,Temples & tīrthas,Mumbai harbour,500,c. 500 CE,Elephanta's Great Cave begun,एलीफेंटा की गुफाएँ और सदाशिव,7,elephanta-caves,हाँ,स्रोत Tryambak में,match 1.26; live: Elephanta Caves and Sadashiva
@@ -190,10 +190,10 @@ na-24,TRY,pending,1,t,Temples & tīrthas,Tezpur,500,c. 500 CE,Dah Parvatiya door
 07-0,TRY,live,1,t,Temples & tīrthas,Karnataka,550,c. 550 CE,Bādāmi cave temples,बादामी की विष्णु गुफा,7,badami-cave-temples,हाँ,स्रोत Tryambak में,match 1.11; live: Vishnu Cave of Badami
 17-9,TRY,pending,1,t,Temples & tīrthas,Karnataka,550,c. 550 CE,"Rāvaṇa Phaḍi, Aihoḷe",,6,,,स्रोत Tryambak में,
 17-10,TRY,pending,1,t,Temples & tīrthas,Karnataka,578,578 CE,Maṅgaleśa's Vaiṣṇava cave,,8,,,स्रोत Tryambak में,
-17-4,TRY,live,1,t,Temples & tīrthas,Bihar,600,c. 600 CE,Muṇḍeśvarī temple,मुंडेश्वरी मंदिर,7,mundeshwari-temple,नहीं,स्रोत Tryambak में,match 8.00; live: Mundeshwari Temple
+17-4,TRY,live,1,t,Temples & tīrthas,Bihar,600,c. 600 CE,Muṇḍeśvarī temple,मुंडेश्वरी मंदिर,7,mundeshwari-temple,हाँ,स्रोत Tryambak में,match 8.00; live: Mundeshwari Temple
 16-15,TRY,pending,1,-,Scriptures & texts,Kashmir,600,c. 600 CE,Viṣṇudharmottara Purāṇa and the Citrasūtra,,6,,,स्रोत Tryambak में,
 06-57,TRY,pending,1,-,Scriptures & texts,North India,600,c. 600 CE,Skanda Purāṇa (early recension),,5,,,स्रोत Tryambak में,
-06-62,TRY,live,1,s,"Ācāryas, saints & seers",Tamil Nadu,600,c. 600 CE,First three Āḻvārs,पहले तीन आळवार — तिरुक्कोवलूर का दीप,5,mudhal-alvars,नहीं,स्रोत Tryambak में,match 8.00; live: The First Three Alvars at Tirukkovalur
+06-62,TRY,live,1,s,"Ācāryas, saints & seers",Tamil Nadu,600,c. 600 CE,First three Āḻvārs,पहले तीन आळवार — तिरुक्कोवलूर का दीप,5,mudhal-alvars,हाँ,स्रोत Tryambak में,match 8.00; live: The First Three Alvars at Tirukkovalur
 07-4,TRY,live,1,s,"Ācāryas, saints & seers",Tamil Nadu,600,c. 600 CE,Appar (Tirunāvukkarasar),अप्पर — तिरुनावुक्करसर,8,appar-tirunavukkarasar,हाँ,स्रोत Tryambak में,match 8.00; live: Appar (Tirunavukkarasar)
 16-18,TRY,pending,1,-,Scriptures & texts,Pan-India,600,c. 600 CE,The Īśvara Gītā and later Gītās,,7,,,स्रोत Tryambak में,
 17-11,TRY,pending,1,t,Temples & tīrthas,Tamil Nadu,600,c. 600 CE,Maṇḍagappaṭṭu cave temple of Mahendravarman,,7,,,स्रोत Tryambak में,
@@ -204,18 +204,18 @@ na-24,TRY,pending,1,t,Temples & tīrthas,Tezpur,500,c. 500 CE,Dah Parvatiya door
 07-17,TRY,pending,1,t,Temples & tīrthas,Tamil Nadu,650,c. 650 CE,Māmallapuram rock-cut monuments,,7,,,स्रोत Tryambak में,
 07-21,TRY,pending,1,s,"Ācāryas, saints & seers",Mithilā / Māhiṣmatī,650,c. 650 CE,Maṇḍana Miśra,,5,,,स्रोत Tryambak में,
 07-24,TRY,pending,1,t,Temples & tīrthas,Chhattisgarh,650,c. 650 CE,"Lakṣmaṇa temple, Sirpur",,5,,,स्रोत Tryambak में,
-07-25,TRY,live,1,t,Temples & tīrthas,Karnataka,650,c. 650 CE,Aihoḷe temples of the early Cālukyas,ऐहोळे — मंदिर स्थापत्य का पालना,7,aihole-temples,नहीं,स्रोत Tryambak में,"match 8.00; live: Aihole, Cradle of Temple Architecture"
+07-25,TRY,live,1,t,Temples & tīrthas,Karnataka,650,c. 650 CE,Aihoḷe temples of the early Cālukyas,ऐहोळे — मंदिर स्थापत्य का पालना,7,aihole-temples,हाँ,स्रोत Tryambak में,"match 8.00; live: Aihole, Cradle of Temple Architecture"
 17-14,TRY,live,1,t,Temples & tīrthas,Tirumala,650,c. 650 CE,Tirumala Veṅkaṭeśvara in early sources,तिरुमला के श्री वेंकटेश्वर,7,tirupati-balaji,हाँ,स्रोत Tryambak में,match 1.02; live: Shri Venkateswara of Tirumala
 17-15,TRY,pending,1,t,Temples & tīrthas,Telangana,650,c. 650 CE,Ālampur Navabrahmā temples,,7,,,स्रोत Tryambak में,
-na-22,TRY,live,1,t,Temples & tīrthas,Choa Saidanshah,650,c. 650 CE,"Katas Raj, Śiva's tears and the Yakṣa Praśna",कटासराज — शिव के आँसुओं का सरोवर,8,katas-raj,नहीं,स्रोत Tryambak में,"match 8.00; live: Katas Raj, Pool of Shiva's Tears"
+na-22,TRY,live,1,t,Temples & tīrthas,Choa Saidanshah,650,c. 650 CE,"Katas Raj, Śiva's tears and the Yakṣa Praśna",कटासराज — शिव के आँसुओं का सरोवर,8,katas-raj,हाँ,स्रोत Tryambak में,"match 8.00; live: Katas Raj, Pool of Shiva's Tears"
 17-16,TRY,pending,1,t,Temples & tīrthas,Karnataka,675,c. 675 CE,Mahākūṭa temple group near Bādāmi,,7,,,स्रोत Tryambak में,
-07-31,TRY,live,1,s,"Ācāryas, saints & seers",Tamil Nadu,680,c. 680 CE,Sundarar and the Tiruttoṇṭattokai,सुंदरर और तिरुत्तोंडत्तोगै,8,sundarar-tiruttondattogai,नहीं,स्रोत Tryambak में,match 8.00; live: Sundarar and the Tiruttondattogai
+07-31,TRY,live,1,s,"Ācāryas, saints & seers",Tamil Nadu,680,c. 680 CE,Sundarar and the Tiruttoṇṭattokai,सुंदरर और तिरुत्तोंडत्तोगै,8,sundarar-tiruttondattogai,हाँ,स्रोत Tryambak में,match 8.00; live: Sundarar and the Tiruttondattogai
 07-32,TRY,live,1,t,Temples & tīrthas,Kāñcīpuram,700,c. 700 CE,Rājasiṃha Pallava builds the Kailāsanātha,कांची का कैलाशनाथर मंदिर,8,kailasanathar-kanchi,हाँ,स्रोत Tryambak में,"match 8.00; live: Kailasanathar Temple, Kanchi"
 07-34,TRY,pending,1,s,"Ācāryas, saints & seers",Tamil Nadu,700,c. 700 CE,The Āḻvārs and the Divya Prabandham,,7,,,स्रोत Tryambak में,
-17-18,TRY,live,1,t,Temples & tīrthas,Karnataka,700,c. 700 CE,Paṭṭadakal temples of the Cālukyas,पट्टदकल के चालुक्य मंदिर,5,pattadakal-temples,नहीं,स्रोत Tryambak में,match 8.00; live: Chalukya Temples of Pattadakal
+17-18,TRY,live,1,t,Temples & tīrthas,Karnataka,700,c. 700 CE,Paṭṭadakal temples of the Cālukyas,पट्टदकल के चालुक्य मंदिर,5,pattadakal-temples,हाँ,स्रोत Tryambak में,match 8.00; live: Chalukya Temples of Pattadakal
 17-20,TRY,pending,1,t,Temples & tīrthas,Himachal Pradesh,700,c. 700 CE,Māsrūr rock-cut temples,,7,,,स्रोत Tryambak में,
 18-39,TRY,pending,1,t,Temples & tīrthas,Tamil Nadu,700,c. 700 CE,Kaḻugumalai Veṭṭuvāṉ Kōyil,,7,,,स्रोत Tryambak में,
-20-5,TRY,live,1,u,Temples & tīrthas,Kerala,700,c. 700 CE,Oṇam in Tamil and Kerala sources,ओणम,8,onam-mahabali,नहीं,स्रोत Tryambak में,match 8.00; live: Onam
+20-5,TRY,live,1,u,Temples & tīrthas,Kerala,700,c. 700 CE,Oṇam in Tamil and Kerala sources,ओणम,8,onam-mahabali,हाँ,स्रोत Tryambak में,match 8.00; live: Onam
 20-17,TRY,live,1,t,Temples & tīrthas,Kashmir,700,c. 700 CE,"Śāradā Pīṭha, Kashmir's seat of learning","शारदा पीठ, कश्मीर",7,sharada-peeth-kashmir,हाँ,स्रोत Tryambak में,"match 8.00; live: Sharada Peeth, Kashmir"
 na-14,TRY,pending,1,t,Temples & tīrthas,Bharmour,700,c. 700 CE,Meruvarman's Lakṣaṇā Devī temple at Bharmour,,5,,,स्रोत Tryambak में,
 07-38,TRY,pending,1,t,Temples & tīrthas,Multan,713,713 CE,Multan's Sun temple spared for revenue,,6,,,स्रोत Tryambak में,
@@ -225,32 +225,32 @@ na-16,TRY,live,1,t,Temples & tīrthas,Māmallapuram,725,c. 725 CE,Narasiṃhavar
 07-48,TRY,pending,1,t,Temples & tīrthas,Ellora,750,c. 750 CE,Ellora's Hindu caves,,7,,,स्रोत Tryambak में,
 07-49,TRY,pending,1,t,Temples & tīrthas,Kāñcīpuram,750,c. 750 CE,Vaikuṇṭha Perumāḷ temple,,5,,,स्रोत Tryambak में,
 07-50,TRY,live,1,s,"Ācāryas, saints & seers",Śrīvilliputtūr,750,c. 750 CE,Āṇḍāḷ's Tiruppāvai,आंडाल — गोदा देवी,6,andal,हाँ,स्रोत Tryambak में,match 1.00; live: Andal — Goda Devi
-07-51,TRY,live,1,s,"Ācāryas, saints & seers","Tamil Nadu, Kerala",750,c. 750 CE,Periyāḻvār and Kulaśekhara,पेरियाळवार और कुलशेखर आळवार,6,periyalvar-kulasekhara,नहीं,स्रोत Tryambak में,match 8.00; live: Periyalvar and Kulasekhara Alvar
+07-51,TRY,live,1,s,"Ācāryas, saints & seers","Tamil Nadu, Kerala",750,c. 750 CE,Periyāḻvār and Kulaśekhara,पेरियाळवार और कुलशेखर आळवार,6,periyalvar-kulasekhara,हाँ,स्रोत Tryambak में,match 8.00; live: Periyalvar and Kulasekhara Alvar
 07-53,TRY,pending,1,-,Scriptures & texts,North India,750,c. 750 CE,Agni and Garuḍa Purāṇas,,6,,,स्रोत Tryambak में,
 07-54,TRY,pending,1,-,Scriptures & texts,North India,750,c. 750 CE,Liṅga and Kūrma Purāṇas,,7,,,स्रोत Tryambak में,
 07-107,TRY,live,1,t,Temples & tīrthas,Kathmandu,750,c. 750 CE,Paśupatinātha in Licchavi Nepal,"पशुपतिनाथ, काठमांडू",7,pashupatinath,हाँ,स्रोत Tryambak में,"match 8.00; live: Pashupatinath, Kathmandu"
-17-22,TRY,live,1,t,Temples & tīrthas,Kashmir,750,c. 750 CE,Śaṅkarācārya Temple on Gopādri hill,"शंकराचार्य मंदिर, श्रीनगर",6,shankaracharya-temple-srinagar,नहीं,स्रोत Tryambak में,"match 8.00; live: Shankaracharya Temple, Srinagar"
+17-22,TRY,live,1,t,Temples & tīrthas,Kashmir,750,c. 750 CE,Śaṅkarācārya Temple on Gopādri hill,"शंकराचार्य मंदिर, श्रीनगर",6,shankaracharya-temple-srinagar,हाँ,स्रोत Tryambak में,"match 8.00; live: Shankaracharya Temple, Srinagar"
 07-47,TRY,live,1,t,Temples & tīrthas,Ellora,760,c. 760 CE,"Kailāsa temple, Ellora",एलोरा का कैलाश मंदिर,8,kailasa-ellora,हाँ,स्रोत Tryambak में,match 1.63; live: Kailasa Temple of Ellora
 17-23,TRY,pending,1,t,Temples & tīrthas,Madhya Pradesh,775,c. 775 CE,Naresar and Baṭeśvar temple groups,,6,,,स्रोत Tryambak में,
-na-17,TRY,live,1,s,"Ācāryas, saints & seers",Tirukkuraiyalūr,775,c. 775 CE,Tirumaṅgai Āḻvār and the Periya Tirumoḻi,तिरुमंगै आळवार,6,tirumangai-alvar,नहीं,स्रोत Tryambak में,match 8.00; live: Tirumangai Alvar
+na-17,TRY,live,1,s,"Ācāryas, saints & seers",Tirukkuraiyalūr,775,c. 775 CE,Tirumaṅgai Āḻvār and the Periya Tirumoḻi,तिरुमंगै आळवार,6,tirumangai-alvar,हाँ,स्रोत Tryambak में,match 8.00; live: Tirumangai Alvar
 na-25,TRY,pending,1,t,Temples & tīrthas,Madurai,775,c. 775 CE,Pāṇḍya rock-cut cave at Tirupparaṅkuṉṟam,,6,,,स्रोत Tryambak में,
-07-55,TRY,live,1,s,"Ācāryas, saints & seers",Kālaḍi,788,788 CE (traditional),Birth of Ādi Śaṅkarācārya,आदि शंकराचार्य का जन्म,8,adi-shankaracharya-janm,नहीं,स्रोत Tryambak में,match 8.00; live: Birth of Adi Shankaracharya
-07-56,TRY,live,1,s,"Ācāryas, saints & seers",Oṃkāreśvara,796,796 CE (traditional),Śaṅkara takes saṃnyāsa and finds Govindapāda,शंकर का संन्यास और गुरु गोविंदपाद,7,shankara-sannyas-govindapada,नहीं,स्रोत Tryambak में,match 8.00; live: Shankara Takes Sannyasa and Finds Govindapada
+07-55,TRY,live,1,s,"Ācāryas, saints & seers",Kālaḍi,788,788 CE (traditional),Birth of Ādi Śaṅkarācārya,आदि शंकराचार्य का जन्म,8,adi-shankaracharya-janm,हाँ,स्रोत Tryambak में,match 8.00; live: Birth of Adi Shankaracharya
+07-56,TRY,live,1,s,"Ācāryas, saints & seers",Oṃkāreśvara,796,796 CE (traditional),Śaṅkara takes saṃnyāsa and finds Govindapāda,शंकर का संन्यास और गुरु गोविंदपाद,7,shankara-sannyas-govindapada,हाँ,स्रोत Tryambak में,match 8.00; live: Shankara Takes Sannyasa and Finds Govindapada
 07-26,TRY,pending,1,t,Temples & tīrthas,Assam,800,c. 800 CE,Kāmākhyā temple on Nīlācala hill,,7,,,स्रोत Tryambak में,
 07-57,TRY,pending,1,-,Darśana & philosophy,"Kāśī, Badarī",800,800 CE (traditional),Śaṅkara's Brahma Sūtra Bhāṣya,,5,,,स्रोत Tryambak में,
 07-75,TRY,pending,1,t,Temples & tīrthas,Gwalior,800,c. 800 CE,"Teli-kā-Mandir, Gwalior",,7,,,स्रोत Tryambak में,
 07-76,TRY,pending,1,t,Temples & tīrthas,Rajasthan,800,c. 800 CE,Osian temples of the Pratihāra period,,6,,,स्रोत Tryambak में,
-07-77,TRY,live,1,t,Temples & tīrthas,Uttarakhand,800,c. 800 CE,Jageśvara and Baijnāth temple groups,जागेश्वर धाम,7,jageshwar-dham,नहीं,स्रोत Tryambak में,match 8.00; live: Jageshwar Dham
+07-77,TRY,live,1,t,Temples & tīrthas,Uttarakhand,800,c. 800 CE,Jageśvara and Baijnāth temple groups,जागेश्वर धाम,7,jageshwar-dham,हाँ,स्रोत Tryambak में,match 8.00; live: Jageshwar Dham
 07-78,TRY,pending,1,t,Temples & tīrthas,Bhubaneśvara,800,c. 800 CE,Paraśurāmeśvara and Vaitāl Deul,,6,,,स्रोत Tryambak में,
 07-86,TRY,pending,1,s,"Ācāryas, saints & seers",Kāmarūpa,800,c. 800 CE,Matsyendranātha and the Kaula tradition,,7,,,स्रोत Tryambak में,
-16-23,TRY,pending,1,s,"Ācāryas, saints & seers","Jyotirmaṭha, Dvārakā",800,c. 800 CE,Toṭakācārya and Hastāmalaka,,7,,,स्रोत Tryambak में,
+16-23,TRY,live,1,s,"Ācāryas, saints & seers","Jyotirmaṭha, Dvārakā",800,c. 800 CE,Toṭakācārya and Hastāmalaka,तोटकाचार्य और हस्तामलक,7,totakacharya-hastamalaka,नहीं,स्रोत Tryambak में,match 8.00; live: Totakacharya and Hastamalaka
 17-24,TRY,pending,1,t,Temples & tīrthas,"Gujarat, Mewar",800,c. 800 CE,Pāśupata temples at Pāvāgaḍh and Ekaliṅgajī,,8,,,स्रोत Tryambak में,
-na-20,TRY,live,1,t,Temples & tīrthas,Kailāśahar,800,c. 800 CE,Unakoti's rock-cut Śiva reliefs,उनाकोटी — एक कम एक करोड़,6,unakoti,नहीं,स्रोत Tryambak में,"match 8.00; live: Unakoti, One Short of a Crore"
+na-20,TRY,live,1,t,Temples & tīrthas,Kailāśahar,800,c. 800 CE,Unakoti's rock-cut Śiva reliefs,उनाकोटी — एक कम एक करोड़,6,unakoti,हाँ,स्रोत Tryambak में,"match 8.00; live: Unakoti, One Short of a Crore"
 okb-live-badrinath,OKB,live,1,t,OKB (live),बद्रीनाथ (उत्तराखंड),801,,Badrinath Dham,बद्रीनाथ धाम,,badrinath,हाँ,,"live, Tryambak में मेल नहीं"
-07-58,TRY,live,1,s,"Ācāryas, saints & seers",Kāśī,802,802 CE (traditional),Encounter with the caṇḍāla at Kāśī,काशी में चांडाल प्रसंग — मनीषा पंचकम्,8,manisha-panchakam,नहीं,स्रोत Tryambak में,match 8.00; live: Shankara and the Chandala at Kashi
-07-59,TRY,pending,1,s,"Ācāryas, saints & seers",Prayāga,805,805 CE (traditional),Śaṅkara meets Kumārila at Prayāga,,8,,,स्रोत Tryambak में,
-07-61,TRY,live,1,s,"Ācāryas, saints & seers",Māhiṣmatī,807,807 CE (traditional),Ubhaya Bhāratī challenges Śaṅkara,शंकर-मंडन मिश्र शास्त्रार्थ — उभय भारती निर्णायक,8,shankar-mandan-mishra-shastrarth,नहीं,स्रोत Tryambak में,"match 8.00; live: Shankara Debates Mandana Mishra, Ubhaya Bharati as Judge"
-07-65,TRY,pending,1,s,"Ācāryas, saints & seers","Śāradā Pīṭha, Kashmir",816,816 CE (traditional),Śaṅkara ascends the Sarvajña Pīṭha,,8,,,स्रोत Tryambak में,
+07-58,TRY,live,1,s,"Ācāryas, saints & seers",Kāśī,802,802 CE (traditional),Encounter with the caṇḍāla at Kāśī,काशी में चांडाल प्रसंग — मनीषा पंचकम्,8,manisha-panchakam,हाँ,स्रोत Tryambak में,match 8.00; live: Shankara and the Chandala at Kashi
+07-59,TRY,live,1,s,"Ācāryas, saints & seers",Prayāga,805,805 CE (traditional),Śaṅkara meets Kumārila at Prayāga,प्रयाग में शंकर और कुमारिल भट्ट,8,shankara-kumarila-prayag,नहीं,स्रोत Tryambak में,match 8.00; live: Shankara Meets Kumarila at Prayaga
+07-61,TRY,live,1,s,"Ācāryas, saints & seers",Māhiṣmatī,807,807 CE (traditional),Ubhaya Bhāratī challenges Śaṅkara,शंकर-मंडन मिश्र शास्त्रार्थ — उभय भारती निर्णायक,8,shankar-mandan-mishra-shastrarth,हाँ,स्रोत Tryambak में,"match 8.00; live: Shankara Debates Mandana Mishra, Ubhaya Bharati as Judge"
+07-65,TRY,live,1,s,"Ācāryas, saints & seers","Śāradā Pīṭha, Kashmir",816,816 CE (traditional),Śaṅkara ascends the Sarvajña Pīṭha,शंकर का सर्वज्ञ पीठ पर आरोहण,8,shankara-sarvajna-peetha,नहीं,स्रोत Tryambak में,match 8.00; live: Shankara Ascends the Sarvajna Peetha
 07-67,TRY,live,1,s,"Ācāryas, saints & seers",Kedāranātha,820,820 CE (traditional),Śaṅkara's mahāsamādhi at Kedāranātha,केदारनाथ धाम,8,kedarnath,हाँ,स्रोत Tryambak में,match 8.00; live: Kedarnath Dham
 07-33,TRY,live,1,s,"Ācāryas, saints & seers",Tirukkurukūr,850,c. 850 CE,Nammāḻvār's Tiruvāymoḻi,नम्मालवार और तिरुवायमोऴि,8,nammalvar-thiruvaimozhi,हाँ,स्रोत Tryambak में,match 8.00; live: Nammalvar's Tiruvaymoli
 07-91,TRY,pending,1,t,Temples & tīrthas,"Odisha, Central India",850,c. 850 CE,Circular yoginī temples of central India and Odisha,,9,,,स्रोत Tryambak में,
@@ -258,19 +258,19 @@ okb-live-badrinath,OKB,live,1,t,OKB (live),बद्रीनाथ (उत्�
 16-25,TRY,pending,1,-,Scriptures & texts,South India,850,c. 850 CE,Uddhava Gītā and Bhramara Gītā in the Bhāgavata,,7,,,स्रोत Tryambak में,
 17-26,TRY,pending,1,t,Temples & tīrthas,Tamil Nadu,850,c. 850 CE,"Vijayālaya Cōḻīśvaram, Nārttāmalai",,8,,,स्रोत Tryambak में,
 17-37,TRY,pending,1,t,Temples & tīrthas,Uttarakhand,850,c. 850 CE,Kaṭārmal Sun temple and Katyūrī shrines,,7,,,स्रोत Tryambak में,
-na-15,TRY,pending,1,t,Temples & tīrthas,Abhaneri,850,c. 850 CE,Chand Baori and the Harṣat Mātā temple at Abhaneri,,9,,,स्रोत Tryambak में,
+na-15,TRY,live,1,t,Temples & tīrthas,Abhaneri,850,c. 850 CE,Chand Baori and the Harṣat Mātā temple at Abhaneri,आभानेरी की चाँद बावड़ी और हर्षत माता,9,chand-baori-abhaneri,नहीं,स्रोत Tryambak में,match 8.00; live: Chand Baori and the Harshat Mata Temple
 na-19,TRY,pending,1,t,Temples & tīrthas,Srinagar,850,c. 850 CE,"Pandrethan, a Śiva temple in a pool",,8,,,स्रोत Tryambak में,
 17-27,TRY,pending,1,t,Temples & tīrthas,Karnataka,875,c. 875 CE,Bhoganandīśvara temple at Nandi Hills,,7,,,स्रोत Tryambak में,
 20-18,TRY,pending,1,t,Temples & tīrthas,Kashmir,883,883 CE,Śaṅkaravarman's Paṭṭan temples,,7,,,स्रोत Tryambak में,
 07-52,TRY,pending,1,-,Scriptures & texts,South India,900,c. 900 CE,Bhāgavata Purāṇa takes its final form,,7,,,स्रोत Tryambak में,
-08-0,TRY,live,1,s,"Ācāryas, saints & seers",Vīranārāyaṇapuram,900,c. 900 CE,Nāthamuni recovers the Divya Prabandham,नाथमुनि को मिला दिव्य प्रबंधम्,9,nathamuni-divya-prabandham,नहीं,स्रोत Tryambak में,match 8.00; live: Nathamuni Recovers the Divya Prabandham
+08-0,TRY,live,1,s,"Ācāryas, saints & seers",Vīranārāyaṇapuram,900,c. 900 CE,Nāthamuni recovers the Divya Prabandham,नाथमुनि को मिला दिव्य प्रबंधम्,9,nathamuni-divya-prabandham,हाँ,स्रोत Tryambak में,match 8.00; live: Nathamuni Recovers the Divya Prabandham
 17-28,TRY,pending,1,t,Temples & tīrthas,Kumbakoṇam,900,c. 900 CE,"Nāgeśvara temple, Kumbakoṇam",,9,,,स्रोत Tryambak में,
 17-29,TRY,pending,1,t,Temples & tīrthas,Mewar,900,c. 900 CE,"Ambikā Mātā, Jagat",,8,,,स्रोत Tryambak में,
 20-34,TRY,pending,1,-,Scriptures & texts,Java,900,c. 900 CE,Old Javanese Rāmāyaṇa and Mahābhārata,,10,,,स्रोत Tryambak में,
 08-92,TRY,pending,1,-,Sampradāyas & institutions,North India,900,c. 900 CE,Sāmba Purāṇa and the Saura sect,,8,,,स्रोत Tryambak में,
-08-6,TRY,live,1,t,Temples & tīrthas,Khajurāho,950,c. 950 CE,"Lakṣmaṇa temple, Khajurāho",खजुराहो का लक्ष्मण मंदिर,9,khajuraho-lakshmana-temple,नहीं,स्रोत Tryambak में,"match 8.00; live: Lakshmana Temple, Khajuraho"
-08-7,TRY,live,1,t,Temples & tīrthas,Bhubaneśvara,950,c. 950 CE,Mukteśvara temple at Bhubaneśvara,"मुक्तेश्वर मंदिर, भुवनेश्वर",8,mukteshvara-temple-bhubaneswar,नहीं,स्रोत Tryambak में,"match 8.00; live: Mukteshvara Temple, Bhubaneswar"
-08-8,TRY,live,1,s,"Ācāryas, saints & seers",Śrīraṅgam,950,c. 950 CE,Yāmunācārya (Āḷavandār) of Śrīraṅgam,यामुनाचार्य (आळवंदार),10,yamunacharya-alavandar,नहीं,स्रोत Tryambak में,match 8.00; live: Yamunacharya (Alavandar)
+08-6,TRY,live,1,t,Temples & tīrthas,Khajurāho,950,c. 950 CE,"Lakṣmaṇa temple, Khajurāho",खजुराहो का लक्ष्मण मंदिर,9,khajuraho-lakshmana-temple,हाँ,स्रोत Tryambak में,"match 8.00; live: Lakshmana Temple, Khajuraho"
+08-7,TRY,live,1,t,Temples & tīrthas,Bhubaneśvara,950,c. 950 CE,Mukteśvara temple at Bhubaneśvara,"मुक्तेश्वर मंदिर, भुवनेश्वर",8,mukteshvara-temple-bhubaneswar,हाँ,स्रोत Tryambak में,"match 8.00; live: Mukteshvara Temple, Bhubaneswar"
+08-8,TRY,live,1,s,"Ācāryas, saints & seers",Śrīraṅgam,950,c. 950 CE,Yāmunācārya (Āḷavandār) of Śrīraṅgam,यामुनाचार्य (आळवंदार),10,yamunacharya-alavandar,हाँ,स्रोत Tryambak में,match 8.00; live: Yamunacharya (Alavandar)
 08-9,TRY,live,1,s,"Ācāryas, saints & seers",Kashmir,950,c. 950 CE,"Abhinavagupta, Kashmir’s philosopher of Trika",अभिनवगुप्त और कश्मीर शैव दर्शन,9,abhinavagupta,हाँ,स्रोत Tryambak में,match 1.34; live: Abhinavagupta and Kashmir Shaivism
 17-30,TRY,pending,1,t,Temples & tīrthas,Mewar,950,c. 950 CE,Sās-Bahū temples at Nāgdā,,9,,,स्रोत Tryambak में,
 17-31,TRY,pending,1,t,Temples & tīrthas,Madhya Pradesh,950,c. 950 CE,Sixty-four Yoginī temples of Bherāghāṭ and Mitāolī,,9,,,स्रोत Tryambak में,
@@ -278,28 +278,28 @@ na-23,TRY,pending,1,t,Temples & tīrthas,Rāwatbhāṭā,950,c. 950 CE,Baroli te
 okb-live-chidambaram-nataraja,OKB,live,1,t,OKB (live),चिदंबरम (तमिलनाडु),950,,Nataraja of Chidambaram,चिदंबरम के नटराज,,chidambaram-nataraja,हाँ,,"live, Tryambak में मेल नहीं"
 na-21,TRY,pending,1,t,Temples & tīrthas,Sīkar,956,956 CE,Harṣanātha temple completed on Harṣagiri,,9,,,स्रोत Tryambak में,
 08-19,TRY,pending,1,t,Temples & tīrthas,Karnataka,981,981 CE,Gommaṭeśvara at Śravaṇabeḷagoḷa,,8,,,स्रोत Tryambak में,
-17-35,TRY,pending,1,t,Temples & tīrthas,Tiruvārūr,1000,c. 1000 CE,Tyāgarāja temple at Tiruvārūr,,9,,,स्रोत Tryambak में,
-20-6,TRY,live,1,t,Temples & tīrthas,Tamil Nadu,1000,c. 1000 CE,Kārttikai lamps in Cōḻa temple life,कार्तिगै दीपम्,9,karthigai-deepam,नहीं,स्रोत Tryambak में,match 8.00; live: Karthigai Deepam
+17-35,TRY,live,1,t,Temples & tīrthas,Tiruvārūr,1000,c. 1000 CE,Tyāgarāja temple at Tiruvārūr,तिरुवारूर का त्यागराज मंदिर,9,tiruvarur-thyagaraja-temple,नहीं,स्रोत Tryambak में,match 8.00; live: Thyagaraja Temple at Tiruvarur
+20-6,TRY,live,1,t,Temples & tīrthas,Tamil Nadu,1000,c. 1000 CE,Kārttikai lamps in Cōḻa temple life,कार्तिगै दीपम्,9,karthigai-deepam,हाँ,स्रोत Tryambak में,match 8.00; live: Karthigai Deepam
 okb-live-omkareshwar,OKB,live,1,t,OKB (live),मांधाता द्वीप (मध्य प्रदेश),1000,,Omkareshwar Jyotirlinga,ओंकारेश्वर ज्योतिर्लिंग,,omkareshwar,हाँ,,"live, Tryambak में मेल नहीं"
 08-26,TRY,live,1,t,Temples & tīrthas,Tañjāvūr,1010,1010 CE,Bṛhadīśvara temple consecrated,तंजावुर का बृहदेश्वर मंदिर,9,brihadeeswara,हाँ,स्रोत Tryambak में,"match 1.15; live: Brihadeeswara Temple, Thanjavur"
-08-38,TRY,live,1,s,"Ācāryas, saints & seers",Śrīperumbudūr,1017,1017 CE (traditional),Birth of Rāmānujācārya,रामानुजाचार्य का जन्म,7,ramanujacharya-janm,नहीं,स्रोत Tryambak में,match 8.00; live: Birth of Ramanujacharya
+08-38,TRY,live,1,s,"Ācāryas, saints & seers",Śrīperumbudūr,1017,1017 CE (traditional),Birth of Rāmānujācārya,रामानुजाचार्य का जन्म,7,ramanujacharya-janm,हाँ,स्रोत Tryambak में,match 8.00; live: Birth of Ramanujacharya
 08-35,TRY,live,1,t,Temples & tīrthas,Gujarat,1026,c. 1026 CE,Modhera Sun temple,मोढेरा का सूर्य मंदिर,7,modhera,हाँ,स्रोत Tryambak में,match 0.99; live: Sun Temple of Modhera
 08-21,TRY,live,1,t,Temples & tīrthas,Khajurāho,1030,c. 1030 CE,Kandāriyā Mahādeva temple,खजुराहो का कंदरिया महादेव,9,kandariya-mahadeva,हाँ,स्रोत Tryambak में,"match 1.42; live: Kandariya Mahadeva, Khajuraho"
 17-36,TRY,pending,1,t,Temples & tīrthas,Rajasthan,1031,1031 CE,"Vimala Vasahī, Mount Ābū",,7,,,स्रोत Tryambak में,
-18-41,TRY,live,1,t,Temples & tīrthas,Bhopal,1035,c. 1035 CE,Bhojeśvara temple at Bhojpur,"भोजेश्वर मंदिर, भोजपुर",7,bhojeshwar-temple-bhojpur,नहीं,स्रोत Tryambak में,"match 8.00; live: Bhojeshwar Temple, Bhojpur"
-08-46,TRY,live,1,t,Temples & tīrthas,Tamil Nadu,1035,1035 CE,Gaṅgaikoṇḍacōḻapuram temple,गंगैकोंडचोलपुरम मंदिर,9,gangaikonda-cholapuram,नहीं,स्रोत Tryambak में,match 8.00; live: Gangaikonda Cholapuram Temple
-08-39,TRY,live,1,s,"Ācāryas, saints & seers",Tirukkōṣṭiyūr,1049,1049 CE (traditional),Rāmānuja and the open mantra,रामानुज ने सबको सुनाया गुप्त मंत्र,7,ramanuja-tirukoshtiyur-mantra,नहीं,स्रोत Tryambak में,match 8.00; live: Ramanuja Proclaims the Secret Mantra
+18-41,TRY,live,1,t,Temples & tīrthas,Bhopal,1035,c. 1035 CE,Bhojeśvara temple at Bhojpur,"भोजेश्वर मंदिर, भोजपुर",7,bhojeshwar-temple-bhojpur,हाँ,स्रोत Tryambak में,"match 8.00; live: Bhojeshwar Temple, Bhojpur"
+08-46,TRY,live,1,t,Temples & tīrthas,Tamil Nadu,1035,1035 CE,Gaṅgaikoṇḍacōḻapuram temple,गंगैकोंडचोलपुरम मंदिर,9,gangaikonda-cholapuram,हाँ,स्रोत Tryambak में,match 8.00; live: Gangaikonda Cholapuram Temple
+08-39,TRY,live,1,s,"Ācāryas, saints & seers",Tirukkōṣṭiyūr,1049,1049 CE (traditional),Rāmānuja and the open mantra,रामानुज ने सबको सुनाया गुप्त मंत्र,7,ramanuja-tirukoshtiyur-mantra,हाँ,स्रोत Tryambak में,match 8.00; live: Ramanuja Proclaims the Secret Mantra
 17-25,TRY,pending,1,t,Temples & tīrthas,Chhattisgarh,1050,c. 1050 CE,"Bhoramdeo, Barsūr and the temples of Dakṣiṇa Kosala",,7,,,स्रोत Tryambak में,
 08-22,TRY,live,1,t,Temples & tīrthas,Bhubaneśvara,1050,c. 1050 CE,Liṅgarāja temple,भुवनेश्वर का लिंगराज मंदिर,8,lingaraj,हाँ,स्रोत Tryambak में,"match 1.16; live: Lingaraj Temple, Bhubaneswar"
 08-89,TRY,pending,1,-,Scriptures & texts,"Bengal, Assam",1050,c. 1050 CE,Devī Bhāgavata and Kālikā Purāṇas,,8,,,स्रोत Tryambak में,
-16-34,TRY,pending,1,s,"Ācāryas, saints & seers",Kāñcīpuram,1050,c. 1050 CE,"Yādavaprakāśa, Rāmānuja’s first teacher",,8,,,स्रोत Tryambak में,
+16-34,TRY,live,1,s,"Ācāryas, saints & seers",Kāñcīpuram,1050,c. 1050 CE,"Yādavaprakāśa, Rāmānuja’s first teacher",यादवप्रकाश — रामानुज के पहले गुरु,8,yadavaprakasha-ramanuja,नहीं,स्रोत Tryambak में,"match 8.00; live: Yadavaprakasha, Ramanuja's First Teacher"
 19-29,TRY,pending,1,s,"Ācāryas, saints & seers",Tamil Nadu,1050,c. 1050 CE,"Civavākkiyar, the Tamil Siddha poet",,7,,,स्रोत Tryambak में,
 17-119,TRY,pending,1,-,"Arts, sciences & letters",Bengal,1050,c. 1050 CE,"Surapāla's Vṛkṣāyurveda, a treatise on plants",,5,,,स्रोत Tryambak में,
-17-32,TRY,pending,1,t,Temples & tīrthas,Bhubaneśvara,1060,c. 1060 CE,Brahmeśvara and Rājarāṇī temples,,8,,,स्रोत Tryambak में,
-17-38,TRY,pending,1,t,Temples & tīrthas,Maharashtra,1060,1060 CE,Ambarnāth Śiva temple,,7,,,स्रोत Tryambak में,
-08-60,TRY,pending,1,t,Temples & tīrthas,Gujarat,1063,c. 1063 CE,Rāṇī-kī-Vāv stepwell at Pāṭaṇ,,6,,,स्रोत Tryambak में,
+17-32,TRY,live,1,t,Temples & tīrthas,Bhubaneśvara,1060,c. 1060 CE,Brahmeśvara and Rājarāṇī temples,भुवनेश्वर के राजारानी और ब्रह्मेश्वर मंदिर,8,rajarani-brahmeswara-temple,नहीं,स्रोत Tryambak में,match 8.00; live: Rajarani and Brahmeshvara Temples
+17-38,TRY,live,1,t,Temples & tīrthas,Maharashtra,1060,1060 CE,Ambarnāth Śiva temple,अंबरनाथ का शिव मंदिर,7,ambarnath-shiv-mandir,नहीं,स्रोत Tryambak में,match 8.00; live: Ambarnath Shiva Temple
+08-60,TRY,live,1,t,Temples & tīrthas,Gujarat,1063,c. 1063 CE,Rāṇī-kī-Vāv stepwell at Pāṭaṇ,पाटण की रानी की वाव,6,rani-ki-vav-patan,नहीं,स्रोत Tryambak में,match 8.00; live: Rani ki Vav at Patan
 17-34,TRY,pending,1,t,Temples & tīrthas,Madhya Pradesh,1080,c. 1080 CE,"Udayeśvara temple, Udaypur",,6,,,स्रोत Tryambak में,
-08-42,TRY,pending,1,s,"Ācāryas, saints & seers",Melkoṭe,1098,1098 CE (traditional),Rāmānuja at Melkoṭe,,7,,,स्रोत Tryambak में,
+08-42,TRY,live,1,s,"Ācāryas, saints & seers",Melkoṭe,1098,1098 CE (traditional),Rāmānuja at Melkoṭe,मेलकोटे में रामानुजाचार्य,7,ramanuja-melkote,नहीं,स्रोत Tryambak में,match 8.00; live: Ramanuja at Melkote
 08-40,TRY,live,1,-,Darśana & philosophy,Śrīraṅgam,1100,c. 1100 CE,Rāmānuja’s Śrī Bhāṣya on the Brahma Sūtra,रामानुजाचार्य — विशिष्टाद्वैत,8,ramanujacharya,हाँ,स्रोत Tryambak में,match 8.00; live: Ramanujacharya — Vishishtadvaita
 08-41,TRY,pending,1,-,Scriptures & texts,Śrīraṅgam,1100,c. 1100 CE,Rāmānuja's Gītā Bhāṣya and Vedārthasaṅgraha,,8,,,स्रोत Tryambak में,
 08-59,TRY,pending,1,s,"Ācāryas, saints & seers",Gujarat,1100,c. 1100 CE,"Hemacandra, Jaina polymath of Gujarat",,8,,,स्रोत Tryambak में,
@@ -308,47 +308,49 @@ okb-live-omkareshwar,OKB,live,1,t,OKB (live),मांधाता द्वी�
 08-91,TRY,pending,1,-,Scriptures & texts,Maharashtra,1100,c. 1100 CE,Gaṇeśa and Mudgala Purāṇas,,9,,,स्रोत Tryambak में,
 16-35,TRY,pending,1,s,"Ācāryas, saints & seers",Śrīraṅgam,1100,c. 1100 CE,Kūreśa and Parāśara Bhaṭṭa,,9,,,स्रोत Tryambak में,
 17-40,TRY,pending,1,t,Temples & tīrthas,Assam,1100,c. 1100 CE,Madan Kāmdev and Sūryapahāṛ in Assam,,7,,,स्रोत Tryambak में,
+okb-live-ambubachi-mela,OKB,live,1,u,OKB (live),"कामाख्या, गुवाहाटी (असम)",1100,,Ambubachi Mela,अंबुबाची मेला,,ambubachi-mela,नहीं,,"live, Tryambak में मेल नहीं"
 17-39,TRY,pending,1,t,Temples & tīrthas,Karnataka,1112,1112 CE,"Mahādeva temple, Iṭagi",,7,,,स्रोत Tryambak में,
-08-62,TRY,live,1,t,Temples & tīrthas,Karnataka,1117,1117 CE,"Cennakeśava temple, Belūr",बेलूर चेन्नकेशव मंदिर,6,belur-chennakeshava,नहीं,स्रोत Tryambak में,"match 8.00; live: Chennakeshava Temple, Belur"
-08-63,TRY,live,1,t,Temples & tīrthas,Karnataka,1121,1121 CE,"Hoysaḷeśvara temple, Haḷebīḍu",हळेबीडु का होयसळेश्वर मंदिर,7,halebidu-hoysaleswara,नहीं,स्रोत Tryambak में,"match 8.00; live: Hoysaleswara Temple, Halebidu"
-08-68,TRY,live,1,s,"Ācāryas, saints & seers",Karnataka,1131,c. 1131 CE,Birth of Basava (Basaveśvara),बसवेश्वर का जन्म,8,basavanna-janm,नहीं,स्रोत Tryambak में,match 8.00; live: Birth of Basaveshwara
+08-62,TRY,live,1,t,Temples & tīrthas,Karnataka,1117,1117 CE,"Cennakeśava temple, Belūr",बेलूर चेन्नकेशव मंदिर,6,belur-chennakeshava,हाँ,स्रोत Tryambak में,"match 8.00; live: Chennakeshava Temple, Belur"
+08-63,TRY,live,1,t,Temples & tīrthas,Karnataka,1121,1121 CE,"Hoysaḷeśvara temple, Haḷebīḍu",हळेबीडु का होयसळेश्वर मंदिर,7,halebidu-hoysaleswara,हाँ,स्रोत Tryambak में,"match 8.00; live: Hoysaleswara Temple, Halebidu"
+08-68,TRY,live,1,s,"Ācāryas, saints & seers",Karnataka,1131,c. 1131 CE,Birth of Basava (Basaveśvara),बसवेश्वर का जन्म,8,basavanna-janm,हाँ,स्रोत Tryambak में,match 8.00; live: Birth of Basaveshwara
 08-75,TRY,pending,1,-,Scriptures & texts,Cidambaram,1135,c. 1135 CE,Cēkkiḻār's Periya Purāṇam,,9,,,स्रोत Tryambak में,
-08-44,TRY,pending,1,s,"Ācāryas, saints & seers",Śrīraṅgam,1137,1137 CE (traditional),Rāmānuja's passing at Śrīraṅgam,,8,,,स्रोत Tryambak में,
+08-44,TRY,live,1,s,"Ācāryas, saints & seers",Śrīraṅgam,1137,1137 CE (traditional),Rāmānuja's passing at Śrīraṅgam,श्रीरंगम में रामानुज का परमपद,8,ramanuja-paramapadam-srirangam,नहीं,स्रोत Tryambak में,match 8.00; live: Ramanuja's Passing at Srirangam
 08-56,TRY,live,1,t,Temples & tīrthas,Purī,1150,c. 1150 CE,Jagannātha temple at Purī,पुरी का श्री जगन्नाथ मंदिर,9,jagannath-puri,हाँ,स्रोत Tryambak में,"match 1.54; live: Shri Jagannath Temple, Puri"
 08-80,TRY,live,1,-,Scriptures & texts,Odisha / Bengal,1150,c. 1150 CE,Jayadeva's Gīta Govinda,जयदेव और गीत गोविंद,9,jayadeva,हाँ,स्रोत Tryambak में,match 1.81; live: Jayadeva and the Gita Govinda
-08-106,TRY,live,1,t,Temples & tīrthas,Tamil Nadu,1150,c. 1150 CE,"Airāvateśvara temple, Dārāsuram",दारासुरम का ऐरावतेश्वर मंदिर,10,darasuram-airavatesvara,नहीं,स्रोत Tryambak में,"match 8.00; live: Airavatesvara Temple, Darasuram"
+08-106,TRY,live,1,t,Temples & tīrthas,Tamil Nadu,1150,c. 1150 CE,"Airāvateśvara temple, Dārāsuram",दारासुरम का ऐरावतेश्वर मंदिर,10,darasuram-airavatesvara,हाँ,स्रोत Tryambak में,"match 8.00; live: Airavatesvara Temple, Darasuram"
 08-107,TRY,pending,1,t,Temples & tīrthas,Cidambaram,1150,c. 1150 CE,Cōḻa enlargement of the Cidambaram temple,,9,,,स्रोत Tryambak में,
 16-38,TRY,pending,1,s,"Ācāryas, saints & seers",Karnataka,1150,c. 1150 CE,Siddharāma and Cennabasava,,7,,,स्रोत Tryambak में,
 17-41,TRY,pending,1,t,Temples & tīrthas,Gujarat,1150,c. 1150 CE,"Rudra Mahālaya, Siddhapur",,6,,,स्रोत Tryambak में,
 08-70,TRY,live,1,s,"Ācāryas, saints & seers","Karnataka, Śrīśaila",1160,c. 1160 CE,Akka Mahādevī,अक्का महादेवी,7,akka-mahadevi,हाँ,स्रोत Tryambak में,match 8.00; live: Akka Mahadevi
-08-104,TRY,pending,1,t,Temples & tīrthas,Telangana,1163,1163 CE,Rudradeva Kākatīya and the Thousand Pillar temple,,8,,,स्रोत Tryambak में,
+08-104,TRY,live,1,t,Temples & tīrthas,Telangana,1163,1163 CE,Rudradeva Kākatīya and the Thousand Pillar temple,हनमकोंडा का हज़ार स्तंभ मंदिर,8,thousand-pillar-temple,नहीं,स्रोत Tryambak में,match 8.00; live: The Thousand Pillar Temple of Hanamkonda
 okb-live-rameswaram,OKB,live,1,t,OKB (live),रामेश्वरम (तमिलनाडु),1170,,"Ramanathaswamy Temple, Rameswaram",रामेश्वरम का रामनाथस्वामी मंदिर,,rameswaram,हाँ,,"live, Tryambak में मेल नहीं"
 16-42,TRY,pending,1,-,"Arts, sciences & letters",Devagiri,1200,c. 1200 CE,Śārṅgadeva's Saṅgīta Ratnākara,,7,,,स्रोत Tryambak में,
 17-42,TRY,pending,1,t,Temples & tīrthas,Maharashtra,1200,c. 1200 CE,"Gondeśvara temple, Sinnar",,7,,,स्रोत Tryambak में,
 19-24,TRY,pending,1,-,Scriptures & texts,Kāñcīpuram,1200,c. 1200 CE,Kacciyappa's Kanda Purāṇam,,7,,,स्रोत Tryambak में,
-09-12,TRY,live,1,t,Temples & tīrthas,Telangana,1213,1213 CE,Rāmappa temple at Pālampeṭ,रामप्पा मंदिर,7,ramappa-temple,नहीं,स्रोत Tryambak में,match 8.00; live: Ramappa Temple
+09-12,TRY,live,1,t,Temples & tīrthas,Telangana,1213,1213 CE,Rāmappa temple at Pālampeṭ,रामप्पा मंदिर,7,ramappa-temple,हाँ,स्रोत Tryambak में,match 8.00; live: Ramappa Temple
 18-43,TRY,pending,1,t,Temples & tīrthas,Mount Abu,1230,1230 CE,"Lūṇa Vasahī at Dilwāṛā, Mount Abu",,7,,,स्रोत Tryambak में,
-09-3,TRY,live,1,s,"Ācāryas, saints & seers",Uḍupi,1238,1238 CE (traditional),Birth of Madhvācārya,मध्वाचार्य का जन्म,8,madhvacharya-janm,नहीं,स्रोत Tryambak में,match 8.00; live: Birth of Madhvacharya
+09-3,TRY,live,1,s,"Ācāryas, saints & seers",Uḍupi,1238,1238 CE (traditional),Birth of Madhvācārya,मध्वाचार्य का जन्म,8,madhvacharya-janm,हाँ,स्रोत Tryambak में,match 8.00; live: Birth of Madhvacharya
 09-6,TRY,live,1,t,Temples & tīrthas,Odisha,1250,c. 1250 CE,Koṇārka Sun temple,कोणार्क का सूर्य मंदिर,7,konark,हाँ,स्रोत Tryambak में,match 0.98; live: Sun Temple of Konark
 16-47,TRY,pending,1,-,Scriptures & texts,North India,1250,c. 1250 CE,Nṛsiṃha and Rāma Tāpanīya Upaniṣads,,6,,,स्रोत Tryambak में,
 18-44,TRY,pending,1,t,Temples & tīrthas,Maharashtra,1250,c. 1250 CE,Hemāḍpantī temple style of Maharashtra,,7,,,स्रोत Tryambak में,
 17-46,TRY,live,1,t,Temples & tīrthas,Paṇḍharpūr,1250,c. 1250 CE,Inscriptions attest Viṭṭhala temple at Paṇḍharpūr,पंढरपुर के श्री विठ्ठल,7,pandharpur,हाँ,स्रोत Tryambak में,match 1.29; live: Shri Vitthal of Pandharpur
-17-44,TRY,live,1,t,Temples & tīrthas,Karnataka,1258,1258 CE,"Keśava temple, Somanāthapura",सोमनाथपुर का केशव मंदिर,7,somanathapura-keshava,नहीं,स्रोत Tryambak में,"match 8.00; live: Keshava Temple, Somanathapura"
+okb-live-bathukamma-festival,OKB,live,1,u,OKB (live),तेलंगाना,1250,,Bathukamma,बतुकम्मा,,bathukamma-festival,नहीं,,"live, Tryambak में मेल नहीं"
+17-44,TRY,live,1,t,Temples & tīrthas,Karnataka,1258,1258 CE,"Keśava temple, Somanāthapura",सोमनाथपुर का केशव मंदिर,7,somanathapura-keshava,हाँ,स्रोत Tryambak में,"match 8.00; live: Keshava Temple, Somanathapura"
 09-14,TRY,pending,1,s,"Ācāryas, saints & seers",Śrīraṅgam,1264,c. 1264 CE,Piḷḷai Lokācārya and the Śrīvacanabhūṣaṇam,,7,,,स्रोत Tryambak में,
 09-13,TRY,live,1,s,"Ācāryas, saints & seers",Kāñcīpuram,1268,1268 CE (traditional),Vedānta Deśika born,वेदांत देशिक,6,vedanta-desika,हाँ,स्रोत Tryambak में,match 1.55; live: Vedanta Desika
 09-18,TRY,live,1,s,"Ācāryas, saints & seers",Paṇḍharpūr,1270,c. 1270 CE,Nāmadeva born,संत नामदेव,8,namdev,हाँ,स्रोत Tryambak में,match 0.95; live: Sant Namdev
 09-15,TRY,pending,1,s,"Ācāryas, saints & seers",Āḷandī,1275,c. 1275 CE,Jñāneśvara born,,5,,,स्रोत Tryambak में,
 20-59,TRY,pending,1,s,"Ācāryas, saints & seers",Cidambaram,1280,c. 1280 CE,"Maṟaijñāna Sambandar, Śaiva Siddhānta teacher",,7,,,स्रोत Tryambak में,
-09-17,TRY,live,1,s,"Ācāryas, saints & seers",Āḷandī,1296,1296 CE (traditional),Jñāneśvara's sañjīvana samādhi,ज्ञानेश्वर की संजीवन समाधि,5,dnyaneshwar-sanjeevan-samadhi,नहीं,स्रोत Tryambak में,match 8.00; live: Dnyaneshwar Enters Sanjeevan Samadhi
+09-17,TRY,live,1,s,"Ācāryas, saints & seers",Āḷandī,1296,1296 CE (traditional),Jñāneśvara's sañjīvana samādhi,ज्ञानेश्वर की संजीवन समाधि,5,dnyaneshwar-sanjeevan-samadhi,हाँ,स्रोत Tryambak में,match 8.00; live: Dnyaneshwar Enters Sanjeevan Samadhi
 09-43,TRY,live,1,s,"Ācāryas, saints & seers",Kāśī,1300,c. 1300 CE,Rāmānanda and the Rāmānandī Sampradāya,स्वामी रामानंद,10,ramananda,हाँ,स्रोत Tryambak में,match 8.00; live: Swami Ramananda
 16-48,TRY,pending,1,-,Scriptures & texts,South India,1300,c. 1300 CE,Muktikā canon of 108 Upaniṣads,,6,,,स्रोत Tryambak में,
 16-49,TRY,pending,1,-,Scriptures & texts,South India,1300,c. 1300 CE,Yoga Upaniṣads,,5,,,स्रोत Tryambak में,
 16-51,TRY,pending,1,s,"Ācāryas, saints & seers","Odisha, Karnataka",1300,c. 1300 CE,Narahari Tīrtha and Padmanābha Tīrtha,,8,,,स्रोत Tryambak में,
 16-53,TRY,live,1,s,"Ācāryas, saints & seers",Maharashtra,1300,c. 1300 CE,"Janābāī, Muktābāī and Soyarābāī","जनाबाई, मुक्ताबाई और सोयराबाई",7,janabai-muktabai,हाँ,स्रोत Tryambak में,"match 8.00; live: Janabai, Muktabai and Soyarabai"
 16-54,TRY,live,1,s,"Ācāryas, saints & seers",Paṇḍharpūr,1300,c. 1300 CE,"Cokhāmeḷā, the Mahār saint of Paṇḍharpūr",संत चोखामेला,7,chokhamela,हाँ,स्रोत Tryambak में,match 8.00; live: Sant Chokhamela
-17-45,TRY,pending,1,t,Temples & tīrthas,Purī,1300,c. 1300 CE,Jagannātha's Navakalevara rite,,7,,,स्रोत Tryambak में,
+17-45,TRY,live,1,t,Temples & tīrthas,Purī,1300,c. 1300 CE,Jagannātha's Navakalevara rite,पुरी का नवकलेवर,7,nabakalebara-puri,नहीं,स्रोत Tryambak में,match 8.00; live: Nabakalebara at Puri
 18-79,TRY,pending,1,-,Scriptures & texts,Pan-India,1300,c. 1300 CE,Gītā commentaries across the schools,,7,,,स्रोत Tryambak में,
-19-16,TRY,pending,1,s,"Ācāryas, saints & seers",Uḍupi,1317,1317 CE (traditional),Madhva's disappearance,,7,,,स्रोत Tryambak में,
+19-16,TRY,live,1,s,"Ācāryas, saints & seers",Uḍupi,1317,1317 CE (traditional),Madhva's disappearance,उडुपी में मध्वाचार्य का अंतर्धान,7,madhvacharya-antardhan,नहीं,स्रोत Tryambak में,match 8.00; live: Madhvacharya's Disappearance at Udupi
 09-40,TRY,live,1,s,"Ācāryas, saints & seers",Kashmir,1320,c. 1320 CE,"Lallā, the Kashmiri yoginī poet",लल्लेश्वरी — लल्ल देद,6,lal-ded,नहीं,स्रोत Tryambak में,match 8.00; live: Lalleshwari — Lal Ded
 okb-live-vidyaranya,OKB,live,1,s,OKB (live),हम्पी,1336,,Vidyaranya and Vijayanagara,विद्यारण्य और विजयनगर,,vidyaranya,हाँ,,"live, Tryambak में मेल नहीं"
 09-44,TRY,pending,1,-,Scriptures & texts,North India,1350,c. 1350 CE,"Adhyātma Rāmāyaṇa, a Vedāntic Rāma story",,5,,,स्रोत Tryambak में,
@@ -356,11 +358,11 @@ okb-live-vidyaranya,OKB,live,1,s,OKB (live),हम्पी,1336,,Vidyaranya and
 09-59,TRY,live,1,t,Temples & tīrthas,Pan-India,1350,c. 1350 CE,Fifty-one Śakti Pīṭhas,51 शक्तिपीठ,8,51-shaktipeeth,हाँ,स्रोत Tryambak में,match 8.00; live: The 51 Shakti Peethas
 09-76,TRY,pending,1,-,Scriptures & texts,Andhra,1350,c. 1350 CE,Āndhra Mahābhāratamu completed,,7,,,स्रोत Tryambak में,
 09-53,TRY,pending,1,s,"Ācāryas, saints & seers",Śrīraṅgam,1370,c. 1370 CE,Maṇavāḷa Māmuni revives Śrīvaiṣṇava teaching,,6,,,स्रोत Tryambak में,
-09-45,TRY,pending,1,s,"Ācāryas, saints & seers",Mithilā,1380,c. 1380 CE,"Vidyāpati, poet of Mithilā",,6,,,स्रोत Tryambak में,
-09-46,TRY,pending,1,s,"Ācāryas, saints & seers",Bengal,1380,c. 1380 CE,"Caṇḍīdāsa, poet of Rādhā-Kṛṣṇa songs",,7,,,स्रोत Tryambak में,
+09-45,TRY,live,1,s,"Ācāryas, saints & seers",Mithilā,1380,c. 1380 CE,"Vidyāpati, poet of Mithilā",विद्यापति — मिथिला के कवि-कोकिल,6,vidyapati,नहीं,स्रोत Tryambak में,"match 8.00; live: Vidyapati, the Poet of Mithila"
+09-46,TRY,live,1,s,"Ācāryas, saints & seers",Bengal,1380,c. 1380 CE,"Caṇḍīdāsa, poet of Rādhā-Kṛṣṇa songs",चंडीदास — राधा-कृष्ण प्रेम के कवि,7,chandidas,नहीं,स्रोत Tryambak में,"match 8.00; live: Chandidas, Poet of Radha-Krishna Love"
 09-63,TRY,live,1,s,"Ācāryas, saints & seers",Kāśī,1398,1398 CE (traditional),"Kabīr, the weaver-saint of Vārāṇasī",संत कबीर,8,kabir,हाँ,स्रोत Tryambak में,match 8.00; live: Sant Kabir
-09-56,TRY,pending,1,s,"Ācāryas, saints & seers",Tiruvaṇṇāmalai,1400,c. 1400 CE,Aruṇagirinātha's Tiruppugaḻ hymns to Murugaṉ,,8,,,स्रोत Tryambak में,
-16-62,TRY,pending,1,s,"Ācāryas, saints & seers","Rajasthan, North India",1400,c. 1400 CE,"Pīpā, Dhannā and Sena",,8,,,स्रोत Tryambak में,
+09-56,TRY,live,1,s,"Ācāryas, saints & seers",Tiruvaṇṇāmalai,1400,c. 1400 CE,Aruṇagirinātha's Tiruppugaḻ hymns to Murugaṉ,अरुणगिरिनाथर और तिरुप्पुगऴ,8,arunagirinathar-thiruppugazh,नहीं,स्रोत Tryambak में,match 8.00; live: Arunagirinathar and the Tiruppugazh
+16-62,TRY,live,1,s,"Ācāryas, saints & seers","Rajasthan, North India",1400,c. 1400 CE,"Pīpā, Dhannā and Sena","संत पीपा, धन्ना और सेन",8,pipa-dhanna-sain,नहीं,स्रोत Tryambak में,"match 8.00; live: Pipa, Dhanna and Sena"
 17-47,TRY,live,1,t,Temples & tīrthas,Kerala,1400,c. 1400 CE,Śabarimala and the Ayyappaṉ tradition,सबरीमला के अयप्पा,7,sabarimala,हाँ,स्रोत Tryambak में,match 8.00; live: Ayyappa of Sabarimala
 17-48,TRY,live,1,t,Temples & tīrthas,Kerala,1400,c. 1400 CE,Guruvāyūr temple rises to prominence,गुरुवायूर के श्रीकृष्ण,7,guruvayur,हाँ,स्रोत Tryambak में,match 8.00; live: Shri Krishna of Guruvayur
 okb-live-srisailam,OKB,live,1,t,OKB (live),श्रीशैलम (आंध्र प्रदेश),1400,,Mallikarjuna of Srisailam,श्रीशैलम के मल्लिकार्जुन,,srisailam,हाँ,,"live, Tryambak में मेल नहीं"
@@ -379,64 +381,64 @@ okb-live-srisailam,OKB,live,1,t,OKB (live),श्रीशैलम (आंध�
 17-50,TRY,live,1,t,Temples & tīrthas,Jammu,1450,c. 1450 CE,Vaiṣṇo Devī cave shrine in the Trikūṭa hills,माता वैष्णो देवी की गुफा,7,vaishno-devi,हाँ,स्रोत Tryambak में,match 1.09; live: Cave of Mata Vaishno Devi
 15-91,TRY,pending,1,t,Temples & tīrthas,Mewar,1458,1458 CE,Rāṇā Kumbha's Kumbhalgaṛh,,8,,,स्रोत Tryambak में,
 09-83,TRY,pending,1,s,"Ācāryas, saints & seers",Vijayanagara,1460,1460 CE,"Vyāsatīrtha, Dvaita scholar at Vijayanagara",,8,,,स्रोत Tryambak में,
-09-79,TRY,live,1,s,"Ācāryas, saints & seers",Punjab,1469,1469 CE,Guru Nānak born,गुरु नानक देव का जन्म,8,guru-nanak-janm,नहीं,स्रोत Tryambak में,match 8.00; live: Birth of Guru Nanak
+09-79,TRY,live,1,s,"Ācāryas, saints & seers",Punjab,1469,1469 CE,Guru Nānak born,गुरु नानक देव का जन्म,8,guru-nanak-janm,हाँ,स्रोत Tryambak में,match 8.00; live: Birth of Guru Nanak
 09-80,TRY,live,1,s,"Ācāryas, saints & seers",Campāraṇya / Kāśī,1479,1479 CE,Vallabhācārya born at Campāraṇya,वल्लभाचार्य — पुष्टिमार्ग,8,vallabhacharya,हाँ,स्रोत Tryambak में,match 1.05; live: Vallabhacharya — Pushtimarg
 20-11,TRY,pending,1,s,"Ācāryas, saints & seers","Assam, North India",1481,1481 CE (traditional),Śaṅkaradeva's first pilgrimage,,7,,,स्रोत Tryambak में,
 09-84,TRY,live,1,s,"Ācāryas, saints & seers",Karnataka,1484,c. 1484 CE,Purandara Dāsa born,पुरंदर दास,7,purandara-dasa,हाँ,स्रोत Tryambak में,match 1.55; live: Purandara Dasa
 09-81,TRY,live,1,s,"Ācāryas, saints & seers",Navadvīpa,1486,1486 CE,Caitanya Mahāprabhu born,चैतन्य महाप्रभु,7,chaitanya-mahaprabhu,हाँ,स्रोत Tryambak में,match 1.58; live: Chaitanya Mahaprabhu
-09-89,TRY,live,1,s,"Ācāryas, saints & seers",Rajasthan,1498,c. 1498 CE,Mīrābāī born in Rajasthan,मीराबाई का जन्म,8,meerabai-janm,नहीं,स्रोत Tryambak में,match 8.00; live: Birth of Mirabai
+09-89,TRY,live,1,s,"Ācāryas, saints & seers",Rajasthan,1498,c. 1498 CE,Mīrābāī born in Rajasthan,मीराबाई का जन्म,8,meerabai-janm,हाँ,स्रोत Tryambak में,match 8.00; live: Birth of Mirabai
 19-22,TRY,pending,1,-,Scriptures & texts,Maharashtra,1500,c. 1500 CE,"Gaṇapati Atharvaśīrṣa, the Gaṇeśa Upaniṣad",,5,,,स्रोत Tryambak में,
 09-107,TRY,live,1,s,"Ācāryas, saints & seers",Braj,1500,c. 1500 CE,"Sūrdāsa, Braj poet of the Sūrasāgara",सूरदास,7,surdas,हाँ,स्रोत Tryambak में,match 8.00; live: Surdas
 09-108,TRY,live,1,s,"Ācāryas, saints & seers",Vṛndāvana,1500,c. 1500 CE,Svāmī Haridāsa of Vṛndāvana,स्वामी हरिदास,8,swami-haridas,हाँ,स्रोत Tryambak में,match 1.08; live: Swami Haridas
-09-110,TRY,pending,1,s,"Ācāryas, saints & seers",Kerala,1500,c. 1500 CE,"Tuñcattu Eḻuttacchan, father of Malayalam literature",,7,,,स्रोत Tryambak में,
+09-110,TRY,live,1,s,"Ācāryas, saints & seers",Kerala,1500,c. 1500 CE,"Tuñcattu Eḻuttacchan, father of Malayalam literature",तुंचत्तु एऴुत्तच्छन,7,ezhuthachan-adhyatma-ramayanam,नहीं,स्रोत Tryambak में,match 8.00; live: Thunchaththu Ezhuthachan
 okb-live-dwarkadhish,OKB,live,1,t,OKB (live),द्वारका (गुजरात),1500,,Dwarkadhish Temple,द्वारकाधीश मंदिर,,dwarkadhish,हाँ,,"live, Tryambak में मेल नहीं"
-nb-03,TRY,live,1,t,Temples & tīrthas,Tripura,1501,1501 CE,Dhanya Māṇikya builds Tripurā Sundarī temple,"त्रिपुर सुंदरी मंदिर, उदयपुर (त्रिपुरा)",8,tripura-sundari-temple,नहीं,स्रोत Tryambak में,"match 8.00; live: Tripura Sundari Temple, Udaipur (Tripura)"
+nb-03,TRY,live,1,t,Temples & tīrthas,Tripura,1501,1501 CE,Dhanya Māṇikya builds Tripurā Sundarī temple,"त्रिपुर सुंदरी मंदिर, उदयपुर (त्रिपुरा)",8,tripura-sundari-temple,हाँ,स्रोत Tryambak में,"match 8.00; live: Tripura Sundari Temple, Udaipur (Tripura)"
 09-85,TRY,live,1,s,"Ācāryas, saints & seers",Karnataka,1509,c. 1509 CE,"Kanaka Dāsa, Kuruba poet-saint of Karnataka",कनकदास,7,kanakadasa,हाँ,स्रोत Tryambak में,match 8.00; live: Kanakadasa
-17-54,TRY,pending,1,t,Temples & tīrthas,Kāñcīpuram,1509,1509 CE,Ēkāmbareśvara and Varadarāja gopurams,,7,,,स्रोत Tryambak में,
-16-71,TRY,pending,1,s,"Ācāryas, saints & seers",Bengal,1510,c. 1510 CE,Nityānanda and Advaita Ācārya,,8,,,स्रोत Tryambak में,
-16-72,TRY,live,1,s,"Ācāryas, saints & seers","Bengal, Purī",1510,c. 1510 CE,"Haridāsa Ṭhākura, nāmācārya of Caitanya's circle",हरिदास ठाकुर — नामाचार्य,8,haridas-thakur,नहीं,स्रोत Tryambak में,"match 8.00; live: Haridasa Thakur, Teacher of the Holy Name"
-16-74,TRY,pending,1,s,"Ācāryas, saints & seers",Purī,1510,c. 1510 CE,Sarvabhauma Bhaṭṭācārya debates Caitanya at Purī,,8,,,स्रोत Tryambak में,
-09-92,TRY,live,1,s,"Ācāryas, saints & seers",Purī,1510,1510 CE,Caitanya takes saṃnyāsa,चैतन्य महाप्रभु का संन्यास,8,chaitanya-mahaprabhu-sannyas,नहीं,स्रोत Tryambak में,match 8.00; live: Chaitanya Mahaprabhu Takes Sannyasa
+17-54,TRY,live,1,t,Temples & tīrthas,Kāñcīpuram,1509,1509 CE,Ēkāmbareśvara and Varadarāja gopurams,कांची के एकाम्बरेश्वर और वरदराज गोपुरम,7,ekambareswarar-varadaraja-kanchipuram,नहीं,स्रोत Tryambak में,match 8.00; live: Ekambareshvara and Varadaraja Gopurams
+16-71,TRY,live,1,s,"Ācāryas, saints & seers",Bengal,1510,c. 1510 CE,Nityānanda and Advaita Ācārya,नित्यानंद और अद्वैताचार्य,8,nityananda-advaita-acharya,नहीं,स्रोत Tryambak में,match 8.00; live: Nityananda and Advaita Acharya
+16-72,TRY,live,1,s,"Ācāryas, saints & seers","Bengal, Purī",1510,c. 1510 CE,"Haridāsa Ṭhākura, nāmācārya of Caitanya's circle",हरिदास ठाकुर — नामाचार्य,8,haridas-thakur,हाँ,स्रोत Tryambak में,"match 8.00; live: Haridasa Thakur, Teacher of the Holy Name"
+16-74,TRY,live,1,s,"Ācāryas, saints & seers",Purī,1510,c. 1510 CE,Sarvabhauma Bhaṭṭācārya debates Caitanya at Purī,पुरी में सार्वभौम भट्टाचार्य और चैतन्य,8,sarvabhauma-chaitanya-puri,नहीं,स्रोत Tryambak में,match 8.00; live: Sarvabhauma Bhattacharya Meets Chaitanya at Puri
+09-92,TRY,live,1,s,"Ācāryas, saints & seers",Purī,1510,1510 CE,Caitanya takes saṃnyāsa,चैतन्य महाप्रभु का संन्यास,8,chaitanya-mahaprabhu-sannyas,हाँ,स्रोत Tryambak में,match 8.00; live: Chaitanya Mahaprabhu Takes Sannyasa
 17-52,TRY,pending,1,t,Temples & tīrthas,Hampi,1510,c. 1510 CE,Kṛṣṇadevarāya's gopuram at Virūpākṣa Temple,,8,,,स्रोत Tryambak में,
 19-12,TRY,pending,1,s,"Ācāryas, saints & seers",Mathurā,1510,c. 1510 CE,Keśava Kāśmīrī Bhaṭṭa,,8,,,स्रोत Tryambak में,
 17-51,TRY,pending,1,t,Temples & tīrthas,Tirumala,1513,c. 1513 CE,Kṛṣṇadevarāya's gifts to Tirumala,,8,,,स्रोत Tryambak में,
 09-94,TRY,live,1,t,Temples & tīrthas,Hampi,1513,1513 CE,Viṭṭhala and Kṛṣṇa temples at Hampi,हम्पी का विरूपाक्ष मंदिर,7,virupaksha-hampi,हाँ,स्रोत Tryambak में,"match 1.09; live: Virupaksha Temple, Hampi"
-09-95,TRY,pending,1,s,"Ācāryas, saints & seers",Vṛndāvana,1515,1515 CE,Caitanya in Vṛndāvana,,8,,,स्रोत Tryambak में,
-17-53,TRY,live,1,t,Temples & tīrthas,Andhra,1530,c. 1530 CE,Lepākṣī Vīrabhadra temple,लेपाक्षी वीरभद्र मंदिर,8,lepakshi-temple,नहीं,स्रोत Tryambak में,match 8.00; live: Lepakshi Veerabhadra Temple
+09-95,TRY,live,1,s,"Ācāryas, saints & seers",Vṛndāvana,1515,1515 CE,Caitanya in Vṛndāvana,चैतन्य महाप्रभु वृंदावन में,8,chaitanya-vrindavan,नहीं,स्रोत Tryambak में,match 8.00; live: Chaitanya in Vrindavan
+17-53,TRY,live,1,t,Temples & tīrthas,Andhra,1530,c. 1530 CE,Lepākṣī Vīrabhadra temple,लेपाक्षी वीरभद्र मंदिर,8,lepakshi-temple,हाँ,स्रोत Tryambak में,match 8.00; live: Lepakshi Veerabhadra Temple
 18-20,TRY,pending,1,t,Temples & tīrthas,Hampi,1530,1530 CE,Acyuta Rāya and the Tiruveṅgaḷanātha temple,,8,,,स्रोत Tryambak में,
-19-13,TRY,pending,1,s,"Ācāryas, saints & seers",Kāśī,1531,1531 CE,Vallabha's jalasamādhi at Kāśī,,8,,,स्रोत Tryambak में,
-10-4,TRY,live,1,s,"Ācāryas, saints & seers",Rājāpur / Soron,1532,1532 CE (traditional),"Tulasīdāsa, poet of the Rāmacaritamānasa, born",गोस्वामी तुलसीदास का जन्म,8,tulsidas-janm,नहीं,स्रोत Tryambak में,match 8.00; live: Birth of Goswami Tulsidas
-10-5,TRY,pending,1,s,"Ācāryas, saints & seers",Purī,1533,1533 CE,Caitanya's disappearance at Purī,,8,,,स्रोत Tryambak में,
+19-13,TRY,live,1,s,"Ācāryas, saints & seers",Kāśī,1531,1531 CE,Vallabha's jalasamādhi at Kāśī,काशी में वल्लभाचार्य की जल-समाधि,8,vallabhacharya-jalsamadhi,नहीं,स्रोत Tryambak में,match 8.00; live: Vallabha's Jalasamadhi at Kashi
+10-4,TRY,live,1,s,"Ācāryas, saints & seers",Rājāpur / Soron,1532,1532 CE (traditional),"Tulasīdāsa, poet of the Rāmacaritamānasa, born",गोस्वामी तुलसीदास का जन्म,8,tulsidas-janm,हाँ,स्रोत Tryambak में,match 8.00; live: Birth of Goswami Tulsidas
+10-5,TRY,live,1,s,"Ācāryas, saints & seers",Purī,1533,1533 CE,Caitanya's disappearance at Purī,पुरी में चैतन्य महाप्रभु का अंतर्धान,8,chaitanya-antardhan-puri,नहीं,स्रोत Tryambak में,match 8.00; live: Chaitanya's Disappearance at Puri
 10-7,TRY,pending,1,s,"Ācāryas, saints & seers",Punjab,1539,1539 CE,Guru Nānak dies and Aṅgad succeeds,,8,,,स्रोत Tryambak में,
 10-38,TRY,live,1,s,"Ācāryas, saints & seers","Ahmedabad, Rajasthan",1544,1544 CE,Dādū Dayāl born,संत दादू दयाल,8,dadu-dayal,हाँ,स्रोत Tryambak में,match 1.37; live: Sant Dadu Dayal
 10-9,TRY,live,1,s,"Ācāryas, saints & seers",Dvārakā,1545,c. 1545 CE,Mīrābāī at Dvārakā,मीराबाई,8,meera-bai,हाँ,स्रोत Tryambak में,match 1.01; live: Meerabai
 10-11,TRY,pending,1,s,"Ācāryas, saints & seers",Tamil Nadu,1550,c. 1550 CE,"Appayya Dīkṣita, Advaitin and Śaiva scholar",,7,,,स्रोत Tryambak में,
 10-12,TRY,pending,1,s,"Ācāryas, saints & seers",Kāśī,1550,c. 1550 CE,Madhusūdana Sarasvatī and the Advaitasiddhi,,7,,,स्रोत Tryambak में,
 10-14,TRY,pending,1,s,"Ācāryas, saints & seers",Uḍupi,1550,c. 1550 CE,Vādirāja Tīrtha of the Sodhe maṭha,,8,,,स्रोत Tryambak में,
-10-100,TRY,pending,1,t,Temples & tīrthas,"Vijayanagara, Mysore",1550,c. 1550 CE,Mahānavamī at Vijayanagara and Mysore Dasarā,,8,,,स्रोत Tryambak में,
+10-100,TRY,live,1,t,Temples & tīrthas,"Vijayanagara, Mysore",1550,c. 1550 CE,Mahānavamī at Vijayanagara and Mysore Dasarā,मैसूर दशहरा,8,mysore-dasara,नहीं,स्रोत Tryambak में,match 8.00; live: Mysore Dasara
 16-76,TRY,pending,1,s,"Ācāryas, saints & seers",Kumbakoṇam,1550,c. 1550 CE,Vijayīndra Tīrtha of Kumbakoṇam,,7,,,स्रोत Tryambak में,
 20-86,TRY,pending,1,t,Temples & tīrthas,Braj,1552,1552 CE,Nārāyaṇa Bhaṭṭa and the Braj parikramā,,9,,,स्रोत Tryambak में,
-nb-24,TRY,live,1,t,Temples & tīrthas,Goa,1560,1560 CE,Mangeśa liṅga moved from Kuśasthalī to Priol,मंगेशी मंदिर — गोवा के मंगेश,8,mangueshi-temple,नहीं,स्रोत Tryambak में,"match 8.00; live: Mangueshi Temple, Goa"
+nb-24,TRY,live,1,t,Temples & tīrthas,Goa,1560,1560 CE,Mangeśa liṅga moved from Kuśasthalī to Priol,मंगेशी मंदिर — गोवा के मंगेश,8,mangueshi-temple,हाँ,स्रोत Tryambak में,"match 8.00; live: Mangueshi Temple, Goa"
 17-66,TRY,live,1,t,Temples & tīrthas,Guwahati,1565,1565 CE,Kāmākhyā temple rebuilt; Ambubācī festival,कामाख्या मंदिर का पुनर्निर्माण,8,kamakhya,हाँ,स्रोत Tryambak में,match 1.16; live: Kamakhya Temple Rebuilt
 16-69,TRY,pending,1,s,"Ācāryas, saints & seers",Braj,1570,c. 1570 CE,Nanddās and Kṛṣṇadās,,6,,,स्रोत Tryambak में,
 10-102,TRY,live,1,s,Scriptures & texts,Assam,1570,c. 1570 CE,Mādhavadeva composes the Nāmaghoṣā,माधवदेव और नामघोषा,8,madhavdev-namghosa,हाँ,स्रोत Tryambak में,match 8.00; live: Madhavdev and the Namghosha
-10-92,TRY,live,1,t,Temples & tīrthas,Orchā,1575,c. 1575 CE,Orchā's Caturbhuja and Rāma Rājā temples,ओरछा के राम राजा,8,orchha-ram-raja,नहीं,स्रोत Tryambak में,match 8.00; live: Ram Raja of Orchha
+10-92,TRY,live,1,t,Temples & tīrthas,Orchā,1575,c. 1575 CE,Orchā's Caturbhuja and Rāma Rājā temples,ओरछा के राम राजा,8,orchha-ram-raja,हाँ,स्रोत Tryambak में,match 8.00; live: Ram Raja of Orchha
 10-28,TRY,pending,1,t,Temples & tīrthas,Punjab,1577,1577 CE,Amritsar founded by Guru Rām Dās,,9,,,स्रोत Tryambak में,
 10-32,TRY,pending,1,-,"Arts, sciences & letters",Fatehpur Sīkrī,1580,c. 1580 CE,Razmnāma: the Persian Mahābhārata,,9,,,स्रोत Tryambak में,
 okb-live-raskhan,OKB,live,1,s,OKB (live),"वृंदावन, महावन",1580,,Raskhan,रसखान,,raskhan,हाँ,,"live, Tryambak में मेल नहीं"
 10-30,TRY,pending,1,t,Temples & tīrthas,Kāśī,1585,1585 CE,Viśvanātha temple rebuilt at Kāśī,,9,,,स्रोत Tryambak में,
 10-31,TRY,live,1,t,Temples & tīrthas,Vṛndāvana,1590,1590 CE,"Govindadeva temple, Vṛndāvana",वृंदावन का गोविंद देव मंदिर,9,govind-dev-temple,हाँ,स्रोत Tryambak में,"match 1.38; live: Govind Dev Temple, Vrindavan"
-17-55,TRY,pending,1,t,Temples & tīrthas,Vṛndāvana,1590,c. 1590 CE,"Vṛndāvana's Madana-mohana, Gopīnātha and Jugal Kiśor temples",,8,,,स्रोत Tryambak में,
+17-55,TRY,live,1,t,Temples & tīrthas,Vṛndāvana,1590,c. 1590 CE,"Vṛndāvana's Madana-mohana, Gopīnātha and Jugal Kiśor temples","वृंदावन के मदनमोहन, गोपीनाथ और जुगलकिशोर मंदिर",8,madan-mohan-temple-vrindavan,नहीं,स्रोत Tryambak में,"match 8.00; live: Vrindavan's Madan Mohan, Gopinath and Jugal Kishor Temples"
 10-39,TRY,pending,1,s,"Ācāryas, saints & seers",Bhuvanagiri,1595,1595 CE,Raghavendra Tīrtha born,,8,,,स्रोत Tryambak में,
 okb-live-baidyanath,OKB,live,1,t,OKB (live),देवघर (झारखंड),1596,,"Baidyanath Dham, Deoghar",देवघर का बैद्यनाथ धाम,,baidyanath,हाँ,,"live, Tryambak में मेल नहीं"
 10-37,TRY,live,1,s,"Ācāryas, saints & seers",Paiṭhaṇ,1599,1599 CE,Saint Ekanātha of Paiṭhaṇ,संत एकनाथ,8,eknath,हाँ,स्रोत Tryambak में,match 1.06; live: Sant Eknath
 16-65,TRY,pending,1,s,"Ācāryas, saints & seers",Maharashtra,1600,c. 1600 CE,Dāsopant and Vāmana Paṇḍita's Marathi Vedānta,,7,,,स्रोत Tryambak में,
 16-80,TRY,pending,1,s,"Ācāryas, saints & seers",North India,1600,c. 1600 CE,Malūkdās and Sundardās,,8,,,स्रोत Tryambak में,
 10-41,TRY,live,1,t,Temples & tīrthas,Madurai,1600,c. 1600 CE,Madurai Nāyakas and the Mīnākṣī temple,मदुरै का मीनाक्षी मंदिर,8,meenakshi,हाँ,स्रोत Tryambak में,"match 8.00; live: Meenakshi Temple, Madurai"
-17-56,TRY,pending,1,t,Temples & tīrthas,Pan-India,1600,c. 1600 CE,Setu–Gaṅgā pilgrimage between Rāmeśvaram and Kāśī,,9,,,स्रोत Tryambak में,
+17-56,TRY,live,1,t,Temples & tīrthas,Pan-India,1600,c. 1600 CE,Setu–Gaṅgā pilgrimage between Rāmeśvaram and Kāśī,सेतु-गंगा यात्रा — रामेश्वरम से काशी,9,setu-ganga-yatra-kashi-rameshwaram,नहीं,स्रोत Tryambak में,"match 8.00; live: The Setu-Ganga Pilgrimage, Rameshwaram to Kashi"
 17-57,TRY,live,1,t,Temples & tīrthas,Pan-India,1600,c. 1600 CE,Cār Dhām of Bhārata,भारत के चार धाम,7,char-dham-bharat,हाँ,स्रोत Tryambak में,match 8.00; live: The Char Dham of India
-17-58,TRY,pending,1,t,Temples & tīrthas,Pan-India,1600,c. 1600 CE,"The Sapta Purī, seven sacred cities",,8,,,स्रोत Tryambak में,
-18-45,TRY,pending,1,t,Temples & tīrthas,Bengal,1600,1600 CE,Viṣṇupur's terracotta temples,,9,,,स्रोत Tryambak में,
+17-58,TRY,live,1,t,Temples & tīrthas,Pan-India,1600,c. 1600 CE,"The Sapta Purī, seven sacred cities",सप्तपुरी — सात मोक्षदायिनी नगरियाँ,8,sapta-puri,नहीं,स्रोत Tryambak में,"match 8.00; live: Sapta Puri, the Seven Liberating Cities"
+18-45,TRY,live,1,t,Temples & tīrthas,Bengal,1600,1600 CE,Viṣṇupur's terracotta temples,विष्णुपुर के टेराकोटा मंदिर,9,bishnupur-terracotta-temples,नहीं,स्रोत Tryambak में,match 8.00; live: The Terracotta Temples of Bishnupur
 10-45,TRY,live,1,s,"Ācāryas, saints & seers",Dehū,1608,c. 1608 CE,Saint Tukārāma born at Dehū,संत तुकाराम,7,tukaram,हाँ,स्रोत Tryambak में,match 1.07; live: Sant Tukaram
 10-46,TRY,live,1,s,"Ācāryas, saints & seers",Maharashtra,1608,1608 CE,Samartha Rāmadāsa born,समर्थ रामदास,7,samarth-ramdas,हाँ,स्रोत Tryambak में,match 1.46; live: Samarth Ramdas
 10-106,TRY,pending,1,t,Temples & tīrthas,Mathurā,1618,1618 CE,Bīr Singh Bundelā and Mathurā's Keśava temple,,7,,,स्रोत Tryambak में,
@@ -444,10 +446,10 @@ okb-live-baidyanath,OKB,live,1,t,OKB (live),देवघर (झारखंड)
 10-50,TRY,pending,1,s,"Ācāryas, saints & seers",Kāśī,1640,c. 1640 CE,Kavīndrācārya Sarasvatī and the pilgrim tax,,9,,,स्रोत Tryambak में,
 10-47,TRY,pending,1,t,Temples & tīrthas,Rāmeśvaram,1650,c. 1650 CE,Rāmeśvaram's long pillared corridors,,8,,,स्रोत Tryambak में,
 10-83,TRY,live,1,t,Temples & tīrthas,Haridvāra,1650,c. 1650 CE,Bathing fairs at Haridvāra and the Kumbha,"हर की पौड़ी, हरिद्वार",8,har-ki-pauri,हाँ,स्रोत Tryambak में,"match 8.00; live: Har Ki Pauri, Haridwar"
-10-56,TRY,live,1,s,"Ācāryas, saints & seers",Dehū,1650,1650 CE,Tukārāma's departure from Dehū,संत तुकाराम का वैकुंठ गमन,7,tukaram-beej,नहीं,स्रोत Tryambak में,match 8.00; live: Tukaram's Departure to Vaikuntha
+10-56,TRY,live,1,s,"Ācāryas, saints & seers",Dehū,1650,1650 CE,Tukārāma's departure from Dehū,संत तुकाराम का वैकुंठ गमन,7,tukaram-beej,हाँ,स्रोत Tryambak में,match 8.00; live: Tukaram's Departure to Vaikuntha
 20-62,TRY,pending,1,-,Scriptures & texts,South India,1650,c. 1650 CE,Raṅgarāmānuja's Upaniṣad commentaries,,7,,,स्रोत Tryambak में,
 11-82,TRY,live,1,s,"Ācāryas, saints & seers",Cincvaḍ,1651,c. 1651 CE,"Morayā Gosāvī, saint of Gaṇeśa devotion",मोरया गोसावी — गणेश भक्त,7,morya-gosavi,हाँ,स्रोत Tryambak में,"match 8.00; live: Morya Gosavi, Saint of Ganesha"
-17-60,TRY,pending,1,t,Temples & tīrthas,Udaipur,1651,1651 CE,Jagdīś temple at Udaipur,,9,,,स्रोत Tryambak में,
+17-60,TRY,live,1,t,Temples & tīrthas,Udaipur,1651,1651 CE,Jagdīś temple at Udaipur,उदयपुर का जगदीश मंदिर,9,jagdish-temple-udaipur,नहीं,स्रोत Tryambak में,"match 8.00; live: Jagdish Temple, Udaipur"
 10-53,TRY,pending,1,-,"Arts, sciences & letters","Delhi, Kāśī",1657,1657 CE,Dārā Shukoh and the Upaniṣads,,9,,,स्रोत Tryambak में,
 16-96,TRY,pending,1,s,"Ācāryas, saints & seers","Tamil Nadu, Kāśī",1660,c. 1660 CE,Kumāragurupara founds the Kāśī Maṭh,,7,,,स्रोत Tryambak में,
 nb-02,TRY,live,1,s,"Ācāryas, saints & seers",Mantrālaya,1671,1671 CE (traditional),Raghavendra Tīrtha enters the Mantrālaya brindāvana,"गुरु राघवेंद्र स्वामी, मंत्रालयम",8,raghavendra-swami-mantralayam,हाँ,स्रोत Tryambak में,"match 8.00; live: Guru Raghavendra Swami, Mantralayam"
@@ -455,20 +457,20 @@ nb-02,TRY,live,1,s,"Ācāryas, saints & seers",Mantrālaya,1671,1671 CE (traditi
 11-8,TRY,pending,1,s,"Ācāryas, saints & seers",Sajjangaḍ,1681,1681 CE,Samartha Rāmadāsa's samādhi,,6,,,स्रोत Tryambak में,
 19-53,TRY,pending,1,s,"Ācāryas, saints & seers",Rāygaḍ,1689,1689 CE,"Kavi Kalaś, Sambhājī's counsellor",,8,,,स्रोत Tryambak में,
 11-43,TRY,pending,1,s,"Ācāryas, saints & seers",Vṛndāvana,1700,c. 1700 CE,Viśvanātha Cakravartī at Vṛndāvana,,7,,,स्रोत Tryambak में,
-11-45,TRY,pending,1,s,"Ācāryas, saints & seers",Tamil Nadu,1700,c. 1700 CE,"Sadāśiva Brahmendra, the silent avadhūta",,6,,,स्रोत Tryambak में,
+11-45,TRY,live,1,s,"Ācāryas, saints & seers",Tamil Nadu,1700,c. 1700 CE,"Sadāśiva Brahmendra, the silent avadhūta",सदाशिव ब्रह्मेंद्र — मौन अवधूत,6,sadasiva-brahmendra,नहीं,स्रोत Tryambak में,"match 8.00; live: Sadasiva Brahmendra, the Silent Avadhuta"
 16-93,TRY,pending,1,-,Scriptures & texts,Kāñcīpuram,1700,c. 1700 CE,Upaniṣad Brahmayogin's Upaniṣad commentaries,,6,,,स्रोत Tryambak में,
 okb-live-khatu-shyam,OKB,live,1,t,OKB (live),"खाटू (सीकर, राजस्थान)",1720,,Khatu Shyam Temple,खाटू श्याम मंदिर,,khatu-shyam,हाँ,,"live, Tryambak में मेल नहीं"
 11-46,TRY,pending,1,s,"Ācāryas, saints & seers",Tiruchirappalli,1730,c. 1730 CE,Tāyumāṉavar's Tamil hymns,,7,,,स्रोत Tryambak में,
 11-44,TRY,pending,1,s,"Ācāryas, saints & seers",Tañjāvūr,1730,c. 1730 CE,Bhāskararāya Makhin and Śrīvidyā,,8,,,स्रोत Tryambak में,
 okb-live-padmanabhaswamy,OKB,live,1,t,OKB (live),तिरुवनंतपुरम (केरल),1733,,Anantha Padmanabhaswamy Temple,अनंत पद्मनाभस्वामी मंदिर,,padmanabhaswamy,हाँ,,"live, Tryambak में मेल नहीं"
-nb-12,TRY,pending,1,t,Temples & tīrthas,Sivasagar,1734,1734 CE,Sivasagar Sivadol completed under the Ahoms,,8,,,स्रोत Tryambak में,
+nb-12,TRY,live,1,t,Temples & tīrthas,Sivasagar,1734,1734 CE,Sivasagar Sivadol completed under the Ahoms,शिवसागर का शिवडोल,8,sivasagar-sivadol,नहीं,स्रोत Tryambak में,match 8.00; live: Sivadol of Sivasagar
 11-86,TRY,live,1,t,Temples & tīrthas,Ujjain,1735,c. 1735 CE,Mahākāleśvara temple rebuilt,उज्जैन का महाकालेश्वर,8,mahakaleshwar,हाँ,स्रोत Tryambak में,match 1.09; live: Mahakaleshwar of Ujjain
-11-81,TRY,live,1,t,Temples & tīrthas,Pune region,1740,c. 1740 CE,Peśvā patronage of the Aṣṭavināyaka temples,अष्टविनायक,6,ashtavinayak,नहीं,स्रोत Tryambak में,"match 8.00; live: Ashtavinayak, the Eight Ganeshas"
+11-81,TRY,live,1,t,Temples & tīrthas,Pune region,1740,c. 1740 CE,Peśvā patronage of the Aṣṭavināyaka temples,अष्टविनायक,6,ashtavinayak,हाँ,स्रोत Tryambak में,"match 8.00; live: Ashtavinayak, the Eight Ganeshas"
 11-83,TRY,pending,1,t,Temples & tīrthas,Pune,1750,c. 1750 CE,"Parvatī hill temples, Pune",,7,,,स्रोत Tryambak में,
 11-94,TRY,live,1,s,"Ācāryas, saints & seers",Bengal,1750,c. 1750 CE,Rāmprasād Sen and Śākta songs of Bengal,रामप्रसाद सेन और श्यामा संगीत,6,ramprasad-sen,हाँ,स्रोत Tryambak में,match 1.17; live: Ramprasad Sen and Shyama Sangeet
 okb-live-salasar-balaji,OKB,live,1,t,OKB (live),"सालासर (चूरू, राजस्थान)",1754,,Salasar Balaji,सालासर बालाजी,,salasar-balaji,हाँ,,"live, Tryambak में मेल नहीं"
 11-84,TRY,live,1,t,Temples & tīrthas,Tryambak,1755,1755 CE,Tryambakeśvara temple rebuilt,त्र्यंबकेश्वर ज्योतिर्लिंग,7,trimbakeshwar,हाँ,स्रोत Tryambak में,match 0.99; live: Trimbakeshwar Jyotirlinga
-11-112,TRY,pending,1,s,"Ācāryas, saints & seers",Chhattisgarh,1756,1756 CE,"Ghāsīdās, founder of the Satnāmī movement",,7,,,स्रोत Tryambak में,
+11-112,TRY,live,1,s,"Ācāryas, saints & seers",Chhattisgarh,1756,1756 CE,"Ghāsīdās, founder of the Satnāmī movement",गुरु घासीदास,7,guru-ghasidas,नहीं,स्रोत Tryambak में,match 8.00; live: Guru Ghasidas
 11-95,TRY,pending,1,u,Temples & tīrthas,Bengal,1757,1757 CE,Durgā Pūjā becomes Bengal's great public festival,दुर्गा पूजा,8,,,स्रोत Tryambak में,
 11-105,TRY,pending,1,s,"Ācāryas, saints & seers",Tiruvārūr,1762,1762 CE,Śyāmā Śāstrī born,,8,,,स्रोत Tryambak में,
 11-103,TRY,pending,1,s,"Ācāryas, saints & seers",Tiruvārūr,1767,1767 CE,Tyāgarāja born at Tiruvārūr,,9,,,स्रोत Tryambak में,
@@ -476,7 +478,7 @@ okb-live-tyagaraja,OKB,live,1,s,OKB (live),तिरुवारूर (तम�
 11-85,TRY,live,1,t,Temples & tīrthas,Maharashtra,1770,c. 1770 CE,Ghṛṣṇeśvara and Bhīmaśaṅkara restored,घृष्णेश्वर ज्योतिर्लिंग,8,grishneshwar,हाँ,स्रोत Tryambak में,match 8.00; live: Grishneshwar Jyotirlinga
 17-63,TRY,pending,1,t,Temples & tīrthas,Maharashtra,1770,c. 1770 CE,Marāṭhā ghāṭs and temples at Vāī and Māhulī,,7,,,स्रोत Tryambak में,
 17-64,TRY,pending,1,t,Temples & tīrthas,Kathmandu,1770,c. 1770 CE,Shāh patronage of Paśupatinātha and Hanumān Ḍhokā,,8,,,स्रोत Tryambak में,
-nb-17,TRY,live,1,t,Temples & tīrthas,Ḍākor,1770,c. 1770 CE,Raṇachoḍarāya temple built at Ḍākor,डाकोर के रणछोड़राय,5,dakor-ranchhodrai,नहीं,स्रोत Tryambak में,match 8.00; live: Ranchhodrai of Dakor
+nb-17,TRY,live,1,t,Temples & tīrthas,Ḍākor,1770,c. 1770 CE,Raṇachoḍarāya temple built at Ḍākor,डाकोर के रणछोड़राय,5,dakor-ranchhodrai,हाँ,स्रोत Tryambak में,match 8.00; live: Ranchhodrai of Dakor
 19-62,TRY,pending,1,s,"Ācāryas, saints & seers",Pune,1774,c. 1774 CE,Rāmśāstrī Prabhuṇe's judgment on Raghunāthrāv,,6,,,स्रोत Tryambak में,
 11-104,TRY,live,1,s,"Ācāryas, saints & seers",Tiruvārūr,1775,1775 CE,Muttusvāmi Dīkṣitar born,मुथुस्वामी दीक्षितर,7,muthuswami-dikshitar,हाँ,स्रोत Tryambak में,match 1.56; live: Muthuswami Dikshitar
 11-65,TRY,live,1,t,Temples & tīrthas,Kāśī,1780,1780 CE,Kāśī Viśvanātha rebuilt by Ahilyābāī,काशी विश्वनाथ मंदिर,6,kashi-vishwanath,हाँ,स्रोत Tryambak में,match 8.00; live: Kashi Vishwanath Temple
@@ -491,6 +493,7 @@ okb-live-bhimashankar,OKB,live,1,t,OKB (live),सह्याद्रि (प�
 nb-04,TRY,live,1,t,Temples & tīrthas,Mumbai,1801,1801 CE,Siddhivināyaka temple completed at Prabhādevī,मुंबई का सिद्धिविनायक,7,siddhivinayak,हाँ,स्रोत Tryambak में,"match 1.03; live: Siddhivinayak, Mumbai"
 17-61,TRY,live,1,t,Temples & tīrthas,Kolkata,1809,1809 CE,Kālīghāṭ temple in Kolkata,कोलकाता का कालीघाट,8,kalighat,हाँ,स्रोत Tryambak में,"match 1.45; live: Kalighat, Kolkata"
 okb-live-gangotri,OKB,live,1,t,OKB (live),गंगोत्री (उत्तराखंड),1810,,Gangotri Temple,गंगोत्री मंदिर,,gangotri,हाँ,,"live, Tryambak में मेल नहीं"
+okb-live-bonalu-festival,OKB,live,1,u,OKB (live),हैदराबाद-सिकंदराबाद (तेलंगाना),1815,,Bonalu,बोनालु,,bonalu-festival,नहीं,,"live, Tryambak में मेल नहीं"
 12-4,TRY,pending,1,t,Temples & tīrthas,Ahmedabad,1822,1822 CE,"Svāminārāyaṇa temple, Ahmedabad",,7,,,स्रोत Tryambak में,
 18-72,TRY,pending,1,-,Beyond Bhārata,Germany,1823,1823 CE,A. W. Schlegel's Latin Bhagavad Gītā,,8,,,स्रोत Tryambak में,
 16-100,TRY,pending,1,s,"Ācāryas, saints & seers",Tiruvanantapuram,1829,1829 CE,"Svāti Tirunāḷ, composer-king of Travancore",,7,,,स्रोत Tryambak में,
@@ -508,33 +511,33 @@ nb-19,TRY,pending,1,-,"Arts, sciences & letters",Oxford,1849,1849 CE,Max Müller
 12-21,TRY,live,1,t,Temples & tīrthas,Kolkata,1855,1855 CE,Dakṣiṇeśvara Kālī temple consecrated,दक्षिणेश्वर काली मंदिर,8,dakshineswar-kali-temple,हाँ,स्रोत Tryambak में,match 1.48; live: Dakshineswar Kali Temple
 16-102,TRY,live,1,s,"Ācāryas, saints & seers",Maharashtra,1856,1856 CE,Akkalkoṭ Svāmī Samartha,अक्कलकोट के स्वामी समर्थ,7,akkalkot-swami-samarth,हाँ,स्रोत Tryambak में,match 8.00; live: Swami Samarth of Akkalkot
 16-108,TRY,live,1,s,"Ācāryas, saints & seers",Rānīkhet,1861,1861 CE,Lāhiṛī Mahāśaya receives Kriyā Yoga,लाहिड़ी महाशय और क्रिया योग,6,lahiri-mahasaya,हाँ,स्रोत Tryambak में,match 2.02; live: Lahiri Mahasaya and Kriya Yoga
-12-34,TRY,live,1,s,"Ācāryas, saints & seers",Kolkata,1863,1863 CE,Birth of Vivekānanda in Calcutta,स्वामी विवेकानंद का जन्म,8,swami-vivekananda-janm,नहीं,स्रोत Tryambak में,match 8.00; live: Birth of Swami Vivekananda
+12-34,TRY,live,1,s,"Ācāryas, saints & seers",Kolkata,1863,1863 CE,Birth of Vivekānanda in Calcutta,स्वामी विवेकानंद का जन्म,8,swami-vivekananda-janm,हाँ,स्रोत Tryambak में,match 8.00; live: Birth of Swami Vivekananda
 12-35,TRY,pending,1,s,"Ācāryas, saints & seers",Dakṣiṇeśvara,1864,1864 CE,Tota Purī initiates Rāmakṛṣṇa,,8,,,स्रोत Tryambak में,
 nb-18,TRY,live,1,t,Temples & tīrthas,Vṛndāvana,1864,c. 1864 CE,Bāṅke Bihārī temple built at Vṛndāvana,वृंदावन का बांके बिहारी मंदिर,7,banke-bihari,हाँ,स्रोत Tryambak में,"match 1.79; live: Banke Bihari Temple, Vrindavan"
 12-143,TRY,pending,1,s,"Ācāryas, saints & seers",Vaḍalūr,1867,1867 CE,Rāmaliṅga Vaḷḷalār and the Vaḍalūr kitchen,,7,,,स्रोत Tryambak में,
 12-39,TRY,pending,1,s,"Ācāryas, saints & seers",Porbandar,1869,1869 CE,Birth of Mohandās Gāndhī at Porbandar,,7,,,स्रोत Tryambak में,
-16-106,TRY,pending,1,s,"Ācāryas, saints & seers",Bengal,1870,c. 1870 CE,Bhaktivinoda Ṭhākura revives Gauḍīya Vaiṣṇavism,,7,,,स्रोत Tryambak में,
+16-106,TRY,live,1,s,"Ācāryas, saints & seers",Bengal,1870,c. 1870 CE,Bhaktivinoda Ṭhākura revives Gauḍīya Vaiṣṇavism,भक्तिविनोद ठाकुर,7,bhaktivinoda-thakur,नहीं,स्रोत Tryambak में,match 8.00; live: Bhaktivinoda Thakur
 12-42,TRY,pending,1,s,"Ācāryas, saints & seers",Kolkata,1872,1872 CE,Birth of Aurobindo Ghose in Calcutta,,7,,,स्रोत Tryambak में,
 16-103,TRY,live,1,s,"Ācāryas, saints & seers",Vidarbha,1878,1878 CE,Gajānan Mahārāj of Śegāv,"गजानन महाराज, शेगाँव",7,gajanan-maharaj,हाँ,स्रोत Tryambak में,"match 1.57; live: Gajanan Maharaj, Shegaon"
 12-48,TRY,pending,1,s,"Ācāryas, saints & seers",Tamil Nadu,1879,1879 CE,Birth of Ramaṇa Maharṣi at Tirucuḻi,,7,,,स्रोत Tryambak में,
-12-49,TRY,live,1,s,"Ācāryas, saints & seers",Dakṣiṇeśvara,1881,1881 CE,Narendra meets Rāmakṛṣṇa,नरेंद्र की श्रीरामकृष्ण से भेंट,8,ramakrishna-vivekananda-bhent,नहीं,स्रोत Tryambak में,match 8.00; live: Narendra Meets Sri Ramakrishna
+12-49,TRY,live,1,s,"Ācāryas, saints & seers",Dakṣiṇeśvara,1881,1881 CE,Narendra meets Rāmakṛṣṇa,नरेंद्र की श्रीरामकृष्ण से भेंट,8,ramakrishna-vivekananda-bhent,हाँ,स्रोत Tryambak में,match 8.00; live: Narendra Meets Sri Ramakrishna
 12-52,TRY,pending,1,s,"Ācāryas, saints & seers",Ajmer,1883,1883 CE,Dayānanda dies at Ajmer,,8,,,स्रोत Tryambak में,
 12-55,TRY,pending,1,s,"Ācāryas, saints & seers",Kolkata,1886,1886 CE,Death of Rāmakṛṣṇa at Kāśīpur,,8,,,स्रोत Tryambak में,
 17-71,TRY,pending,1,s,"Ācāryas, saints & seers",Kolkata,1886,c. 1886 CE,Śāradā Devī guides the Rāmakṛṣṇa order,,6,,,स्रोत Tryambak में,
-16-107,TRY,pending,1,s,"Ācāryas, saints & seers",Kāśī,1887,1887 CE,Trailaṅga Svāmī of Kāśī,,7,,,स्रोत Tryambak में,
+16-107,TRY,live,1,s,"Ācāryas, saints & seers",Kāśī,1887,1887 CE,Trailaṅga Svāmī of Kāśī,काशी के त्रैलंग स्वामी,7,trailanga-swami,नहीं,स्रोत Tryambak में,match 8.00; live: Trailanga Swami of Kashi
 12-144,TRY,pending,1,s,"Ācāryas, saints & seers",Gujarat,1891,1891 CE,Śrīmad Rājacandra and Gāndhī,,8,,,स्रोत Tryambak में,
 12-60,TRY,pending,1,s,"Ācāryas, saints & seers",Mhow,1891,1891 CE,Birth of B. R. Ambedkar at Mhow,,7,,,स्रोत Tryambak में,
-12-61,TRY,pending,1,s,"Ācāryas, saints & seers",Kanyākumārī,1892,1892 CE,Vivekānanda at Kanyākumārī,,8,,,स्रोत Tryambak में,
+12-61,TRY,live,1,s,"Ācāryas, saints & seers",Kanyākumārī,1892,1892 CE,Vivekānanda at Kanyākumārī,कन्याकुमारी की शिला पर विवेकानंद,8,vivekananda-kanyakumari-rock,नहीं,स्रोत Tryambak में,match 8.00; live: Vivekananda on the Rock at Kanyakumari
 12-63,TRY,pending,1,u,"Reform, law & nation",Pune,1893,1893 CE,Ṭiḷak promotes the public Gaṇeśa festival,गणेश चतुर्थी — सार्वजनिक उत्सव,7,,,स्रोत Tryambak में,
 12-64,TRY,pending,1,s,"Ācāryas, saints & seers",South Africa,1893,1893 CE,Gāndhī thrown off the train at Pietermaritzburg,,8,,,स्रोत Tryambak में,
 12-65,TRY,pending,1,s,"Ācāryas, saints & seers",Baroda,1893,1893 CE,Aurobindo returns to Baroda,,8,,,स्रोत Tryambak में,
-12-69,TRY,live,1,s,"Ācāryas, saints & seers","Madurai, Tiruvaṇṇāmalai",1896,1896 CE,Ramaṇa's death-experience at Madurai,रमण महर्षि का आत्म-बोध,7,ramana-maharshi-atma-bodh,नहीं,स्रोत Tryambak में,match 8.00; live: Ramana Maharshi's Awakening
+12-69,TRY,live,1,s,"Ācāryas, saints & seers","Madurai, Tiruvaṇṇāmalai",1896,1896 CE,Ramaṇa's death-experience at Madurai,रमण महर्षि का आत्म-बोध,7,ramana-maharshi-atma-bodh,हाँ,स्रोत Tryambak में,match 8.00; live: Ramana Maharshi's Awakening
 12-72,TRY,pending,1,s,"Ācāryas, saints & seers",Kolkata,1898,1898 CE,Sister Niveditā arrives in Calcutta,,8,,,स्रोत Tryambak में,
 okb-live-belur-math,OKB,live,1,t,OKB (live),"बेलूर (हावड़ा, बंगाल)",1898,,Belur Math,बेलूर मठ,,belur-math,हाँ,,"live, Tryambak में मेल नहीं"
 18-88,TRY,pending,1,t,Temples & tīrthas,Belūr,1901,1901 CE,Vivekānanda begins Durgā Pūjā at Belūr,,8,,,स्रोत Tryambak में,
 12-75,TRY,pending,1,s,"Ācāryas, saints & seers",Belūr,1902,1902 CE,Death of Vivekānanda at Belūr Maṭh,,8,,,स्रोत Tryambak में,
 17-73,TRY,pending,1,t,Temples & tīrthas,Odisha,1903,1903 CE,British fill Koṇārka's jagamohana with sand,,7,,,स्रोत Tryambak में,
-12-140,TRY,pending,1,s,"Ācāryas, saints & seers",Kāñcīpuram,1907,1907 CE,Candraśekharendra Sarasvatī ascends the Kāñcī Pīṭha,,6,,,स्रोत Tryambak में,
+12-140,TRY,live,1,s,"Ācāryas, saints & seers",Kāñcīpuram,1907,1907 CE,Candraśekharendra Sarasvatī ascends the Kāñcī Pīṭha,कांची परमाचार्य का पीठारोहण,6,kanchi-paramacharya,नहीं,स्रोत Tryambak में,match 8.00; live: The Kanchi Paramacharya Takes the Seat
 16-116,TRY,pending,1,s,"Ācāryas, saints & seers",Tiruvaṇṇāmalai,1907,1907 CE,Gaṇapati Muni names Ramaṇa,,6,,,स्रोत Tryambak में,
 12-83,TRY,pending,1,-,Scriptures & texts,Mandalay,1910,1910 CE,Ṭiḷak writes Gītā Rahasya at Mandalay,,8,,,स्रोत Tryambak में,
 12-88,TRY,live,1,s,"Ācāryas, saints & seers",Pondicherry,1910,1910 CE,Aurobindo arrives at Pondicherry,"श्री अरविंद, पुदुचेरी",8,sri-aurobindo,हाँ,स्रोत Tryambak में,"match 8.00; live: Sri Aurobindo, Puducherry"
@@ -550,7 +553,7 @@ okb-live-paramahansa-yogananda,OKB,live,1,s,OKB (live),अमेरिका,192
 12-105,TRY,pending,1,-,"Arts, sciences & letters",Gorakhpur,1923,1923 CE,Gītā Press founded,,7,,,स्रोत Tryambak में,
 12-138,TRY,live,1,s,"Ācāryas, saints & seers",Dhaka,1924,c. 1924 CE,Ānandamayī Mā recognised at Dhaka,माँ आनंदमयी,7,anandamayi-ma,हाँ,स्रोत Tryambak में,match 8.00; live: Anandamayi Ma
 16-118,TRY,pending,1,s,"Ācāryas, saints & seers",Purī,1925,1925 CE,Bhāratī Kṛṣṇa Tīrtha becomes Purī Śaṅkarācārya,,5,,,स्रोत Tryambak में,
-12-114,TRY,pending,1,s,"Ācāryas, saints & seers",Kerala,1928,1928 CE,Death of Nārāyaṇa Guru,,7,,,स्रोत Tryambak में,
+12-114,TRY,live,1,s,"Ācāryas, saints & seers",Kerala,1928,1928 CE,Death of Nārāyaṇa Guru,नारायण गुरु और अरुविप्पुरम प्रतिष्ठा,7,narayana-guru-aruvippuram,नहीं,स्रोत Tryambak में,match 8.00; live: Narayana Guru and the Aruvippuram Consecration
 17-77,TRY,pending,1,t,Temples & tīrthas,Ṛṣikeśa,1929,1929 CE,Lakṣmaṇa Jhūlā bridge built at Ṛṣikeśa,,7,,,स्रोत Tryambak में,
 16-121,TRY,pending,1,s,"Ācāryas, saints & seers",Kerala,1931,1931 CE,Svāmī Rāmdās founds Ānandāśram,,6,,,स्रोत Tryambak में,
 18-76,TRY,pending,1,-,Scriptures & texts,Dhuḷe,1932.3,1932.3 CE,Vinobā's Gītā talks at Dhuḷe jail,,7,,,स्रोत Tryambak में,
@@ -598,6 +601,7 @@ okb-live-neem-karoli-baba,OKB,live,1,s,OKB (live),कैंची धाम (न
 13-82,TRY,live,1,t,Temples & tīrthas,Delhi,2005,2005 CE,"Akṣardhām, New Delhi",दिल्ली का स्वामीनारायण अक्षरधाम,8,akshardham-delhi,हाँ,स्रोत Tryambak में,"match 1.32; live: Swaminarayan Akshardham, Delhi"
 18-109,TRY,pending,1,t,Temples & tīrthas,Pakistan,2005.3,2005.3 CE,Kaṭās Rāj restoration,,6,,,स्रोत Tryambak में,
 13-89,TRY,pending,1,-,"Reform, law & nation",Jammu,2008.4,2008.4 CE,Amarnāth land agitation,,5,,,स्रोत Tryambak में,
+okb-live-attukal-pongala,OKB,live,1,u,OKB (live),तिरुवनंतपुरम (केरल),2009,,Attukal Pongala,आट्टुकाल पोंगाला,,attukal-pongala,नहीं,,"live, Tryambak में मेल नहीं"
 17-95,TRY,pending,1,t,Temples & tīrthas,Tañjāvūr,2010,2010 CE,Tañjāvūr Big Temple turns one thousand,,8,,,स्रोत Tryambak में,
 13-92,TRY,pending,1,t,Temples & tīrthas,Tiruvanantapuram,2011,2011 CE,Padmanābhasvāmī temple vaults opened,,6,,,स्रोत Tryambak में,
 13-93,TRY,pending,1,s,"Ācāryas, saints & seers",Andhra Pradesh,2011.3,2011.3 CE,Death of Satya Sāī Bābā,,8,,,स्रोत Tryambak में,
@@ -607,7 +611,7 @@ okb-live-neem-karoli-baba,OKB,live,1,s,OKB (live),कैंची धाम (न
 13-95,TRY,pending,1,t,Temples & tīrthas,Prayāga,2013.1,2013.1 CE,"Mahā Kumbha at Prayāga, 2013",,8,,,स्रोत Tryambak में,
 17-99,TRY,live,1,t,Temples & tīrthas,Ujjain,2016,2016 CE,Siṃhastha at Ujjain,उज्जैन सिंहस्थ कुंभ,7,ujjain-simhastha-2028,हाँ,स्रोत Tryambak में,match 1.23; live: Ujjain Simhastha Kumbh
 13-100,TRY,pending,1,t,Temples & tīrthas,Jeju,2017,2017 CE,Kumbha Melā inscribed by UNESCO,,7,,,स्रोत Tryambak में,
-13-101,TRY,pending,1,t,Temples & tīrthas,Coimbatore,2017.1,2017.1 CE,Ādiyogī unveiled,,8,,,स्रोत Tryambak में,
+13-101,TRY,live,1,t,Temples & tīrthas,Coimbatore,2017.1,2017.1 CE,Ādiyogī unveiled,"आदियोगी, ईशा योग केंद्र",8,adiyogi-coimbatore,नहीं,स्रोत Tryambak में,match 8.00; live: Adiyogi at the Isha Yoga Centre
 17-100,TRY,pending,1,t,Temples & tīrthas,"India, Nepal",2018,2018 CE,Rāmāyaṇa Circuit and Janakpur–Ayodhyā link,,7,,,स्रोत Tryambak में,
 13-104,TRY,pending,1,t,Temples & tīrthas,Gujarat,2018.8,2018.8 CE,Statue of Unity,,8,,,स्रोत Tryambak में,
 13-105,TRY,pending,1,t,Temples & tīrthas,Prayāgrāj,2019,2019 CE,Ardha Kumbha at Prayāgrāj,,8,,,स्रोत Tryambak में,
@@ -617,12 +621,12 @@ okb-live-neem-karoli-baba,OKB,live,1,s,OKB (live),कैंची धाम (न
 17-94,TRY,pending,1,-,"Reform, law & nation",Tamil Nadu,2020.1,2020.1 CE,Tañjāvūr kumbhābhiṣeka in Tamil and Sanskrit,,8,,,स्रोत Tryambak में,
 13-110,TRY,pending,1,t,Temples & tīrthas,Telangana,2021,2021 CE,Rāmappa Temple inscribed by UNESCO,,8,,,स्रोत Tryambak में,
 13-111,TRY,pending,1,t,Temples & tīrthas,Kedāranātha,2021.85,2021.85 CE,Śaṅkarācārya samādhi restored at Kedāranātha,,7,,,स्रोत Tryambak में,
-13-112,TRY,pending,1,t,Temples & tīrthas,Kāśī,2021.95,2021.95 CE,Kāśī Viśvanātha Corridor,,8,,,स्रोत Tryambak में,
+13-112,TRY,live,1,t,Temples & tīrthas,Kāśī,2021.95,2021.95 CE,Kāśī Viśvanātha Corridor,श्री काशी विश्वनाथ धाम,8,kashi-vishwanath-dham-corridor,नहीं,स्रोत Tryambak में,match 1.41; live: Shri Kashi Vishwanath Dham
 13-113,TRY,pending,1,t,Temples & tīrthas,Kolkata,2021.97,2021.97 CE,Durgā Pūjā inscribed by UNESCO,,7,,,स्रोत Tryambak में,
-13-115,TRY,pending,1,t,Temples & tīrthas,Hyderabad,2022,2022 CE,Statue of Equality,,6,,,स्रोत Tryambak में,
+13-115,TRY,live,1,t,Temples & tīrthas,Hyderabad,2022,2022 CE,Statue of Equality,स्टैच्यू ऑफ़ इक्वेलिटी — रामानुजाचार्य,6,statue-of-equality-ramanuja,नहीं,स्रोत Tryambak में,"match 1.42; live: Statue of Equality, Ramanujacharya"
 17-98,TRY,pending,1,t,Temples & tīrthas,Telangana,2022.2,2022.2 CE,Yādādri temple reopens after rebuilding,,8,,,स्रोत Tryambak में,
 17-103,TRY,pending,1,t,Temples & tīrthas,Gujarat,2022.46,2022.46 CE,Flag raised on Pāvāgaḍh Kālikā temple,,8,,,स्रोत Tryambak में,
-13-117,TRY,pending,1,t,Temples & tīrthas,Ujjain,2022.8,2022.8 CE,Mahākāl Lok,,8,,,स्रोत Tryambak में,
+13-117,TRY,live,1,t,Temples & tīrthas,Ujjain,2022.8,2022.8 CE,Mahākāl Lok,"श्री महाकाल लोक, उज्जैन",8,mahakal-lok-ujjain,नहीं,स्रोत Tryambak में,"match 1.14; live: Shri Mahakal Lok, Ujjain"
 17-104,TRY,pending,1,t,Temples & tīrthas,Uttarakhand,2023.5,2023.5 CE,Cār Dhām yātrā sets attendance record,,7,,,स्रोत Tryambak में,
 13-121,TRY,pending,1,t,Temples & tīrthas,"Delhi, Karnataka",2023.7,2023.7 CE,G20 Naṭarāja and Hoysaḷa temples inscribed,,9,,,स्रोत Tryambak में,
 17-105,TRY,pending,1,t,Temples & tīrthas,Oṃkāreśvara,2023.72,2023.72 CE,Statue of Oneness unveiled at Oṃkāreśvara,,7,,,स्रोत Tryambak में,
@@ -1089,7 +1093,7 @@ nb-23,TRY,pending,2,-,Scriptures & texts,Vijayanagara,1515,c. 1515 CE,Kṛṣṇ
 16-97,TRY,pending,2,-,Sampradāyas & institutions,Kāverī delta,1780,c. 1780 CE,"Tiruvāvaḍuturai, Dharmapuram and the Ādhīnams",,7,,,स्रोत Tryambak में,
 11-113,TRY,pending,2,-,Sampradāyas & institutions,"Rajasthan, Ayodhyā",1790,c. 1790 CE,Rāmasnehī and Rāmānandī centres,,8,,,स्रोत Tryambak में,
 11-99,TRY,pending,2,-,Scriptures & texts,Kolkata,1794,1794 CE,Jones's Institutes of Hindu Law,,8,,,स्रोत Tryambak में,
-nb-05,TRY,pending,2,-,Sampradāyas & institutions,Thrissur,1796,c. 1796 CE,Sakthan Thampuran begins Thrissur Pooram,,7,,,स्रोत Tryambak में,
+nb-05,TRY,live,2,-,Sampradāyas & institutions,Thrissur,1796,c. 1796 CE,Sakthan Thampuran begins Thrissur Pooram,त्रिशूर पूरम,7,thrissur-pooram,नहीं,स्रोत Tryambak में,match 1.21; live: Thrissur Pooram
 11-102,TRY,pending,2,-,Sampradāyas & institutions,Gujarat,1801,1801 CE,Svāminārāyaṇa Sampradāya begins,,6,,,स्रोत Tryambak में,
 16-95,TRY,pending,2,-,Sampradāyas & institutions,Karnataka,1817,1817 CE,Māṇik Prabhu and the Sakalamata Sampradāya,,7,,,स्रोत Tryambak में,
 12-5,TRY,pending,2,-,Scriptures & texts,Gujarat,1826,1826 CE,Śikṣāpatrī and Vacanāmṛta,,8,,,स्रोत Tryambak में,
