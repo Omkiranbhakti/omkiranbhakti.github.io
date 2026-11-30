@@ -1,2 +1,2 @@
-cand
-# batch-08: 50 new cards + 3 batch-07 cards without image
+build
+# batch-07 + batch-08 images (approved gallery)
