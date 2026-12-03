@@ -1,6 +1,6 @@
 # OmKiran Bhakti
 
-> Hindi devotional website of the OmKiran Bhakti YouTube channel: 165 traditional aartis, chalisas, stotras, mantras and vrat kathas with line-by-line plain-Hindi meanings; a daily Hindu panchang (New Delhi); festival dates computed from tithi rules; city-wise festival timings for 65+ Indian cities and the diaspora; and a free online jaap mala.
+> Hindi devotional website of the OmKiran Bhakti YouTube channel: 168 traditional aartis, chalisas, stotras, mantras and vrat kathas with line-by-line plain-Hindi meanings; a daily Hindu panchang (New Delhi); festival dates computed from tithi rules; city-wise festival timings for 65+ Indian cities and the diaspora; and a free online jaap mala.
 
 Official YouTube channel: https://www.youtube.com/@OmKiranBhakti
 Panchang method: sidereal (Lahiri ayanamsa) positions from PyEphem, udaya tithi, purnimanta months; festivals follow their traditional kaal rule (sunrise, pradosh, moonrise, nishita).
@@ -87,7 +87,7 @@ Panchang method: sidereal (Lahiri ayanamsa) positions from PyEphem, udaya tithi,
 - [रघुपति राघव राजाराम — harmonium notes](https://omkiranbhakti.com/raghupati-raghav-raja-ram-harmonium-notes.html): sargam notes of Raghupati Raghav Raja Ram for harmonium, with a player and practice mode
 
 ## Daily tools (updated every day)
-- [आज का चौघड़िया — 2 दिसंबर 2026 शुभ मुहूर्त, राहु काल (65 शहर) | OmKiran Bhakti](https://omkiranbhakti.com/aaj-ka-choghadiya.html): choghadiya, Rahu kaal, Abhijit for 65 Indian cities
+- [आज का चौघड़िया — 3 दिसंबर 2026 शुभ मुहूर्त, राहु काल (65 शहर) | OmKiran Bhakti](https://omkiranbhakti.com/aaj-ka-choghadiya.html): choghadiya, Rahu kaal, Abhijit for 65 Indian cities
 - [जन्म तिथि, राशि और नाम अक्षर कैलकुलेटर — जन्म तारीख़ से हिंदू तिथि जानें | OmKiran Bhakti](https://omkiranbhakti.com/janm-tithi-rashi-calculator.html): birth tithi, nakshatra, moon sign, naam akshar and next tithi-birthday from a birth date (runs in the browser)
 - [पंचक कब है? 2026–2027 पंचक की पूरी लिस्ट, प्रकार और समय | OmKiran Bhakti](https://omkiranbhakti.com/panchak-kab-hai.html)
 - [भद्रा कब से कब तक है? आज, कल और अगली भद्रा का समय | OmKiran Bhakti](https://omkiranbhakti.com/bhadra-kaal.html)
@@ -233,6 +233,9 @@ Panchang method: sidereal (Lahiri ayanamsa) positions from PyEphem, udaya tithi,
 - [मानुस हौं तो वही रसखानि — रसखान — पूरे बोल और भावार्थ | OmKiran Bhakti](https://omkiranbhakti.com/manus-haun-to-wahi-raskhan.html)
 - [या लकुटी अरु कामरिया पर — रसखान — पूरे बोल और भावार्थ | OmKiran Bhakti](https://omkiranbhakti.com/ya-lakuti-aru-kamariya-par.html)
 - [सेस गनेस महेस दिनेस — रसखान — पूरे बोल और भावार्थ | OmKiran Bhakti](https://omkiranbhakti.com/ses-ganes-mahes-dines.html)
+- [रघुबर तुमको मेरी लाज — तुलसीदास — पूरे बोल और भावार्थ | OmKiran Bhakti](https://omkiranbhakti.com/raghubar-tumko-meri-laj.html)
+- [अब मैं नाच्यौ बहुत गोपाल — सूरदास — पूरे बोल और भावार्थ | OmKiran Bhakti](https://omkiranbhakti.com/ab-main-nachyo-bahut-gopal.html)
+- [बीत गये दिन भजन बिना रे — कबीरदास — पूरे बोल और भावार्थ | OmKiran Bhakti](https://omkiranbhakti.com/beet-gaye-din-bhajan-bina-re.html)
 - [मइया चलली कैलाश — माँ दुर्गा बिदाई गीत — पूरे बोल और हिंदी अर्थ | OmKiran Bhakti](https://omkiranbhakti.com/maiya-challi-kailash.html)
 - [करवा माता की आरती — ॐ जय करवा मैया, बोल और अर्थ | OmKiran Bhakti](https://omkiranbhakti.com/karwa-mata-aarti.html)
 - [कुबेर जी की आरती — ॐ जय यक्ष कुबेर हरे, बोल और अर्थ | OmKiran Bhakti](https://omkiranbhakti.com/kuber-aarti.html)
@@ -275,7 +278,7 @@ Panchang method: sidereal (Lahiri ayanamsa) positions from PyEphem, udaya tithi,
 - [आज का पंचांग — तिथि, शुभ मुहूर्त, राहु काल और त्योहार | OmKiran Bhakti](https://omkiranbhakti.com/aaj-ka-panchang.html): daily Hindu panchang for New Delhi (tithi, nakshatra, muhurat, Rahu kaal), updated every day
 - [हिंदू त्योहार कैलेंडर 2026–2027 — व्रत और त्योहारों की तारीख़ें | OmKiran Bhakti](https://omkiranbhakti.com/tyohar-calendar.html)
 - [एकादशी 2026–2027 — सभी एकादशी की तारीख़, नाम और पारण समय | OmKiran Bhakti](https://omkiranbhakti.com/ekadashi-2026-2027.html)
-- [पूर्णिमा और अमावस्या 2026–2027 — तारीख़ और तिथि समय | OmKiran Bhakti](https://omkiranbhakti.com/purnima-amavasya-2026-2027.html)
+- [अगली पूर्णिमा और अमावस्या कब है? 2026–2027 की तारीख़ और तिथि समय | OmKiran Bhakti](https://omkiranbhakti.com/purnima-amavasya-2026-2027.html)
 - [शरद पूर्णिमा 2026 / 2027 कब है? तारीख़, तिथि और शुभ समय | OmKiran Bhakti](https://omkiranbhakti.com/sharad-purnima-kab-hai.html)
 - [करवा चौथ 2026 / 2027 कब है? तारीख़, तिथि और शुभ समय (Karwa Chauth) | OmKiran Bhakti](https://omkiranbhakti.com/karwa-chauth-kab-hai.html)
 - [अहोई अष्टमी 2026 / 2027 कब है? तारीख़, तिथि और शुभ समय (Ahoi Ashtami) | OmKiran Bhakti](https://omkiranbhakti.com/ahoi-ashtami-kab-hai.html)
