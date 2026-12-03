@@ -5,6 +5,9 @@ mokshada-ekadashi-katha.html
 dattatreya-jayanti-katha.html
 purnima-amavasya-2026-2027.html
 kharmas-kab-hai.html
+raghubar-tumko-meri-laj.html
+ab-main-nachyo-bahut-gopal.html
+beet-gaye-din-bhajan-bina-re.html
 # --- re-request 2026-11-26: live darshan pages now have timings/aarti/VIP ticket box + live-now badge (most searched first) ---
 mahakal-live-darshan.html
 ram-mandir-live-darshan.html
