@@ -463,13 +463,19 @@ for key, name, month, paksha, n, kaal, off, meaning in EKA_RULES:
 def pa_rows(lst):
     return "".join(f"<tr><th scope=\"row\">{hdate_w(p)}</th><td>{pu}</td><td>{hhmm(s0)}, {s0.day} {MONTHS_HI[s0.month]} से {hhmm(e0)}, {e0.day} {MONTHS_HI[e0.month]} तक</td></tr>" for p, s0, e0, pu in lst)
 npu = next((x for x in PURNIMA if x[0] >= TODAY_D), PURNIMA[-1]); nam = next((x for x in AMAVASYA if x[0] >= TODAY_D), AMAVASYA[-1])
-add("purnima-amavasya-2026-2027.html", "पूर्णिमा और अमावस्या 2026–2027 — तारीख़ और तिथि समय | OmKiran Bhakti",
+_pa_faq = [("अगली पूर्णिमा कब है?", f"अगली पूर्णिमा {hdate_w(npu[0])} को है ({npu[3]} पूर्णिमा)। पूर्णिमा तिथि {hhmm(npu[1])}, {npu[1].day} {MONTHS_HI[npu[1].month]} से {hhmm(npu[2])}, {npu[2].day} {MONTHS_HI[npu[2].month]} तक है (नई दिल्ली)।"),
+           ("अगली अमावस्या कब है?", f"अगली अमावस्या {hdate_w(nam[0])} को है ({nam[3]} अमावस्या)। अमावस्या तिथि {hhmm(nam[1])}, {nam[1].day} {MONTHS_HI[nam[1].month]} से {hhmm(nam[2])}, {nam[2].day} {MONTHS_HI[nam[2].month]} तक है (नई दिल्ली)।"),
+           ("पूर्णिमा का व्रत किस दिन रखें?", "पूर्णिमा का व्रत अक्सर उस दिन रखा जाता है जिस शाम चंद्रोदय के समय पूर्णिमा तिथि हो, इसलिए कभी-कभी व्रत एक दिन पहले पड़ता है। स्नान-दान उदया तिथि वाले दिन (ऊपर की तारीख़) किया जाता है।"),
+           ("अमावस्या पर क्या करते हैं?", "अमावस्या पर पितरों के लिए तर्पण, दान, पीपल के पेड़ के नीचे दीपक और नदी स्नान का महत्व माना जाता है। इस दिन नए मांगलिक काम आमतौर पर शुरू नहीं किए जाते।"),
+           ("एक साल में कितनी पूर्णिमा और अमावस्या होती हैं?", "आमतौर पर 12-12, यानी हर महीने एक पूर्णिमा और एक अमावस्या। जिस साल अधिक मास होता है, उसमें 13 हो जाती हैं।")]
+add("purnima-amavasya-2026-2027.html", "अगली पूर्णिमा और अमावस्या कब है? 2026–2027 की तारीख़ और तिथि समय | OmKiran Bhakti",
     f"2026–2027 की सभी पूर्णिमा और अमावस्या की तारीख़ें, तिथि शुरू-समाप्त होने का समय (नई दिल्ली)। अगली पूर्णिमा {hdate(npu[0])}, अगली अमावस्या {hdate(nam[0])}।"[:160],
-    f'''{band("पूर्णिमा और अमावस्या", f"अगली पूर्णिमा <strong>{hdate_w(npu[0])}</strong> ({npu[3]}) और अगली अमावस्या <strong>{hdate_w(nam[0])}</strong> ({nam[3]}) को है।", "पूर्णिमा-अमावस्या", *ART["shivaarti"], "पूर्णिमा")}
+    f'''{band("अगली पूर्णिमा और अमावस्या कब है?", f"अगली पूर्णिमा <strong>{hdate_w(npu[0])}</strong> ({npu[3]}) और अगली अमावस्या <strong>{hdate_w(nam[0])}</strong> ({nam[3]}) को है।", "पूर्णिमा-अमावस्या", *ART["shivaarti"], "पूर्णिमा")}
 <section><div class="wrap">{sec_head("पूर्णिमा")}<div class="tbl"><table class="ptable"><thead><tr><th>तारीख़</th><th>मास</th><th>तिथि</th></tr></thead><tbody>{pa_rows(PURNIMA)}</tbody></table></div></div></section>
 <section class="band"><div class="wrap">{sec_head("अमावस्या")}<div class="tbl"><table class="ptable"><thead><tr><th>तारीख़</th><th>मास</th><th>तिथि</th></tr></thead><tbody>{pa_rows(AMAVASYA)}</tbody></table></div>
-<p class="pc-note">उदया तिथि के नियम से, नई दिल्ली के अनुसार। पूर्णिमा व्रत कभी-कभी एक दिन पहले (चंद्रोदय के समय पूर्णिमा होने पर) रखा जाता है।</p></div></section>''',
-    crumbs="पूर्णिमा-अमावस्या", active="tyohar-calendar.html")
+<p class="pc-note">उदया तिथि के नियम से, नई दिल्ली के अनुसार। पूर्णिमा व्रत कभी-कभी एक दिन पहले (चंद्रोदय के समय पूर्णिमा होने पर) रखा जाता है।</p></div></section>
+{faq_html(_pa_faq)}''',
+    crumbs="पूर्णिमा-अमावस्या", active="tyohar-calendar.html", ld=[faq_ld(_pa_faq)])
 
 # ---------- daily share message (WhatsApp / Telegram) ----------
 fest_today = DAYFEST.get(TODAY_D, [])

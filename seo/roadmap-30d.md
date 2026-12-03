@@ -1,4 +1,4 @@
-# 30-day content roadmap (28 Oct – 27 Nov 2026)
+# 30-day content roadmap (28 Oct 2026 – 11 Feb 2027; rows 17–26 added 3 Dec 2026)
 
 Method: upcoming festivals (src/fest_years.json) × what people search (Google suggest / People also ask pattern) × what the site already has.
 Rule: publish each page at least 7–10 days before its festival, link it from the festival's "kab hai" page, and queue it for indexing the same day.
@@ -25,6 +25,17 @@ Search Console query data is not used yet (the browser was offline on 27 Oct). R
 | 15 | 25 Nov | vivah-panchami-katha.html | informational | 14 Dec | done 2026-11-15 |
 | 16 | ongoing | darshan guide pages: add 5 more temples (Somnath, Omkareshwar, Banke Bihari, Shirdi, Jagannath Puri) | informational / travel | evergreen | done 2026-11-20: somnath-darshan.html, omkareshwar-darshan.html done 2026-11-16; banke-bihari-darshan.html, shirdi-sai-baba-darshan.html done 2026-11-18 ; jagannath-puri-darshan.html done 2026-11-20; EN for all three added 2026-11-22 — all 5 temples done |
 
+| 17 | 10 Dec 2026 | mokshada-ekadashi-katha.html: Mokshada Ekadashi katha + Gita Jayanti puja vidhi, parana (parent gita-jayanti-kab-hai.html) | informational | 20 Dec | done 2026-12-03 |
+| 18 | 13 Dec 2026 | dattatreya-jayanti-katha.html: Datta janm katha, pradosh puja vidhi, mantra, 24 guru, Datta dham | informational | 23 Dec | done 2026-12-03 |
+| 19 | 24 Dec 2026 | saphala-ekadashi-katha.html: katha (Raja Mahishmat / Lumpak), vidhi, parana (parent saphala-ekadashi-kab-hai.html) | informational | 3 Jan 2027 | todo |
+| 20 | 3 Jan 2027 | lohri-kab-hai.html: Lohri = the night before Makar Sankranti (take the date from makar-sankranti-kab-hai.html, write "लगभग" if unsure), bonfire, Dulla Bhatti story, traditional folk songs only (parent makar-sankranti-kab-hai.html) | informational | Jan 2027 | todo |
+| 21 | 4 Jan 2027 | makar-sankranti-daan-snan.html: punya kaal, snan-daan, til-gud, khichdi, kite flying, regional names (Pongal, Uttarayan, Bihu); samagri link (parent makar-sankranti-kab-hai.html) | informational / commercial | 15 Jan 2027 | todo |
+| 22 | 9 Jan 2027 | paush-putrada-ekadashi-katha.html: katha (Raja Suketuman), vidhi, parana (parent paush-putrada-ekadashi-kab-hai.html) | informational | 19 Jan 2027 | todo |
+| 23 | 14 Jan 2027 | sakat-chauth-katha.html: Sakat Chauth katha, vidhi, til-kut, moonrise time from the site (parent sakat-chauth-kab-hai.html) | informational | 25 Jan 2027 | todo |
+| 24 | 22 Jan 2027 | shattila-ekadashi-katha.html: katha, the 6 uses of til, vidhi, parana (parent shattila-ekadashi-kab-hai.html) | informational | 2 Feb 2027 | todo |
+| 25 | 26 Jan 2027 | mauni-amavasya-snan-daan.html: maun vrat, snan-daan, Prayagraj Magh Mela (parent mauni-amavasya-kab-hai.html) | informational / travel | 6 Feb 2027 | todo |
+| 26 | 31 Jan 2027 | saraswati-puja-vidhi.html: Vasant Panchami Saraswati puja vidhi, samagri, vidyarambh, yellow colour (parent vasant-panchami-kab-hai.html) | informational / commercial | 11 Feb 2027 | todo |
+
 Every new page needs:
 - An FAQ (5–8 real questions) with FAQPage schema.
 - Internal links to the festival's "kab hai" page, its aarti or katha, and the live darshan page.
@@ -39,11 +50,11 @@ The real questions people typed when our pages appeared. Ordered by opportunity:
 |---|---|---|---|
 | Bhadra questions are the biggest topic ("bhadra kab se kab tak", "kal bhadra hai kya") | ~400 impressions, position 5–10, almost 0 clicks | bhadra-kaal.html title → "भद्रा कब से कब तक है?", description with end time, new FAQ "क्या कल भद्रा है?" | done 27 Oct |
 | Karwa Chauth samagri list (~40 variants) | ~150 impressions, position 9–11 | festival is on 29 Oct; before Karwa Chauth 2027, add the exact phrases ("kya kya saman lagta hai", "saman list") as FAQ | later |
-| Purnima / amavasya kab hai | ~50 impressions, position 6–10 | make purnima-amavasya-2026-2027.html answer "अगली पूर्णिमा / अमावस्या कब है" at the top | todo |
-| Kharmas / malmas 2027 | ~40 impressions, position 6–9 | kharmas page: add FAQ for the March 2027 kharmas and "मलमास" | todo |
-| Sant bhajan meanings (Jau kahan taji charan, Man pachtai hai, Maya maha thagni) | position 2–11 | more Surdas / Kabir / Tulsi bhajan pages with meaning | todo |
+| Purnima / amavasya kab hai | ~50 impressions, position 6–10 | make purnima-amavasya-2026-2027.html answer "अगली पूर्णिमा / अमावस्या कब है" at the top | done 2026-12-03 (h1, title + 5 FAQ with FAQPage schema, computed daily) |
+| Kharmas / malmas 2027 | ~40 impressions, position 6–9 | kharmas page: add FAQ for the March 2027 kharmas and "मलमास" | done 2026-12-03 (computed FAQ for the next मीन kharmas, end date, मलमास, what not to do) |
+| Sant bhajan meanings (Jau kahan taji charan, Man pachtai hai, Maya maha thagni) | position 2–11 | more Surdas / Kabir / Tulsi bhajan pages with meaning | todo (library pages in src/library*.py, not roadmap_section; the 3 searched bhajans already have pages) |
 | Rahu kaal / choghadiya Faridabad | position 9–11 | fine; the city page is indexed and improving | — |
-| Local festival names: Kalam-dawat puja, Jhojhiya, Vasubaras 2027, Jitiya 2027 | 1–5 impressions each | short "kab hai" pages for Jhojhiya and Vasubaras | todo |
+| Local festival names: Kalam-dawat puja, Jhojhiya, Vasubaras 2027, Jitiya 2027 | 1–5 impressions each | short "kab hai" pages for Jhojhiya and Vasubaras | later: both fall in Oct–Nov 2027; add them to src/fest_years.json first so the dates come from the site's own calculation, then build in Aug 2027 |
 | English lyrics queries (Gayatri, Mahamrityunjay, Ganesh chalisa in English) | position 48–90 | English pages are new; wait 4 weeks, then improve titles | later |
 
 ## Live darshan (Google suggest, 27 Oct 2026)
