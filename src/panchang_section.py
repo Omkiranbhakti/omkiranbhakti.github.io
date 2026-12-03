@@ -140,7 +140,7 @@ def today_card(p, compact=False):
 <div><dt>सूर्योदय / सूर्यास्त</dt><dd><span data-k="sunrise">{t12(p['sunrise'])}</span> / <span data-k="sunset">{t12(p['sunset'])}</span></dd></div>
 <div><dt>नक्षत्र</dt><dd data-k="nak">{p['nakshatra']}</dd></div>
 <div class="good"><dt>ब्रह्म मुहूर्त <small>ध्यान, जप, पढ़ाई के लिए सबसे अच्छा</small></dt><dd><span data-k="brahma">{t12(p['brahma'][0])} – {t12(p['brahma'][1])}</span></dd></div>
-<div class="good"><dt>अभिजीत मुहूर्त <small>नया काम शुरू करने का शुभ समय</small></dt><dd><span data-k="abhijit">{t12(p['abhijit'][0])} – {t12(p['abhijit'][1])}{'' if p['abhijit_ok'] else ' (बुधवार को नहीं माना जाता)'}</span></dd></div>
+<div class="good"><dt>अभिजीत मुहूर्त <small>नया काम शुरू करने का शुभ समय</small></dt><dd><span data-k="abhijit">{(t12(p['abhijit'][0]) + ' – ' + t12(p['abhijit'][1])) if p['abhijit_ok'] else 'आज नहीं — बुधवार को अभिजीत मुहूर्त नहीं लिया जाता'}</span></dd></div>
 <div class="bad"><dt>राहु काल <small>इस समय नया शुभ काम शुरू न करें</small></dt><dd><span data-k="rahu">{t12(p['rahu'][0])} – {t12(p['rahu'][1])}</span></dd></div>
 <div><dt>प्रदोष काल <small>शाम की पूजा, दीपदान</small></dt><dd><span data-k="pradosh">{t12(p['pradosh'][0])} – {t12(p['pradosh'][1])}</span></dd></div>
 </dl>
@@ -166,7 +166,7 @@ def upcoming(n=10, from_day=TODAY_D, majors_only=True):
 MON_SHORT = {1:"जन",2:"फ़र",3:"मार्च",4:"अप्रै",5:"मई",6:"जून",7:"जुला",8:"अग",9:"सितं",10:"अक्टू",11:"नवं",12:"दिसं"}
 def up_list(items):
     return '<ul class="ulist">' + "".join(
-        f'<li><time datetime="{dd.isoformat()}"><b>{dd.day}</b><span>{MON_SHORT[dd.month]}</span></time><a href="{u}"><strong>{e(n)}</strong><span>{WD[dd.weekday()]} · {w}</span></a></li>'
+        f'<li><time datetime="{dd.isoformat()}"><b>{dd.day}</b><span>{MON_SHORT[dd.month]}</span></time><a href="{u}"><strong>{e(n)}</strong><span>{hdate_w(dd)} · {w}</span></a></li>'
         for dd, n, u, w in items) + '</ul>'
 
 # ---------- Aaj ka panchang page ----------
@@ -483,7 +483,7 @@ msg = (f"🙏 आज का पंचांग — {hdate_w(TODAY_D)}\n"
        f"🌙 तिथि: {TODAY_P['paksha']} {TODAY_P['tithi']} ({TODAY_P['month_purnimanta']} मास)\n"
        f"⭐ नक्षत्र: {TODAY_P['nakshatra']}\n"
        f"🌅 सूर्योदय {t12(TODAY_P['sunrise'])} | सूर्यास्त {t12(TODAY_P['sunset'])}\n"
-       f"✨ अभिजीत मुहूर्त: {t12(TODAY_P['abhijit'][0])} – {t12(TODAY_P['abhijit'][1])}\n"
+       f"✨ अभिजीत मुहूर्त: {(t12(TODAY_P['abhijit'][0]) + ' – ' + t12(TODAY_P['abhijit'][1])) if TODAY_P['abhijit_ok'] else 'आज नहीं (बुधवार)'}\n"
        f"⚠️ राहु काल: {t12(TODAY_P['rahu'][0])} – {t12(TODAY_P['rahu'][1])}\n"
        + (f"🪔 आज: {', '.join(n for n,w,u in fest_today)}\n" if fest_today else "")
        + f"\nपूरा पंचांग: {SITE}aaj-ka-panchang.html\n— OmKiran Bhakti")
@@ -503,7 +503,7 @@ def hero_card(p):
 <dl class="pc-grid">
 <div><dt>सूर्योदय / सूर्यास्त</dt><dd><span data-k="sunrise">{t12(p['sunrise'])}</span> / <span data-k="sunset">{t12(p['sunset'])}</span></dd></div>
 <div><dt>नक्षत्र</dt><dd data-k="nak">{p['nakshatra']}</dd></div>
-<div class="good"><dt>अभिजीत मुहूर्त <small>नया काम शुरू करने का शुभ समय</small></dt><dd><span data-k="abhijit">{t12(p['abhijit'][0])} – {t12(p['abhijit'][1])}{'' if p['abhijit_ok'] else ' (बुधवार को नहीं माना जाता)'}</span></dd></div>
+<div class="good"><dt>अभिजीत मुहूर्त <small>नया काम शुरू करने का शुभ समय</small></dt><dd><span data-k="abhijit">{(t12(p['abhijit'][0]) + ' – ' + t12(p['abhijit'][1])) if p['abhijit_ok'] else 'आज नहीं — बुधवार को अभिजीत मुहूर्त नहीं लिया जाता'}</span></dd></div>
 <div class="bad"><dt>राहु काल <small>इसमें नया शुभ काम शुरू न करें</small></dt><dd><span data-k="rahu">{t12(p['rahu'][0])} – {t12(p['rahu'][1])}</span></dd></div>
 <div class="good"><dt>ब्रह्म मुहूर्त <small>ध्यान, जप और पढ़ाई के लिए</small></dt><dd><span data-k="brahma">{t12(p['brahma'][0])} – {t12(p['brahma'][1])}</span></dd></div>
 <div><dt>प्रदोष काल <small>शाम की पूजा, दीपदान</small></dt><dd><span data-k="pradosh">{t12(p['pradosh'][0])} – {t12(p['pradosh'][1])}</span></dd></div>

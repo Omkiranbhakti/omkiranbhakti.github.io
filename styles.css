@@ -766,11 +766,11 @@ html.paath-on .verse.dhyan .line{color:#F5B83A}
 .petal-rain i{position:absolute;top:-40px;border-radius:60% 10% 60% 10%;opacity:.95;animation-name:petalFall,petalSway;animation-timing-function:linear,ease-in-out;animation-iteration-count:1,infinite;animation-fill-mode:forwards;box-shadow:0 2px 6px rgba(0,0,0,.15)}
 @keyframes petalFall{0%{transform:translateY(0) rotate(0)}100%{transform:translateY(110vh) rotate(540deg);opacity:.85}}
 @keyframes petalSway{0%,100%{margin-left:-18px}50%{margin-left:18px}}
-.welcome-toast{position:fixed;left:50%;top:18px;transform:translate(-50%,-30px);opacity:0;z-index:61;display:flex;align-items:center;gap:.7rem;
+.welcome-toast{position:fixed;left:50%;top:auto;bottom:92px;transform:translate(-50%,-30px);opacity:0;z-index:61;display:flex;align-items:center;gap:.7rem;
   padding:.6rem 1.2rem .6rem .7rem;border-radius:999px;background:linear-gradient(135deg,#3a1206,#1a0a14);color:#fff4dc;
   box-shadow:0 0 0 1px rgba(246,210,122,.55),0 12px 40px rgba(0,0,0,.45),0 0 40px rgba(255,170,40,.35);animation:wtIn .7s .3s cubic-bezier(.2,.9,.3,1.2) forwards;max-width:calc(100vw - 32px)}
 .welcome-toast.out{animation:wtOut .6s forwards}
-.welcome-toast b{display:block;font-family:var(--display);font-size:1.15rem;color:#ffd54a;line-height:1.2}
+.welcome-toast b{display:block;font-family:var(--display);font-size:1rem;color:#ffd54a;line-height:1.2}
 .welcome-toast small{display:block;font-size:.8rem;opacity:.85}
 .wt-om{flex:none;width:2.4rem;height:2.4rem;border-radius:50%;display:grid;place-items:center;font-size:1.5rem;color:#fff;background:radial-gradient(circle,#ffb347,#e8590c);animation:omGlow 1.6s ease-in-out infinite}
 @keyframes wtIn{to{transform:translate(-50%,0);opacity:1}}
@@ -1244,3 +1244,24 @@ body.no-dev .line-dev{display:none}
 .lv-msg{margin:.5rem 0 0;padding:.5rem .7rem;border-radius:10px;background:#fff7e6;color:#5a3a00;font-size:.92rem}
 @keyframes lvp{50%{opacity:.6}}
 @media (prefers-reduced-motion:reduce){.lv-badge{animation:none}}
+/* 3 Dec 2026 — compact home on phones (less scrolling) */
+@media (max-width:600px){
+ body:has(.hero4) .devta{grid-template-columns:repeat(3,1fr);gap:.6rem}
+ body:has(.hero4) .devta strong{font-size:1.05rem;margin-top:.35rem}
+ body:has(.hero4) .devta small{display:none}
+ body:has(.hero4) .hot-list{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+ body:has(.hero4) .hot-list a{min-width:0;padding:.6rem .7rem;height:100%}
+ body:has(.hero4) .hot-list a strong{font-size:1rem}
+ body:has(.hero4) .hot-list a span{font-size:.78rem}
+ body:has(.hero4) .videos{grid-template-columns:1fr 1fr;gap:1rem .7rem}
+ body:has(.hero4) .videos h3{font-size:.9rem}
+}
+/* 3 Dec 2026 — header: logo text never overlaps the menu on laptop widths */
+.brand{flex-shrink:0;min-width:0}
+@media (min-width:861px) and (max-width:1440px){
+ .brand img{width:64px}
+ .brand b{font-size:1.45rem}
+ .brand small{font-size:.72rem}
+ .nav{gap:.75rem;min-width:0}
+}
+@media (min-width:861px) and (max-width:1200px){ .nav .ng-h .ic{display:none} .brand small{display:none} }

@@ -69,6 +69,9 @@ def insert(html, blk, home):
     if MARK in html:
         html = re.sub(r'<section class="okb-tp.*?</section>', "", html, flags=re.S)
     if home:
+        if "<!--okb-tools-slot-->" in html:   # 3 Dec 2026: on home the tools block sits after "बोल और अर्थ"
+            i = html.find("<!--okb-tools-slot-->")
+            return html[:i] + blk + html[i:]
         m = re.search(r'<section class="qi-sec">.*?</section>', html, flags=re.S)
         if m:
             return html[:m.end()] + blk + html[m.end():]

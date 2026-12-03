@@ -167,6 +167,6 @@ def cz_home_strip():
                'q(".kp-row").addEventListener("click",next);'
                'q(".kp-x").addEventListener("click",function(){box.hidden=true;clearInterval(tm);try{sessionStorage.setItem("kpX","1")}catch(e){}});'
                'setTimeout(start,window.innerWidth<700?9000:4000);})();</script>')
-        PAGES["index.html"] = h.replace("</main>", pop + "</main>", 1)
+        PAGES["index.html"] = h   # 3 Dec 2026: "क्या आप जानते हैं" popup removed from home (clutter); the facts stay on abhi-charcha-mein.html
 
 build_charcha()

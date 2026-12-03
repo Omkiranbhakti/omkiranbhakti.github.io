@@ -157,7 +157,7 @@
     q('vs').textContent=p.vs; q('tend').textContent=endTxt(p); q('nak').textContent=p.nakshatra;
     q('sunrise').textContent=t12(p.sunrise); q('sunset').textContent=t12(p.sunset);
     q('brahma').textContent=t12(p.brahma[0])+' – '+t12(p.brahma[1]);
-    q('abhijit').textContent=t12(p.abhijit[0])+' – '+t12(p.abhijit[1])+(p.abhijit_ok?'':' (बुधवार को नहीं माना जाता)');
+    q('abhijit').textContent=p.abhijit_ok?t12(p.abhijit[0])+' – '+t12(p.abhijit[1]):'आज नहीं — बुधवार को अभिजीत मुहूर्त नहीं लिया जाता';
     q('rahu').textContent=t12(p.rahu[0])+' – '+t12(p.rahu[1]); q('pradosh').textContent=t12(p.pradosh[0])+' – '+t12(p.pradosh[1]);
     var ul=q('fest'); ul.innerHTML='';
     if(!p.fest.length){ul.innerHTML='<li class="muted">आज कोई बड़ा त्योहार नहीं है</li>';}
@@ -272,14 +272,14 @@ window.okbAudio=function(box,list){
   load(0,true);
 };
 
-/* Home welcome: marigold & rose petal shower + greeting (once per visit, skipped for reduced motion) */
+/* Home welcome: small petal shower + greeting, only on a visitor's FIRST visit (3 Dec 2026); skipped for reduced motion */
 (function(){
   if(!document.querySelector('.hero4'))return;
   try{if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;}catch(e){}
-  try{if(sessionStorage.getItem('okbWelcome'))return;sessionStorage.setItem('okbWelcome','1');}catch(e){}
+  try{if(localStorage.getItem('okbWelcome1'))return;localStorage.setItem('okbWelcome1','1');}catch(e){return;}
   var COL=['#ff9f1c','#ffbf3c','#f77f00','#ffd166','#e63946','#ff6f91','#fca311'];
   var box=document.createElement('div');box.className='petal-rain';box.setAttribute('aria-hidden','true');
-  var n=window.innerWidth<600?26:44;
+  var n=window.innerWidth<600?10:16;
   for(var i=0;i<n;i++){var p=document.createElement('i');var c=COL[i%COL.length];
     p.style.left=(Math.random()*100)+'vw';p.style.background='radial-gradient(circle at 30% 30%,#fff6 0,'+c+' 55%)';
     var s=10+Math.random()*12;p.style.width=s+'px';p.style.height=(s*1.35)+'px';
@@ -289,8 +289,8 @@ window.okbAudio=function(box,list){
   var w=document.createElement('div');w.className='welcome-toast';w.setAttribute('role','status');
   w.innerHTML='<span class="wt-om">ॐ</span><span><b>'+g+'</b><small>OmKiran Bhakti में आपका स्वागत है 🙏</small></span>';
   document.body.appendChild(box);document.body.appendChild(w);
-  setTimeout(function(){w.classList.add('out')},4200);
-  setTimeout(function(){box.remove();w.remove()},7600);
+  setTimeout(function(){w.classList.add('out')},2600);
+  setTimeout(function(){box.remove();w.remove()},4800);
 })();
 
 /* Visitor counter (free: abacus.jasoncameron.dev).

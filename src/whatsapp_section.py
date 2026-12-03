@@ -23,7 +23,7 @@ def _msg(day):
          f"🌙 तिथि: {p['paksha']} पक्ष {p['tithi']} ({p['month_purnimanta']} मास)",
          f"⭐ नक्षत्र: {p['nakshatra']}",
          f"🌅 सूर्योदय {t12(p['sunrise'])} | 🌇 सूर्यास्त {t12(p['sunset'])}",
-         f"✨ अभिजीत मुहूर्त: {t12(p['abhijit'][0])} – {t12(p['abhijit'][1])}" + ("" if p.get('abhijit_ok', True) else " (बुधवार को नहीं)"),
+         (f"✨ अभिजीत मुहूर्त: {t12(p['abhijit'][0])} – {t12(p['abhijit'][1])}" if p.get('abhijit_ok', True) else "✨ अभिजीत मुहूर्त: आज नहीं (बुधवार)"),
          f"⚠️ राहु काल: {t12(p['rahu'][0])} – {t12(p['rahu'][1])}"]
     if fest:
         L += ["", "🪔 *आज के व्रत-त्योहार*"] + [f"• {n}" for n, w, u in fest[:4]]

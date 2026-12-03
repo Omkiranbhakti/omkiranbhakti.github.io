@@ -773,14 +773,14 @@ _hot = [x for x in _hot if x[0] >= TODAY_D]
 hot_html = ('<section class="hot"><div class="wrap"><h2 class="hot-h">अपने शहर का समय देखें</h2><ul class="hot-list">' +
             "".join(f'<li><a href="{h}"><strong>{e(t)}</strong><span>{hdate_w(d)}</span></a></li>' for d, h, t in _hot) +
             '</ul><p style="text-align:center;margin:1rem 0 0"><a href="tyohar-kab-hai.html">एकादशी, पूर्णिमा, हर त्योहार — सभी ‘कब है’ सवालों के जवाब</a></p></div></section>') if _hot else ""
-_tools = [("live-darshan.html","मंदिरों के लाइव दर्शन","राम मंदिर, महाकाल, खाटू श्याम, गंगा आरती और 19 जगहें"),("aaj-ka-choghadiya.html","आज का चौघड़िया","65 शहरों का शुभ समय"),("janm-tithi-rashi-calculator.html","जन्म तिथि और राशि कैलकुलेटर","नाम अक्षर, नक्षत्र, तिथि वाला जन्मदिन")] + [(h, t, sub) for h, t, sub in KAAL_PAGES if h in ("panchak-kab-hai.html","bhadra-kaal.html","kharmas-kab-hai.html","gandmool-nakshatra.html")]
+_tools = [("live-darshan.html","मंदिरों के लाइव दर्शन",f"राम मंदिर, महाकाल, खाटू श्याम, गंगा आरती — कुल {len(LIVE)} मंदिर"),("aaj-ka-choghadiya.html","आज का चौघड़िया","65 शहरों का शुभ समय"),("janm-tithi-rashi-calculator.html","जन्म तिथि और राशि कैलकुलेटर","नाम अक्षर, नक्षत्र, तिथि वाला जन्मदिन")] + [(h, t, sub) for h, t, sub in KAAL_PAGES if h in ("panchak-kab-hai.html","bhadra-kaal.html","kharmas-kab-hai.html","gandmool-nakshatra.html")]
 tools_html = ('<section class="hot"><div class="wrap"><h2 class="hot-h">रोज़ काम आने वाला</h2><ul class="hot-list">' +
               "".join(f'<li><a href="{h}"><strong>{e(t)}</strong><span>{e(sub)}</span></a></li>' for h, t, sub in _tools) + '</ul></div></section>')
 for _fp in ("aaj-ka-panchang.html", "tyohar-calendar.html"):
     if _fp in PAGES: PAGES[_fp] = PAGES[_fp].replace('<section class="hot">', tools_html + '<section class="hot">', 1)
-QUICK_ICONS = [("live-darshan.html","लाइव दर्शन","img/live/sm/ram-mandir-ayodhya.webp",1),("aaj-ka-panchang.html","आज का पंचांग","img/art/sharad-purnima.webp",0),
+QUICK_ICONS = [("live-darshan.html","लाइव दर्शन","img/live/sm/ram-mandir-ayodhya.webp",1),("aaj-ka-panchang.html","आज का पंचांग","img/art/surya.webp",0),
  ("aarti-mantra.html#aarti","आरती","img/art/shiv-aarti.webp",0),("aarti-mantra.html#chalisa","चालीसा","img/art/hanuman.webp",0),
- ("aarti-mantra.html#mantra","मंत्र","img/art/surya.webp",0),("aarti-mantra.html#stotra","स्तोत्र","img/art/vishnu.webp",0),
+ ("aarti-mantra.html#mantra","मंत्र","img/art/shiv.webp",0),("aarti-mantra.html#stotra","स्तोत्र","img/art/vishnu.webp",0),
  ("mata-rani-bhajan.html","भजन","img/art/krishna.webp",0),("aarti-mantra.html#katha","व्रत कथा","img/art/karwa-chauth.webp",0),
  ("tyohar-calendar.html","त्योहार","img/art/lakshmi.webp",0),("aaj-ka-choghadiya.html","चौघड़िया","img/art/shani.webp",0),
  ("jaap-mala.html","जाप माला","img/art/navdurga.webp",0),("janm-tithi-rashi-calculator.html","जन्म राशि","img/art/saraswati.webp",0)]
@@ -788,9 +788,10 @@ quick_html = ('<section class="qi-sec"><div class="wrap"><ul class="qi">' + "".j
   f'<li><a href="{h}"><span class="qi-ring{" qi-live" if lv else ""}"><img src="{im}" alt="" width="96" height="96" loading="lazy" decoding="async"></span><b>{t}</b></a></li>'
   for h, t, im, lv in QUICK_ICONS) + '</ul></div></section>')
 HL_SHORT = {"srisailam-mallikarjuna":"मल्लिकार्जुन","haridwar-ganga-aarti":"हरिद्वार गंगा आरती","varanasi-ganga-aarti":"काशी गंगा आरती","golden-temple-amritsar":"स्वर्ण मंदिर","khatu-shyam":"खाटू श्याम","dagdusheth-ganpati-pune":"दगडूशेठ गणपति","iskcon-vrindavan":"इस्कॉन वृंदावन","iskcon-mayapur":"इस्कॉन मायापुर","ambaji-mata":"अम्बाजी","naina-devi":"नैना देवी","pavagadh-mahakali":"पावागढ़ महाकाली",'ram-mandir-ayodhya': 'राम मंदिर', 'mahakaleshwar-ujjain': 'महाकाल', 'kashi-vishwanath-varanasi': 'काशी विश्वनाथ', 'somnath': 'सोमनाथ', 'omkareshwar': 'ओंकारेश्वर', 'trimbakeshwar': 'त्र्यंबकेश्वर', 'kedarnath-badrinath': 'केदारनाथ', 'siddhivinayak-mumbai': 'सिद्धिविनायक', 'vaishno-devi': 'वैष्णो देवी', 'banke-bihari-vrindavan': 'बांके बिहारी', 'tirupati-balaji': 'तिरुपति बालाजी', 'shirdi-sai-baba': 'साईं बाबा'}
+HOME_LIVE_N = 12   # 3 Dec 2026: home shows 12 temples (2 full rows on desktop); all of them stay on live-darshan.html
 home_live = ('<div class="hl-live"><div class="hl-head"><h2><span class="hl-dot" aria-hidden="true"></span>मंदिरों के लाइव दर्शन</h2>'
   f'<a href="live-darshan.html">सभी {len(LIVE)} मंदिर →</a></div><ul class="hl-grid">' +
-  "".join(f'<li><a href="live-darshan.html#{x[0]}" title="{x[1]} — लाइव दर्शन" data-ch="{x[3]}" data-name="{x[1]}, {x[2]}" data-bh="{_bh(x[0])}" data-aud="{_aud(x[0])}" data-ap="{x[7][2] if x[7] else ''}" data-at="{x[7][0] if x[7] else ''}"><img src="img/live/sm/{x[0]}.webp" alt="{x[1]}, {x[2]} लाइव दर्शन" width="300" height="300" decoding="async"><span>{HL_SHORT.get(x[0], x[1])}</span></a></li>' for i, x in enumerate(LIVE)) +
+  "".join(f'<li><a href="live-darshan.html#{x[0]}" title="{x[1]} — लाइव दर्शन" data-ch="{x[3]}" data-name="{x[1]}, {x[2]}" data-bh="{_bh(x[0])}" data-aud="{_aud(x[0])}" data-ap="{x[7][2] if x[7] else ''}" data-at="{x[7][0] if x[7] else ''}"><img src="img/live/sm/{x[0]}.webp" alt="{x[1]}, {x[2]} लाइव दर्शन" width="300" height="300" decoding="async"><span>{HL_SHORT.get(x[0], x[1])}</span></a></li>' for i, x in enumerate(LIVE[:HOME_LIVE_N])) +
   '</ul><p class="hl-note">मंदिर पर दबाएँ — आधिकारिक लाइव दर्शन यहीं चलेगा, और साथ में भजन बजेंगे।</p></div>')
 home_live = home_live.replace('<ul class="hl-grid">', '<div class="hl-stage" hidden><p class="hl-now" id="hl-now"></p><div class="hl-frame" id="hl-frame"></div>'
   '<div class="hl-modes"><button class="chip" type="button" data-hm="recent" aria-pressed="true">दर्शन और आरती</button>'
@@ -822,11 +823,13 @@ add("index.html", "OmKiran Bhakti — आरती, चालीसा, मं�
 <div class="actions"><a class="btn gold go" href="hanuman-chalisa.html">पाठ खोलें</a><a class="btn ghost" href="jaap-mala.html">जाप माला</a></div>
 </div>
 </div></section>
-{quick_html}{hot_html}{tools_html}<section class="band"><div class="wrap">{sec_head("आने वाले त्योहार","तारीख़, और त्योहार सुबह से है या शाम-रात को")}{up_list(upcoming(8))}
+{quick_html}<section class="band"><div class="wrap">{sec_head("आने वाले त्योहार","तारीख़, और त्योहार सुबह से है या शाम-रात को")}{up_list(upcoming(8))}
 <p style="text-align:center;margin-top:1.5rem"><a class="btn" href="tyohar-calendar.html">पूरा त्योहार कैलेंडर</a> <a class="btn ghost" href="ekadashi-2026-2027.html">सभी एकादशी</a></p></div></section>
+{tools_html}
 <section><div class="wrap">{sec_head("अपने आराध्य चुनें","हर देवता के भजन, आरती और मंत्र एक जगह")}<ul class="devta devta-light">{dlist}</ul></div></section>
 <section class="band"><div class="wrap">{sec_head("बोल और अर्थ","पूजा के समय फ़ोन पर बड़े अक्षरों में पढ़ें, या प्रिंट करके रखें")}{paath_html}</div></section>
-<section class="band"><div class="wrap">{sec_head("सबसे ज़्यादा सुने गए","लाखों भक्तों की पसंद")}{video_cards(home_popular)}</div></section>
+<!--okb-tools-slot-->
+<section class="band"><div class="wrap">{sec_head("सबसे ज़्यादा सुने गए","चैनल के सबसे लोकप्रिय भजन")}{video_cards(home_popular)}</div></section>
 <section class="night"><div class="wrap">{sec_head("भक्ति EDM","स्तोत्र और मंत्र, आज की धुन में")}{video_cards(["unfGUJz6D8U","D5LIL8j8Kqs","XLYs9iEXKmA"])}
 <p style="margin-top:2rem;text-align:center"><a class="btn gold" href="devotional-edm-bhajans.html">सभी EDM ट्रैक</a></p></div></section>''',
  ld=[ORG, WEBSITE, itemlist(home_popular,"सबसे ज़्यादा सुने गए भजन")])
