@@ -1,2 +1,2 @@
-build
-# batch-07 + batch-08 images (approved gallery)
+cand
+# batch-09..12 image candidates (202 new slugs)
