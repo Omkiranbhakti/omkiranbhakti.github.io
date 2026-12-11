@@ -1,2 +1,2 @@
-build
-# images for 52 older emoji cards (second Commons search)
+cand
+# Commons search for b16+b17 (200 new cards)
