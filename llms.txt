@@ -419,4 +419,4 @@ Panchang method: sidereal (Lahiri ayanamsa) positions from PyEphem, udaya tithi,
 - [बहुला चौथ व्रत कथा — बहुला गाय और शेर की कहानी | OmKiran Bhakti](https://omkiranbhakti.com/bahula-chauth-katha.html)
 - [शरद पूर्णिमा व्रत कथा — साहूकार की दो बेटियों की कहानी, खीर और कोजागरी पूजा | OmKiran Bhakti](https://omkiranbhakti.com/sharad-purnima-vrat-katha.html)
 - [नरक चतुर्दशी की कथा — नरकासुर वध और राजा रंतिदेव की कहानी | OmKiran Bhakti](https://omkiranbhakti.com/narak-chaturdashi-katha.html)
-- [OmKiran Bhakti के बारे में — हिंदी भक्ति संगीत चैनल](https://omkiranbhakti.com/about.html)
+- [OmKiran Bhakti के बारे में — यह वेबसाइट कौन चलाता है और कैसे बनती है](https://omkiranbhakti.com/about.html)
