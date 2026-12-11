@@ -223,6 +223,10 @@
 "4267fb3af447d010",
 "2026-12-03"
 ],
+"chhath-puja-calendar.html": [
+"056adb25a12c45a7",
+"2026-12-11"
+],
 "chhath-puja-kab-hai.html": [
 "fa7bf716aa8d58f9",
 "2026-12-03"
@@ -363,9 +367,17 @@
 "793a1180a176d808",
 "2026-12-03"
 ],
+"dhanvantari-mantra.html": [
+"e118062928f8aa6b",
+"2026-12-11"
+],
 "disclaimer.html": [
 "bc0fdbfed0e4d815",
 "2026-12-03"
+],
+"diwali-calendar.html": [
+"d9d53a23bf12b390",
+"2026-12-11"
 ],
 "diwali-kab-hai.html": [
 "680328f5f9168505",
@@ -383,9 +395,17 @@
 "774c729001777852",
 "2026-12-11"
 ],
+"diwali-par-kya-kare-kya-na-kare.html": [
+"5a03db0faa9c2fe6",
+"2026-12-11"
+],
 "diwali-puja-samagri-list.html": [
 "e4afc6618af6e10a",
 "2026-12-03"
+],
+"durga-ashtami-kab-hai.html": [
+"2cd1773a2eb7387c",
+"2026-12-11"
 ],
 "durga-chalisa.html": [
 "5c9a6888e6715716",
@@ -539,6 +559,10 @@
 "30fd92f7bc27513e",
 "2026-12-11"
 ],
+"en/chhath-puja-calendar.html": [
+"7f12c963aac12cf7",
+"2026-12-11"
+],
 "en/chhath-puja-katha.html": [
 "0d3f7d539faec4b6",
 "2026-12-11"
@@ -631,12 +655,24 @@
 "5ed3b01f3b6b6e55",
 "2026-12-11"
 ],
+"en/diwali-calendar.html": [
+"fce3df970b65e3e8",
+"2026-12-11"
+],
 "en/diwali-lakshmi-puja-katha.html": [
 "b9187f3ba5713888",
 "2026-12-11"
 ],
 "en/diwali-lakshmi-puja-muhurat.html": [
 "77abf49fd54d97a9",
+"2026-12-11"
+],
+"en/diwali-par-kya-kare-kya-na-kare.html": [
+"1eabf73cfd4576dd",
+"2026-12-11"
+],
+"en/durga-ashtami-kab-hai.html": [
+"c3000ceccb51745f",
 "2026-12-11"
 ],
 "en/durga-chalisa.html": [
@@ -661,6 +697,10 @@
 ],
 "en/ekadashi-vrat-ke-niyam.html": [
 "50c8d14412423cde",
+"2026-12-11"
+],
+"en/gandmool-nakshatra.html": [
+"7e7056d91e7cc12b",
 "2026-12-11"
 ],
 "en/ganesh-aarti-jai-ganesh-deva.html": [
@@ -709,6 +749,10 @@
 ],
 "en/govardhan-puja-vidhi.html": [
 "c36e77b5685cc3f5",
+"2026-12-11"
+],
+"en/grahan-ke-niyam.html": [
+"a9c5beabd0cb57a1",
 "2026-12-11"
 ],
 "en/guru-nanak-jayanti-kab-hai.html": [
@@ -803,6 +847,10 @@
 "7dc2f9add893bc9c",
 "2026-12-11"
 ],
+"en/karwa-chauth-vrat-niyam.html": [
+"45ab6d6426edc185",
+"2026-12-11"
+],
 "en/kashi-vishwanath-darshan.html": [
 "81598ffeb5159a7f",
 "2026-12-11"
@@ -841,6 +889,10 @@
 ],
 "en/madhurashtakam.html": [
 "fa3a80ade4367a4c",
+"2026-12-11"
+],
+"en/maha-navami-kab-hai.html": [
+"a8f939ade68e934f",
 "2026-12-11"
 ],
 "en/mahakal-darshan-booking.html": [
@@ -941,6 +993,10 @@
 ],
 "en/navratri-ashtami-navami-kab-hai.html": [
 "9b9815ea95f7c532",
+"2026-12-11"
+],
+"en/navratri-vrat-ke-niyam.html": [
+"4b2a342adf5ac4c1",
 "2026-12-11"
 ],
 "en/nirvana-shatakam.html": [
@@ -1051,6 +1107,10 @@
 "973da9b8f9d9ea94",
 "2026-12-11"
 ],
+"en/pitru-paksha-niyam.html": [
+"71af8fc922bcb166",
+"2026-12-11"
+],
 "en/prabhu-ji-tum-chandan-hum-pani.html": [
 "b7e91160d1ecb424",
 "2026-12-11"
@@ -1139,12 +1199,24 @@
 "59a19ea77c5118ae",
 "2026-12-11"
 ],
+"en/sawan-somvar-vrat-niyam.html": [
+"062fed662f01b62d",
+"2026-12-11"
+],
+"en/sawan-somvar.html": [
+"528220036b284590",
+"2026-12-11"
+],
 "en/ses-ganes-mahes-dines.html": [
 "858b1d625e41ab7b",
 "2026-12-11"
 ],
 "en/shani-dev-aarti.html": [
 "172d3df8a06b7053",
+"2026-12-11"
+],
+"en/shani-dev-puja-niyam.html": [
+"2830bfdd57c7f866",
 "2026-12-11"
 ],
 "en/shanti-mantra.html": [
@@ -1267,6 +1339,10 @@
 "4f9d3a7e440c2dd3",
 "2026-12-11"
 ],
+"gandmool-nakshatra.html": [
+"5a9896d2c28a3dfb",
+"2026-12-11"
+],
 "ganesh-aarti-jai-ganesh-deva.html": [
 "36e95074824829d0",
 "2026-12-03"
@@ -1365,6 +1441,10 @@
 ],
 "govind-dev-ji-live-darshan.html": [
 "5ce44effd58aae7a",
+"2026-12-11"
+],
+"grahan-ke-niyam.html": [
+"7242288c2c8569b6",
 "2026-12-11"
 ],
 "guru-nanak-jayanti-kab-hai.html": [
@@ -1623,6 +1703,10 @@
 "149a80d619ec3d9f",
 "2026-12-11"
 ],
+"karwa-chauth-vrat-niyam.html": [
+"3f31f9423144c9c5",
+"2026-12-11"
+],
 "karwa-mata-aarti.html": [
 "9c86be68050c8fa3",
 "2026-12-03"
@@ -1714,6 +1798,10 @@
 "magh-purnima-kab-hai.html": [
 "122eda2dec2951c7",
 "2026-12-03"
+],
+"maha-navami-kab-hai.html": [
+"6af4226cb2f60258",
+"2026-12-11"
 ],
 "maha-shivratri-kab-hai.html": [
 "f436658102066732",
@@ -1891,6 +1979,10 @@
 "1f5c9a2814840f6f",
 "2026-12-03"
 ],
+"navratri-vrat-ke-niyam.html": [
+"d7eeb6d6bf1f655c",
+"2026-12-11"
+],
 "nirjala-ekadashi-kab-hai.html": [
 "ed3e3d23fcf20c6a",
 "2026-12-05"
@@ -2058,6 +2150,10 @@
 "pitru-paksha-kab-hai.html": [
 "6f420c5f900469be",
 "2026-12-03"
+],
+"pitru-paksha-niyam.html": [
+"75fd9d2fecc2d38b",
+"2026-12-11"
 ],
 "prabhu-ji-tum-chandan-hum-pani.html": [
 "aac5118c39e876a8",
@@ -2267,6 +2363,14 @@
 "bf7ebba6a69a4216",
 "2026-12-11"
 ],
+"sawan-somvar-vrat-niyam.html": [
+"35b908f4bce74a4c",
+"2026-12-11"
+],
+"sawan-somvar.html": [
+"276a38fb04555691",
+"2026-12-11"
+],
 "sawan-start-kab-hai.html": [
 "c64152de9d196850",
 "2026-12-03"
@@ -2282,6 +2386,10 @@
 "shani-dev-aarti.html": [
 "3936d408291083c5",
 "2026-12-03"
+],
+"shani-dev-puja-niyam.html": [
+"72699d98c9690579",
+"2026-12-11"
 ],
 "shani-jayanti-kab-hai.html": [
 "5f1625de16830ad7",
