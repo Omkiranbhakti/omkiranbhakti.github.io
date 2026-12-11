@@ -1,2 +1,2 @@
-cand
-# second image search for 94 b16/b17 cards
+build
+# second-search images for b16/b17
