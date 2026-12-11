@@ -1,2 +1,2 @@
-build
-# second-search images for b16/b17
+cand
+# b18-b20 300 new cards

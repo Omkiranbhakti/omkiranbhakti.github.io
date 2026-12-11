@@ -1,378 +1,1202 @@
 {
-"harappan-terracotta-female-figurines": [
-"Harappan terracotta figurine",
-"mother goddess Mohenjo-daro"
-],
-"daimabad-bronze-hoard": [
-"Daimabad chariot",
-"Daimabad bronze"
-],
-"vedanga-jyotisha-lagadha": [
-"Jyotisha manuscript",
-"Hindu astronomy manuscript"
-],
-"apri-hymns-rigveda-priestly-families": [
-"Rigveda manuscript",
-"Vedic fire altar"
-],
-"shrauta-ritual-kuru-systematised": [
-"Agnicayana",
-"Shrauta yajna"
-],
-"atharvan-angiras-fire-priests": [
-"Angiras rishi",
-"Atharvaveda manuscript"
-],
-"nakshatra-lunar-mansions-vedic": [
-"Nakshatra painting",
-"lunar mansions Indian manuscript"
-],
-"panchavimsha-jaiminiya-brahmanas-samaveda": [
-"Samaveda manuscript",
-"Jaiminiya Brahmana"
-],
-"karma-rebirth-upanishads": [
-"Upanishad manuscript",
-"Bhavachakra"
-],
-"baudhayana-shulba-sutra-altar-geometry": [
-"Shyenachiti altar",
-"Vedic altar geometry"
-],
-"gotra-pravara-rishi-lineages": [
-"Saptarishi painting",
-"seven sages Hindu"
-],
-"kalpa-sutras-vedanga": [
-"Srauta Sutra manuscript",
-"Vedic ritual manuscript"
-],
-"jivaka-physician-of-magadha": [
-"Jivaka",
-"Jivakarama Rajgir"
-],
-"baudhayana-dharmasutra": [
-"Dharmasutra manuscript",
-"Baudhayana"
-],
-"panini-ashtadhyayi-sanskrit-grammar": [
-"Ashtadhyayi manuscript",
-"Panini stamp"
-],
-"apastamba-dharmasutra": [
-"Apastamba",
-"Dharmashastra manuscript"
-],
-"early-vedanta-teachers-before-badarayana": [
-"Badarayana",
-"Vyasa painting"
-],
-"paraskara-gobhila-grihya-sutras": [
-"Grihya Sutra manuscript",
-"Hindu samskara painting"
-],
-"katyayana-shrauta-sutra-white-yajurveda": [
-"Shukla Yajurveda manuscript",
-"Vajasaneyi Samhita"
-],
-"pingala-chandahshastra": [
-"Chandahshastra manuscript",
-"Pingala metre"
-],
-"funan-kaundinya-kingdom": [
-"Oc Eo",
-"Funan Vishnu statue"
-],
-"shabara-mimamsa-bhashya": [
-"Mimamsa manuscript",
-"Purva Mimamsa"
-],
-"prabhavatigupta-vakataka-regent-queen": [
-"Vakataka",
-"Ramtek Kevala Narasimha"
-],
-"kalidasa-classical-sanskrit-poet": [
-"Shakuntala Raja Ravi Varma",
-"Meghaduta painting"
-],
-"vaikhanasa-sutra-vishnu-temple-worship": [
-"Vaikhanasa",
-"Vishnu temple archaka"
-],
-"smarta-panchayatana-puja-roots": [
-"Panchayatana",
-"Panchayatana puja"
-],
-"silappatikaram-manimekalai-tamil-epics": [
-"Kannagi statue",
-"Silappathikaram manuscript"
-],
-"aryabhatiya-499": [
-"Aryabhata statue",
-"Aryabhata stamp"
-],
-"varahamihira-panchasiddhantika": [
-"Varahamihira",
-"Brihat Samhita manuscript"
-],
-"prashastapada-padarthadharmasangraha": [
-"Vaisheshika manuscript",
-"Nyaya Vaisheshika"
-],
-"uddyotakara-nyaya-varttika": [
-"Nyaya manuscript",
-"Nyaya Sutra manuscript"
-],
-"vagbhata-ashtanga-hridaya": [
-"Ashtangahridaya manuscript",
-"Ashtanga Hridaya"
-],
-"brahmagupta-brahmasphutasiddhanta": [
-"Brahmagupta",
-"Brahmasphutasiddhanta manuscript"
-],
-"naresar-temples-nalesvara-morena": [
-"Naresar",
-"Naresar temples Morena"
-],
-"bhavabhuti-uttararamacharita": [
-"Uttararamacharita",
-"Rama Sita Lava Kusha painting"
-],
-"shalikanatha-prakaranapanchika-mimamsa": [
-"Prabhakara Mimamsa",
-"Mimamsa"
-],
-"krama-tradition-twelve-kalis-kashmir": [
-"Kali painting Pahari",
-"Kali Kashmir"
-],
-"malinivijayottara-tantra-trika": [
-"Trika Shaivism",
-"Kashmir Shaivism manuscript"
-],
-"jayanta-bhatta-nyayamanjari": [
-"Nyayamanjari",
-"Kashmir manuscript Sharada"
-],
-"somananda-shivadrishti": [
-"Sharada script manuscript",
-"Kashmir Shiva"
-],
-"kshemaraja-pratyabhijnahridayam": [
-"Pratyabhijna",
-"Shiva Kashmir painting"
-],
-"gunung-kawi-tampaksiring": [
-"Gunung Kawi temple",
-"Candi Gunung Kawi"
-],
-"sharadatilaka-prapanchasara": [
-"Sharada Tilaka manuscript",
-"Tantra manuscript"
-],
-"prabodhachandrodaya-krishna-mishra": [
-"Prabodhachandrodaya",
-"Prabodha Chandrodaya"
-],
-"kshemendra-dashavatara-charita": [
-"Dashavatara painting",
-"Dashavatara manuscript"
-],
-"anantavarman-chodaganga": [
-"Jagannath Temple Puri",
-"Puri Jagannath temple old"
-],
-"somashambhu-ishanashiva-shaiva-paddhati": [
-"Shiva puja manuscript",
-"Shaiva Siddhanta manuscript"
-],
-"jimutavahana-dayabhaga-inheritance": [
-"Dayabhaga",
-"Hindu law manuscript Bengal"
-],
-"vishnuvardhana-hoysala-king-belur": [
-"Chennakeshava Temple Belur",
-"Belur temple"
-],
-"shriharsha-khandanakhandakhadya": [
-"Naishadhacharita",
-"Nala Damayanti painting"
-],
-"aghorashiva-kriyakramadyotika": [
-"Chidambaram temple",
-"Shaiva ritual"
-],
-"channabasavanna-karana-hasuge": [
-"Ulavi Channabasavanna",
-"Ulavi temple"
-],
-"jayaratha-tantraloka-viveka": [
-"Tantraloka",
-"Abhinavagupta"
-],
-"harihara-ragales-shaiva-saints": [
-"Hampi Virupaksha",
-"Harihara Kannada poet"
-],
-"citsukha-tattvapradipika-advaita": [
-"Advaita manuscript",
-"Vedanta manuscript"
-],
-"maheshvarananda-maharthamanjari": [
-"Mahartha",
-"Kashmir Shaivism"
-],
-"sudarshana-suri-shrutaprakashika": [
-"Sri Bhashya manuscript",
-"Srirangam temple"
-],
-"vivaranaprameyasangraha-advaita": [
-"Vidyaranya",
-"Sringeri Vidyashankara"
-],
-"nagarakretagama-majapahit-hayam-wuruk": [
-"Nagarakretagama manuscript",
-"Negarakertagama"
-],
-"jivanmuktiviveka-living-liberation": [
-"Vidyaranya statue",
-"Hampi Vidyaranya"
-],
-"chamarasa-prabhulingalile-devaraya": [
-"Allama Prabhu",
-"Prabhulingaleele"
-],
-"bhalan-gujarati-akhyana-poetry": [
-"Bhalan",
-"Gujarati manuscript"
-],
-"sadananda-vedantasara-primer": [
-"Vedantasara",
-"Advaita Vedanta manuscript"
-],
-"sankardev-chihna-yatra": [
-"Ankiya Naat",
-"Bhaona Assam"
-],
-"prataparudra-deva-gajapati-odisha": [
-"Prataparudra Deva",
-"Gajapati Odisha"
-],
-"kathak-odissi-temple-dance": [
-"Mahari dance",
-"Odissi dance"
-],
-"ramananda-raya-chaitanya-dialogue": [
-"Ramananda Raya",
-"Chaitanya Mahaprabhu painting"
-],
-"raghunandana-smrititattva-bengal": [
-"Smriti manuscript Bengal",
-"Bengali manuscript"
-],
-"vijnanabhikshu-avibhaga-advaita": [
-"Yoga Sutra manuscript",
-"Samkhya manuscript"
-],
-"krishnananda-agamavagisha-tantrasara": [
-"Kali Bengal",
-"Dakshina Kali painting"
-],
-"gaudiya-goswami-books-carried-to-bengal": [
-"Bishnupur temple",
-"Srinivasa Acharya"
-],
-"keshavdas-ramchandrika-rasikpriya": [
-"Rasikapriya",
-"Rasikpriya painting"
-],
-"yatindramatadipika-srinivasadasa": [
-"Ramanuja painting",
-"Vishishtadvaita"
-],
-"raghunatha-nayak-govinda-dikshita": [
-"Thanjavur Nayak",
-"Govinda Dikshita"
-],
-"dharmaraja-vedanta-paribhasha": [
-"Vedanta Paribhasha",
-"Advaita"
-],
-"kshetrayya-telugu-padam": [
-"Kshetrayya",
-"Movva Venugopala"
-],
-"annambhatta-tarkasangraha": [
-"Tarkasangraha",
-"Nyaya manuscript Telugu"
-],
-"venkatamakhin-chaturdandi-prakashika": [
-"Carnatic music manuscript",
-"Veena painting Thanjavur"
-],
-"jagjivan-das-satnamis-barabanki": [
-"Jagjivan Das",
-"Kotwa dham"
-],
-"thrippadidanam-marthanda-varma": [
-"Padmanabhaswamy Temple",
-"Marthanda Varma"
-],
-"rammohan-roy-atmiya-sabha": [
-"Ram Mohan Roy",
-"Rammohun Roy portrait"
-],
-"vivekananda-colombo-to-almora": [
-"Swami Vivekananda 1897",
-"Vivekananda Madras 1897"
-],
-"annie-besant-central-hindu-college": [
-"Annie Besant",
-"Central Hindu College Benares"
-],
-"bhasa-plays-rediscovered-kerala": [
-"Bhasa",
-"Svapnavasavadattam"
-],
-"krishnamacharya-mysore-yogashala": [
-"Tirumalai Krishnamacharya",
-"Krishnamacharya yoga"
-],
-"kalakshetra-rukmini-devi-bharatanatyam": [
-"Rukmini Devi Arundale",
-"Kalakshetra"
-],
-"indian-national-calendar-saka": [
-"Indian national calendar",
-"Saka era"
-],
-"maharishi-transcendental-meditation-movement": [
-"Maharishi Mahesh Yogi",
-"Maharishi"
-],
-"parisada-hindu-dharma-bali-1959": [
-"Bali Hindu temple ceremony",
-"Pura Besakih ceremony"
-],
-"venkatesa-suprabhatam-ms-subbulakshmi": [
+"bhirrana-early-harappan-site": [
+"Bhirrana",
+"Bhirrana painting"
+],
+"lahuradewa-early-rice": [
+"Lahuradewa",
+"Lahuradewa painting"
+],
+"mehrgarh-neolithic-dentistry": [
+"Mehrgarh",
+"Mehrgarh painting"
+],
+"mehrgarh-cotton-threads-copper-bead": [
+"Mehrgarh",
+"Mehrgarh painting"
+],
+"kot-diji-amri-early-harappan": [
+"Kot Diji",
+"Kot Diji painting"
+],
+"harappa-ravi-phase": [
+"Harappa",
+"Harappa painting"
+],
+"burzahom-neolithic-pit-dwellings": [
+"Burzahom archaeological site",
+"Burzahom archaeological site painting"
+],
+"mature-harappan-urban-phase": [
+"Indus Valley Civilisation",
+"Indus Valley Civilisation painting"
+],
+"harappa-great-granary-hall": [
+"Harappa",
+"Harappa painting"
+],
+"mohenjo-daro-dancing-girl-bronze": [
+"Dancing Girl (prehistoric sculpture)",
+"Dancing Girl (prehistoric sculpture) painting"
+],
+"meluhha-mesopotamia-trade": [
+"Meluhha",
+"Meluhha painting"
+],
+"chanhu-daro-bead-workshops": [
+"Chanhudaro",
+"Chanhudaro painting"
+],
+"harappan-cubical-weights-binary-decimal": [
+"History of measurement systems in India",
+"History of measurement systems in India painting"
+],
+"meghalayan-age-4-2-kiloyear-event": [
+"4.2-kiloyear event",
+"4.2-kiloyear event painting"
+],
+"mohenjo-daro-priest-king-bust": [
+"Priest-King (sculpture)",
+"Priest-King (sculpture) painting"
+],
+"shortughai-harappan-outpost-oxus": [
+"Shortugai",
+"Shortugai painting"
+],
+"late-harappan-de-urbanisation": [
+"Periodisation of the Indus Valley Civilisation",
+"Periodisation of the Indus Valley Civilisation painting"
+],
+"cemetery-h-culture-harappa": [
+"Cemetery H culture",
+"Cemetery H culture painting"
+],
+"ochre-coloured-pottery-culture": [
+"Ochre Coloured Pottery culture",
+"Ochre Coloured Pottery culture painting"
+],
+"copper-hoard-culture-doab": [
+"Copper Hoard culture",
+"Copper Hoard culture painting"
+],
+"malhar-raja-nal-ka-tila-early-iron": [
+"Iron Age in India",
+"Iron Age in India painting"
+],
+"malwa-jorwe-chalcolithic-villages": [
+"Jorwe culture",
+"Jorwe culture painting"
+],
+"sapta-sindhu-seven-rivers": [
+"Sapta Sindhu",
+"Sapta Sindhu painting"
+],
+"gayatri-mantra-rigveda-3-62-10": [
+"Gayatri Mantra",
+"Gayatri Mantra painting"
+],
+"gandhara-grave-culture-swat": [
+"Gandhara grave culture",
+"Gandhara grave culture painting"
+],
+"aditi-vedic-mother-goddess": [
+"Aditi",
+"Aditi painting"
+],
+"painted-grey-ware-culture": [
+"Painted Grey Ware culture",
+"Painted Grey Ware culture painting"
+],
+"black-and-red-ware-eastern-india": [
+"Black and red ware",
+"Black and red ware painting"
+],
+"south-indian-megalithic-burials": [
+"Brahmagiri archaeological site",
+"Brahmagiri archaeological site painting"
+],
+"samjnana-sukta-rigveda-10-191": [
+"Rigveda",
+"Rigveda painting"
+],
+"taittiriya-brahmana-aranyaka": [
+"Taittiriya Brahmana",
+"Taittiriya Brahmana painting"
+],
+"vratya-kanda-atharvaveda": [
+"Atharvaveda",
+"Atharvaveda painting"
+],
+"rajasuya-vedic-royal-consecration": [
+"Rajasuya",
+"Rajasuya painting"
+],
+"panchala-vedic-centre-keshin-dalbhya": [
+"Panchala",
+"Panchala painting"
+],
+"hastinapura-ganga-flood-layer": [
+"Hastinapur",
+"Hastinapur painting"
+],
+"kaushambi-vatsa-capital-rampart": [
+"Kausambi",
+"Kausambi painting"
+],
+"rajghat-ancient-kashi-settlement": [
+"Varanasi",
+"Varanasi painting"
+],
+"aranyakas-forest-books": [
+"Aranyaka",
+"Aranyaka painting"
+],
+"northern-black-polished-ware": [
+"Northern Black Polished Ware",
+"Northern Black Polished Ware painting"
+],
+"panchagni-vidya-pravahana-jaivali": [
+"Panchagni Vidya",
+"Panchagni Vidya painting"
+],
+"madhu-vidya-dadhyanch-ashvins": [
+"Madhu-vidya",
+"Madhu-vidya painting"
+],
+"ajatashatru-of-kashi-teaches-balaki": [
+"Brihadaranyaka Upanishad",
+"Brihadaranyaka Upanishad painting"
+],
+"ashvalayana-shankhayana-rigveda-sutras": [
+"Srauta",
+"Srauta painting"
+],
+"vedic-shakhas-charanavyuha": [
+"Shakha",
+"Shakha painting"
+],
+"rina-traya-three-debts": [
+"Three Debts",
+"Three Debts painting"
+],
+"kapila-founder-of-samkhya": [
+"Kapila",
+"Kapila painting"
+],
+"charvaka-lokayata-materialism": [
+"Charvaka",
+"Charvaka painting"
+],
+"pratishakhya-shiksha-vedic-phonetics": [
+"Pratishakhya",
+"Pratishakhya painting"
+],
+"takshashila-ancient-seat-of-learning": [
+"Taxila",
+"Taxila painting"
+],
+"udayana-king-of-vatsa-vasavadatta": [
+"Udayana (king)",
+"Udayana (king) painting"
+],
+"ajivika-makkhali-gosala": [
+"Ajivika",
+"Ajivika painting"
+],
+"kautsa-objection-yaska-nirukta": [
+"Nirukta",
+"Nirukta painting"
+],
+"brihaddevata-shaunaka": [
+"Brihaddevata",
+"Brihaddevata painting"
+],
+"pancha-mahayajna-five-daily-sacrifices": [
+"Pancha Mahayajna",
+"Pancha Mahayajna painting"
+],
+"samannaphala-six-shramana-teachers": [
+"Samaññaphala Sutta",
+"Samaññaphala Sutta painting"
+],
+"yaska-nirukta-etymology": [
+"Nirukta",
+"Nirukta painting"
+],
+"punch-marked-coins-karshapana": [
+"Punch-marked coins",
+"Punch-marked coins painting"
+],
+"pre-panini-grammarians-shakatayana-apishali": [
+"Pāṇini",
+"Pāṇini painting"
+],
+"panchashikha-asuri-samkhya-teachers": [
+"Panchashikha",
+"Panchashikha painting"
+],
+"shalihotra-palakapya-horse-elephant-ayurveda": [
+"Shalihotra",
+"Shalihotra painting"
+],
+"mahapadma-nanda-empire-magadha": [
+"Nanda Empire",
+"Nanda Empire painting"
+],
+"kalanos-alexander-indian-ascetics": [
+"Kalanos",
+"Kalanos painting"
+],
+"chandragupta-maurya-founds-empire": [
+"Chandragupta Maurya",
+"Chandragupta Maurya painting"
+],
+"narayaniya-shvetadvipa-narada": [
+"Narayaniya",
+"Narayaniya painting"
+],
+"vidura-niti-udyoga-parva": [
+"Vidura",
+"Vidura painting"
+],
+"upavedas-four-auxiliary-vedas": [
+"Upaveda",
+"Upaveda painting"
+],
+"bindusara-second-mauryan-emperor": [
+"Bindusara",
+"Bindusara painting"
+],
+"ashoka-edicts-brahmanas-shramanas": [
+"Edicts of Ashoka",
+"Edicts of Ashoka painting"
+],
+"didarganj-yakshi": [
+"Didarganj Yakshi",
+"Didarganj Yakshi painting"
+],
+"ashoka-lion-capital-sarnath": [
+"Lion Capital of Ashoka",
+"Lion Capital of Ashoka painting"
+],
+"tamil-brahmi-cave-inscriptions-mangulam": [
+"Tamil-Brahmi",
+"Tamil-Brahmi painting"
+],
+"pyu-city-states-indian-influence": [
+"Pyu city-states",
+"Pyu city-states painting"
+],
+"bharhut-sanchi-stupa-railings": [
+"Bharhut",
+"Bharhut painting"
+],
+"mukhalinga-faces-of-shiva-linga": [
+"Mukhalinga",
+"Mukhalinga painting"
+],
+"satavahana-dynasty-founded-simuka": [
+"Satavahana dynasty",
+"Satavahana dynasty painting"
+],
+"jain-classification-numbers-infinity": [
+"Jain mathematics",
+"Jain mathematics painting"
+],
+"audumbara-coins-shiva-kartikeya": [
+"Audumbaras",
+"Audumbaras painting"
+],
+"gajalakshmi-on-early-coins-and-reliefs": [
+"Gaja Lakshmi",
+"Gaja Lakshmi painting"
+],
+"kujula-kadphises-founds-kushan-power": [
+"Kujula Kadphises",
+"Kujula Kadphises painting"
+],
+"hala-gatha-saptashati-prakrit": [
+"Gaha Sattasai",
+"Gaha Sattasai painting"
+],
+"indian-traders-berenike-socotra": [
+"Berenice Troglodytica",
+"Berenice Troglodytica painting"
+],
+"stridhana-womans-property-dharmashastra": [
+"Stridhana",
+"Stridhana painting"
+],
+"gandhara-school-of-art": [
+"Greco-Buddhist art",
+"Greco-Buddhist art painting"
+],
+"adhika-masa-intercalary-month": [
+"Adhika-masa",
+"Adhika-masa painting"
+],
+"mathura-school-kushan-sculpture": [
+"Mathura art",
+"Mathura art painting"
+],
+"ashvaghosha-buddhacharita-epic": [
+"Buddhacharita",
+"Buddhacharita painting"
+],
+"nagarjuna-madhyamaka-shunyata": [
+"Nagarjuna",
+"Nagarjuna painting"
+],
+"karikala-chola-kallanai-grand-anicut": [
+"Kallanai",
+"Kallanai painting"
+],
+"yavanajataka-greek-indian-horoscopy": [
+"Yavanajataka",
+"Yavanajataka painting"
+],
+"shashtitantra-samkhya-sixty-topics": [
+"Samkhya",
+"Samkhya painting"
+],
+"narada-smriti-and-vishnu-smriti": [
+"Naradasmriti",
+"Naradasmriti painting"
+],
+"andhra-ikshvaku-kings-vijayapuri": [
+"Andhra Ikshvaku",
+"Andhra Ikshvaku painting"
+],
+"vakataka-dynasty-vindhyashakti": [
+"Vakataka dynasty",
+"Vakataka dynasty painting"
+],
+"bodhayana-upavarsha-vritti-brahma-sutra": [
+"Brahma Sutras",
+"Brahma Sutras painting"
+],
+"arupadai-veedu-six-abodes-murugan": [
+"Arupadaiveedu",
+"Arupadaiveedu painting"
+],
+"gupta-gold-coins-bayana-hoard": [
+"Gupta Empire",
+"Gupta Empire painting"
+],
+"samudragupta-conquests-allahabad-prashasti": [
+"Samudragupta",
+"Samudragupta painting"
+],
+"vo-canh-sanskrit-inscription-champa": [
+"Võ Cạnh inscription",
+"Võ Cạnh inscription painting"
+],
+"trimurti-brahma-vishnu-shiva": [
+"Trimurti",
+"Trimurti painting"
+],
+"vakyakara-dramidacharya-pre-ramanuja-vedanta": [
+"Vishishtadvaita",
+"Vishishtadvaita painting"
+],
+"shudraka-mricchakatika-clay-cart": [
+"Mrichchhakatika",
+"Mrichchhakatika painting"
+],
+"amarasimha-amarakosha-thesaurus": [
+"Amarakosha",
+"Amarakosha painting"
+],
+"mehrauli-iron-pillar-vishnu-dhvaja": [
+"Iron pillar of Delhi",
+"Iron pillar of Delhi painting"
+],
+"kumaragupta-mahendraditya-gupta-emperor": [
+"Kumaragupta I",
+"Kumaragupta I painting"
+],
+"vatsyayana-nyaya-bhashya": [
+"Nyāya Sūtras",
+"Nyāya Sūtras painting"
+],
+"kamandaka-nitisara-statecraft": [
+"Nitisara",
+"Nitisara painting"
+],
+"lokavibhaga-jain-cosmology-decimal-zero": [
+"Lokavibhaga",
+"Lokavibhaga painting"
+],
+"gupta-art-sarnath-mathura-styles": [
+"Gupta art",
+"Gupta art painting"
+],
+"bhartrihari-vakyapadiya-sphota": [
+"Bhartṛhari",
+"Bhartṛhari painting"
+],
+"dignaga-buddhist-logic-pramanasamuccaya": [
+"Dignāga",
+"Dignāga painting"
+],
+"pashupata-sutra-kaundinya-panchartha-bhashya": [
+"Pashupata Shaivism",
+"Pashupata Shaivism painting"
+],
+"bower-manuscript-ayurveda-kucha": [
+"Bower Manuscript",
+"Bower Manuscript painting"
+],
+"kashyapa-samhita-kaumarabhritya-pediatrics": [
+"Kashyap Samhita",
+"Kashyap Samhita painting"
+],
+"pulakeshin-first-badami-chalukya": [
+"Pulakeshin I",
+"Pulakeshin I painting"
+],
+"harihara-shankaranarayana-icon": [
+"Harihara",
+"Harihara painting"
+],
+"mandapeshwar-caves-borivali": [
+"Mandapeshwar Caves",
+"Mandapeshwar Caves painting"
+],
+"varahamihira-brihat-jataka-horoscopy": [
+"Brihat Jataka",
+"Brihat Jataka painting"
+],
+"vishakhadatta-mudrarakshasa-play": [
+"Mudrarakshasa",
+"Mudrarakshasa painting"
+],
+"talamana-iconometry-image-proportions": [
+"Talamana",
+"Talamana painting"
+],
+"bharavi-kiratarjuniya-mahakavya": [
+"Kiratarjuniya",
+"Kiratarjuniya painting"
+],
+"chenla-khmer-kingdom-bhavavarman": [
+"Chenla",
+"Chenla painting"
+],
+"early-kalachuris-mahishmati-krishnaraja": [
+"Kalachuris of Mahishmati",
+"Kalachuris of Mahishmati painting"
+],
+"ellora-dhumar-lena-cave-29": [
+"Ellora Caves",
+"Ellora Caves painting"
+],
+"bhartriprapancha-bhedabheda-vedanta": [
+"Bhedabheda",
+"Bhedabheda painting"
+],
+"prabhakara-gurumata-mimamsa": [
+"Prabhākara",
+"Prabhākara painting"
+],
+"bhattikavya-ravanavadha-rama-epic": [
+"Bhaṭṭikāvya",
+"Bhaṭṭikāvya painting"
+],
+"banabhatta-harshacharita-kadambari": [
+"Banabhatta",
+"Banabhatta painting"
+],
+"khair-khaneh-surya-marble-kabul": [
+"Khair Khaneh",
+"Khair Khaneh painting"
+],
+"shailodbhava-dynasty-kongoda-odisha": [
+"Shailodbhava dynasty",
+"Shailodbhava dynasty painting"
+],
+"bhaskara-i-aryabhatiya-commentary": [
+"Bhāskara I",
+"Bhāskara I painting"
+],
+"ravikirti-aihole-prashasti-inscription": [
+"Aihole inscription",
+"Aihole inscription painting"
+],
+"maga-brahmins-sun-worship-samba-purana": [
+"Samba Purana",
+"Samba Purana painting"
+],
+"dashavatara-ten-avatars-of-vishnu": [
+"Dashavatara",
+"Dashavatara painting"
+],
+"yuktidipika-samkhyakarika-commentary": [
+"Samkhyakarika",
+"Samkhyakarika painting"
+],
+"dharmakirti-pramanavarttika": [
+"Dharmakirti",
+"Dharmakirti painting"
+],
+"subandhu-dandin-sanskrit-prose-romance": [
+"Daṇḍin",
+"Daṇḍin painting"
+],
+"magha-shishupalavadha-mahakavya": [
+"Shishupala Vadha",
+"Shishupala Vadha painting"
+],
+"kashika-vritti-jayaditya-vamana": [
+"Kāśikāvṛttī",
+"Kāśikāvṛttī painting"
+],
+"srivijaya-palembang-maritime-kingdom": [
+"Srivijaya",
+"Srivijaya painting"
+],
+"ravigupta-siddhasara-ayurveda": [
+"Ayurveda",
+"Ayurveda painting"
+],
+"manasara-architecture-treatise": [
+"Manasara",
+"Manasara painting"
+],
+"brihat-parashara-hora-shastra": [
+"Brihat Parashara Hora Shastra",
+"Brihat Parashara Hora Shastra painting"
+],
+"madhavakara-madhava-nidana": [
+"Madhava Nidana",
+"Madhava Nidana painting"
+],
+"nagabhata-first-imperial-pratihara": [
+"Nagabhata I",
+"Nagabhata I painting"
+],
+"umbeka-parthasarathi-bhatta-mimamsa": [
+"Kumārila Bhaṭṭa",
+"Kumārila Bhaṭṭa painting"
+],
+"haribhadra-shaddarshana-samuccaya": [
+"Haribhadra",
+"Haribhadra painting"
+],
+"rajiv-lochan-temple-rajim": [
+"Rajiv Lochan Temple",
+"Rajiv Lochan Temple painting"
+],
+"panchatantra-kalila-wa-dimna-translation": [
+"Kalila and Dimna",
+"Kalila and Dimna painting"
+],
+"gopala-founds-pala-dynasty": [
+"Pala Empire",
+"Pala Empire painting"
+],
+"zij-al-sindhind-indian-astronomy-baghdad": [
+"Zij as-Sindhind",
+"Zij as-Sindhind painting"
+],
+"kalasan-tara-temple-sailendra": [
+"Kalasan",
+"Kalasan painting"
+],
+"shantarakshita-tattvasangraha": [
+"Śāntarakṣita",
+"Śāntarakṣita painting"
+],
+"dieng-plateau-shiva-temples-java": [
+"Dieng temples",
+"Dieng temples painting"
+],
+"dhruva-dharavarsha-rashtrakuta-north-campaign": [
+"Dhruva Dharavarsha",
+"Dhruva Dharavarsha painting"
+],
+"bhaskara-bhedabheda-vedanta": [
+"Bhāskara (Bhedabheda Vedanta)",
+"Bhāskara (Bhedabheda Vedanta) painting"
+],
+"jayarashi-tattvopaplavasimha": [
+"Jayarāśi Bhaṭṭa",
+"Jayarāśi Bhaṭṭa painting"
+],
+"charaka-sushruta-arabic-translations": [
+"Indian influence on Islamic science",
+"Indian influence on Islamic science painting"
+],
+"jayavarman-second-khmer-empire-devaraja": [
+"Jayavarman II",
+"Jayavarman II painting"
+],
+"kapalika-kalamukha-shaiva-orders": [
+"Kalamukha",
+"Kalamukha painting"
+],
+"sureshvara-naishkarmya-siddhi-varttika": [
+"Sureśvara",
+"Sureśvara painting"
+],
+"padmapada-panchapadika": [
+"Padmapadacharya",
+"Padmapadacharya painting"
+],
+"hindu-shahi-dynasty-kabul-gandhara": [
+"Hindu Shahis",
+"Hindu Shahis painting"
+],
+"vachaspati-mishra-bhamati": [
+"Vāchaspati Misra",
+"Vāchaspati Misra painting"
+],
+"vijayalaya-founds-imperial-chola-thanjavur": [
+"Vijayalaya Chola",
+"Vijayalaya Chola painting"
+],
+"anandavardhana-dhvanyaloka-dhvani": [
+"Anandavardhana",
+"Anandavardhana painting"
+],
+"shankaranarayana-laghubhaskariya-vivarana": [
+"Śaṅkaranārāyaṇa",
+"Śaṅkaranārāyaṇa painting"
+],
+"spanda-karika-kallata": [
+"Bhatta Kallata",
+"Bhatta Kallata painting"
+],
+"indrapura-dong-duong-champa-monastery": [
+"Indrapura (Champa)",
+"Indrapura (Champa) painting"
+],
+"bakhshali-manuscript-mathematics": [
+"Bakhshali manuscript",
+"Bakhshali manuscript painting"
+],
+"ranipur-jharial-yogini-temple": [
+"Chausath Yogini Temple, Ranipur Jharial",
+"Chausath Yogini Temple, Ranipur Jharial painting"
+],
+"shiva-mahimna-stotra-pushpadanta": [
+"Shiva Mahimna Stotra",
+"Shiva Mahimna Stotra painting"
+],
+"rajashekhara-kavyamimamsa": [
+"Rajashekhara (Sanskrit poet)",
+"Rajashekhara (Sanskrit poet) painting"
+],
+"kamarupa-pala-dynasty-brahmapala": [
+"Pala dynasty (Kamarupa)",
+"Pala dynasty (Kamarupa) painting"
+],
+"utpaladeva-ishvara-pratyabhijna-karika": [
+"Utpaladeva",
+"Utpaladeva painting"
+],
+"mularaja-founds-chaulukya-solanki": [
+"Mularaja",
+"Mularaja painting"
+],
+"sadyojyoti-nareshvarapariksha-ramakantha": [
+"Shaiva Siddhanta",
+"Shaiva Siddhanta painting"
+],
+"aryabhata-ii-shripati-siddhantic-astronomy": [
+"Aryabhata II",
+"Aryabhata II painting"
+],
+"somadeva-suri-yashastilaka-champu": [
+"Somadeva Suri",
+"Somadeva Suri painting"
+],
+"pre-rup-rajendravarman-state-temple": [
+"Pre Rup",
+"Pre Rup painting"
+],
+"udayana-nyayakusumanjali": [
+"Nyayakusumanjali",
+"Nyayakusumanjali painting"
+],
+"rajaraja-first-chola-accession-985": [
+"Rajaraja I",
+"Rajaraja I painting"
+],
+"airlangga-kahuripan-java-king": [
+"Airlangga",
+"Airlangga painting"
+],
+"bhoja-tattvaprakasha-shaiva-treatise": [
+"Bhoja",
+"Bhoja painting"
+],
+"amritasiddhi-hatha-yoga-text": [
+"Amritasiddhi",
+"Amritasiddhi painting"
+],
+"samarangana-sutradhara-bhoja-yantras": [
+"Samarangana Sutradhara",
+"Samarangana Sutradhara painting"
+],
+"bilhana-vikramankadevacharita": [
+"Bilhana",
+"Bilhana painting"
+],
+"gahadavala-kings-of-kashi-and-kannauj": [
+"Gahadavala dynasty",
+"Gahadavala dynasty painting"
+],
+"navnath-nine-naths": [
+"Navnath",
+"Navnath painting"
+],
+"shivaditya-saptapadarthi": [
+"Vaisheshika",
+"Vaisheshika painting"
+],
+"yoga-yajnavalkya-pranayama-text": [
+"Yoga Yajnavalkya",
+"Yoga Yajnavalkya painting"
+],
+"vidyakara-subhashitaratnakosha-anthology": [
+"Vidyakara",
+"Vidyakara painting"
+],
+"someshvara-iii-manasollasa-encyclopedia": [
+"Manasollasa",
+"Manasollasa painting"
+],
+"lakshmidhara-krityakalpataru-nibandha": [
+"Govindachandra (Gahadavala dynasty)",
+"Govindachandra (Gahadavala dynasty) painting"
+],
+"srikantha-shivadvaita-brahma-sutra": [
+"Shiva Advaita",
+"Shiva Advaita painting"
+],
+"dalhana-nibandhasangraha-sushruta-commentary": [
+"Dalhana",
+"Dalhana painting"
+],
+"paramardi-chandela-king-of-mahoba": [
+"Paramardi",
+"Paramardi painting"
+],
+"anandagiri-tikas-on-shankara": [
+"Adi Shankara",
+"Adi Shankara painting"
+],
+"rama-tapaniya-rama-mantra": [
+"Rama tapaniya Upanishad",
+"Rama tapaniya Upanishad painting"
+],
+"nampillai-eedu-commentary": [
+"Tiruvaymoli",
+"Tiruvaymoli painting"
+],
+"amalananda-vedanta-kalpataru": [
+"Amalananda",
+"Amalananda painting"
+],
+"arulnandi-sivajnana-siddhiyar": [
+"Shaiva Siddhanta",
+"Shaiva Siddhanta painting"
+],
+"vishnuswami-rudra-sampradaya": [
+"Vishnuswami",
+"Vishnuswami painting"
+],
+"rasaratna-samuchaya-rasashastra": [
+"Rasaratna Samuchaya",
+"Rasaratna Samuchaya painting"
+],
+"umapati-shivacharya-siddhanta-ashtaka": [
+"Umapathi Shivachariyar",
+"Umapathi Shivachariyar painting"
+],
+"gangesha-tattvachintamani-navya-nyaya": [
+"Tattvachintamani",
+"Tattvachintamani painting"
+],
+"sthala-purana-temple-legends": [
+"Sthala purana",
+"Sthala purana painting"
+],
+"ayutthaya-kingdom-named-after-ayodhya": [
+"Ayutthaya Kingdom",
+"Ayutthaya Kingdom painting"
+],
+"narayana-pandita-ganita-kaumudi": [
+"Ganita Kaumudi",
+"Ganita Kaumudi painting"
+],
+"jayatirtha-nyaya-sudha": [
+"Jayatirtha",
+"Jayatirtha painting"
+],
+"shripati-pandita-shrikara-bhashya": [
+"Lingayatism",
+"Lingayatism painting"
+],
+"conti-and-abdur-razzaq-at-vijayanagara": [
+"Vijayanagara",
+"Vijayanagara painting"
+],
+"parameshvara-drigganita-kerala-astronomy": [
+"Drigganita",
+"Drigganita painting"
+],
+"kapilendra-deva-gajapati-dynasty-founded": [
+"Kapilendra Deva",
+"Kapilendra Deva painting"
+],
+"shankara-mishra-upaskara-mithila": [
+"Shankara Mishra",
+"Shankara Mishra painting"
+],
+"rao-jodha-founds-jodhpur-mehrangarh": [
+"Mehrangarh",
+"Mehrangarh painting"
+],
+"rao-bika-founds-bikaner": [
+"Bikaner",
+"Bikaner painting"
+],
+"raghunatha-shiromani-didhiti": [
+"Raghunatha Siromani",
+"Raghunatha Siromani painting"
+],
+"krishnadevaraya-virupaksha-mandapa-1510": [
+"Virupaksha Temple, Hampi",
+"Virupaksha Temple, Hampi painting"
+],
+"nrisimhashrama-ramatirtha-advaita": [
+"Advaita Vedanta",
+"Advaita Vedanta painting"
+],
+"shivagrayogin-shaiva-siddhanta": [
+"Shaiva Siddhanta",
+"Shaiva Siddhanta painting"
+],
+"bhavamishra-bhavaprakasha-ayurveda": [
+"Bhavamishra",
+"Bhavamishra painting"
+],
+"udai-singh-ii-founds-udaipur": [
+"Udaipur",
+"Udaipur painting"
+],
+"tansen-and-dhrupad-singing": [
+"Tansen",
+"Tansen painting"
+],
+"jiva-goswami-shat-sandarbha": [
+"Jiva Goswami",
+"Jiva Goswami painting"
+],
+"prakashananda-drishti-srishti-vada": [
+"Prakāśānanda",
+"Prakāśānanda painting"
+],
+"mahidhara-mantramahodadhi": [
+"Mahīdhara",
+"Mahīdhara painting"
+],
+"ram-rasik-sampradaya": [
+"Ramanandi Sampradaya",
+"Ramanandi Sampradaya painting"
+],
+"adi-granth-installed-harmandir-sahib": [
+"Guru Granth Sahib",
+"Guru Granth Sahib painting"
+],
+"apadeva-mimamsa-nyaya-prakasha": [
+"Apadeva",
+"Apadeva painting"
+],
+"kamalakara-bhatta-nirnayasindhu": [
+"Dharmaśāstra",
+"Dharmaśāstra painting"
+],
+"mitra-mishra-viramitrodaya": [
+"Vīramitrodaya",
+"Vīramitrodaya painting"
+],
+"bhattoji-dikshita-siddhanta-kaumudi": [
+"Bhattoji Dikshita",
+"Bhattoji Dikshita painting"
+],
+"vishvanatha-nyayapanchanana-bhasha-pariccheda": [
+"Navya-Nyāya",
+"Navya-Nyāya painting"
+],
+"samarth-ramdas-akra-maruti-temples": [
+"Maruti Temples, Maharashtra",
+"Maruti Temples, Maharashtra painting"
+],
+"gadadhara-bhattacharya-navya-nyaya": [
+"Navya-Nyāya",
+"Navya-Nyāya painting"
+],
+"hatharatnavali-84-asanas": [
+"Haṭha Ratnāvalī",
+"Haṭha Ratnāvalī painting"
+],
+"jagannatha-panditaraja-rasagangadhara-ganga-lahari": [
+"Jagannatha Panditaraja",
+"Jagannatha Panditaraja painting"
+],
+"dara-shikoh-baba-lal-dialogues": [
+"Dara Shikoh",
+"Dara Shikoh painting"
+],
+"tavernier-bernier-kashi-travel-accounts": [
+"Jean-Baptiste Tavernier",
+"Jean-Baptiste Tavernier painting"
+],
+"nilakantha-chaturdhara-bharatabhavadipa": [
+"Neelakantha Chaturdhara",
+"Neelakantha Chaturdhara painting"
+],
+"sajjangad-samarth-ramdas-samadhi": [
+"Sajjangad",
+"Sajjangad painting"
+],
+"pahari-kishangarh-radha-krishna-miniatures": [
+"Pahari painting",
+"Pahari painting painting"
+],
+"khalsa-founding-anandpur-vaisakhi": [
+"Khalsa",
+"Khalsa painting"
+],
+"gheranda-samhita-saptanga-yoga": [
+"Gheranda Samhita",
+"Gheranda Samhita painting"
+],
+"sawai-jai-singh-founds-jaipur": [
+"Jaipur",
+"Jaipur painting"
+],
+"bharatchandra-annada-mangal": [
+"Annada Mangal",
+"Annada Mangal painting"
+],
+"shobhabazar-rajbari-durga-puja": [
+"Shobhabazar Rajbari",
+"Shobhabazar Rajbari painting"
+],
+"vivadarnavasetu-halhed-gentoo-code": [
+"Gentoo Code",
+"Gentoo Code painting"
+],
+"asiatic-society-calcutta-founded-1784": [
+"Asiatic Society",
+"Asiatic Society painting"
+],
+"william-jones-sacontala-translation": [
+"Shakuntala (play)",
+"Shakuntala (play) painting"
+],
+"benares-government-sanskrit-college-1791": [
+"Sampurnanand Sanskrit Vishwavidyalaya",
+"Sampurnanand Sanskrit Vishwavidyalaya painting"
+],
+"indian-rhinoplasty-report-1794": [
+"Rhinoplasty",
+"Rhinoplasty painting"
+],
+"jagannatha-tarkapanchanana-vivadabhangarnava": [
+"Jagannath Tarka Panchanan",
+"Jagannath Tarka Panchanan painting"
+],
+"colin-mackenzie-south-indian-collection": [
+"Colin Mackenzie",
+"Colin Mackenzie painting"
+],
+"upanishad-brahmayogin-108-upanishads": [
+"Upanishad Brahmayogin",
+"Upanishad Brahmayogin painting"
+],
+"anquetil-duperron-oupnekhat": [
+"Sirr-i-Akbar",
+"Sirr-i-Akbar painting"
+],
+"friedrich-schlegel-language-wisdom-indians": [
+"Friedrich Schlegel",
+"Friedrich Schlegel painting"
+],
+"lallu-lal-prem-sagar-krishna": [
+"Prem Sagar",
+"Prem Sagar painting"
+],
+"poona-hindoo-college-dakshina-fund": [
+"Deccan College Post-Graduate and Research Institute",
+"Deccan College Post-Graduate and Research Institute painting"
+],
+"calcutta-sanskrit-college-1824": [
+"Sanskrit College and University",
+"Sanskrit College and University painting"
+],
+"haibatbaba-arphalkar-dnyaneshwar-palkhi": [
+"Pandharpur Vari",
+"Pandharpur Vari painting"
+],
+"james-tod-annals-of-rajasthan": [
+"James Tod",
+"James Tod painting"
+],
+"ts-burt-khajuraho-visit-1838": [
+"Khajuraho Group of Monuments",
+"Khajuraho Group of Monuments painting"
+],
+"archaeological-survey-of-india-founded-1861": [
+"Archaeological Survey of India",
+"Archaeological Survey of India painting"
+],
+"nirnaya-sagar-press-bombay": [
+"Nirnaya Sagar Press",
+"Nirnaya Sagar Press painting"
+],
+"bharatendu-harishchandra-modern-hindi": [
+"Bharatendu Harishchandra",
+"Bharatendu Harishchandra painting"
+],
+"monier-williams-sanskrit-english-dictionary": [
+"Monier Monier-Williams",
+"Monier Monier-Williams painting"
+],
+"sacred-books-of-the-east-series": [
+"Sacred Books of the East",
+"Sacred Books of the East painting"
+],
+"edwin-arnold-song-celestial-gita": [
+"The Song Celestial",
+"The Song Celestial painting"
+],
+"mysore-government-oriental-library-1891": [
+"Oriental Research Institute Mysore",
+"Oriental Research Institute Mysore painting"
+],
+"advaita-ashrama-mayavati": [
+"Advaita Ashrama",
+"Advaita Ashrama painting"
+],
+"pc-ray-history-of-hindu-chemistry": [
+"A History of Hindu Chemistry",
+"A History of Hindu Chemistry painting"
+],
+"swami-rama-tirtha-japan-america": [
+"Rama Tirtha",
+"Rama Tirtha painting"
+],
+"vedanta-society-old-temple-san-francisco": [
+"Vedanta Society Old Temple",
+"Vedanta Society Old Temple painting"
+],
+"kashmir-series-of-texts-and-studies-begins": [
+"Kashmir Shaivism",
+"Kashmir Shaivism painting"
+],
+"sri-aurobindo-arya-philosophical-review": [
+"Arya: A Philosophical Review",
+"Arya: A Philosophical Review painting"
+],
+"brajendranath-seal-positive-sciences-hindus": [
+"Brajendranath Seal",
+"Brajendranath Seal painting"
+],
+"bhandarkar-oriental-research-institute-pune": [
+"Bhandarkar Oriental Research Institute",
+"Bhandarkar Oriental Research Institute painting"
+],
+"yogendra-kuvalayananda-scientific-yoga": [
+"Kuvalayananda",
+"Kuvalayananda painting"
+],
+"harappa-first-excavation-1921": [
+"Harappa",
+"Harappa painting"
+],
+"dasgupta-history-of-indian-philosophy": [
+"Surendranath Dasgupta",
+"Surendranath Dasgupta painting"
+],
+"sri-aurobindo-siddhi-day-1926": [
+"Sri Aurobindo Ashram",
+"Sri Aurobindo Ashram painting"
+],
+"chinmayananda-studies-under-tapovan-maharaj": [
+"Tapovan Maharaj",
+"Tapovan Maharaj painting"
+],
+"majumdar-history-culture-indian-people": [
+"The History and Culture of the Indian People",
+"The History and Culture of the Indian People painting"
+],
+"buddha-jayanti-2500-years-1956": [
+"Vesak",
+"Vesak painting"
+],
+"sanskrit-commission-report-1957": [
+"Suniti Kumar Chatterji",
+"Suniti Kumar Chatterji painting"
+],
+"pv-kane-history-of-dharmashastra-completed": [
+"History of Dharmaśāstra",
+"History of Dharmaśāstra painting"
+],
+"bihar-school-of-yoga-munger": [
+"Bihar School of Yoga",
+"Bihar School of Yoga painting"
+],
+"ms-subbulakshmi-united-nations-1966": [
 "M. S. Subbulakshmi",
-"Venkateswara Tirumala"
+"M. S. Subbulakshmi painting"
 ],
-"amar-chitra-katha-anant-pai": [
-"Anant Pai",
-"Amar Chitra Katha"
+"beatles-rishikesh-ashram-1968": [
+"Chaurasi Kutia",
+"Chaurasi Kutia painting"
 ],
-"jai-santoshi-maa-film-1975": [
-"Santoshi Mata",
-"Santoshi Mata temple"
+"satchidananda-woodstock-opening-address": [
+"Satchidananda Saraswati",
+"Satchidananda Saraswati painting"
 ],
-"new-nalanda-university-campus-rajgir": [
-"Nalanda University Rajgir campus",
-"Nalanda University new campus"
+"nambudiri-agnicayana-1975-altar-of-fire": [
+"Agnicayana",
+"Agnicayana painting"
 ],
-"baps-swaminarayan-mandir-paris": [
-"BAPS Paris",
-"Swaminarayan temple France"
+"hinduism-today-magazine-1979": [
+"Hinduism Today",
+"Hinduism Today painting"
+],
+"art-of-living-foundation-1981": [
+"Art of Living Foundation",
+"Art of Living Foundation painting"
+],
+"malibu-hindu-temple-venkateswara": [
+"Malibu Hindu Temple",
+"Malibu Hindu Temple painting"
+],
+"parliament-of-world-religions-centenary-1993": [
+"Declaration Toward a Global Ethic",
+"Declaration Toward a Global Ethic painting"
+],
+"kanchi-paramacharya-passing-1994": [
+"Chandrashekarendra Saraswati",
+"Chandrashekarendra Saraswati painting"
+],
+"akshaya-patra-school-midday-meals": [
+"Akshaya Patra Foundation",
+"Akshaya Patra Foundation painting"
+],
+"akshardham-robbinsville-new-jersey": [
+"Swaminarayan Akshardham (Robbinsville, New Jersey)",
+"Swaminarayan Akshardham (Robbinsville, New Jersey) painting"
+],
+"somnath-amrut-parv-75-years-consecration": [
+"Somnath temple",
+"Somnath temple painting"
 ]
 }
