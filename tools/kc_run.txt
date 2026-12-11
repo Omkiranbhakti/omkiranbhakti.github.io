@@ -1,2 +1,2 @@
-build
-# b18-b20 first image pick (167)
+cand
+# b18-b20 second search for 133 emoji cards
