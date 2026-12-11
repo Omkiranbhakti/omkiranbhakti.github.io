@@ -1,2 +1,2 @@
-build
-# batch-13 images (34 picks)
+cand
+# batch-14+15 image candidates (195 cards)
