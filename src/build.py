@@ -881,6 +881,7 @@ if MON.AMAZON_TAG:
         _b = MON.festival_box(_s)
         if _b and "samagri-box" not in PAGES[_s]:
             PAGES[_s] = PAGES[_s].replace('<section class="xplore no-print">', _b + '<section class="xplore no-print">', 1)
+exec(open(os.path.join(os.path.dirname(__file__), "thin_extra.py"), encoding="utf-8").read())  # extra sections for short pages
 # ---------------- English edition of every page (src/en_auto.py + src/en_tr/*.json) ----------------
 import en_auto as _EA
 _EA.add_entities("S", {html.unescape(c[2]): _roman_line(html.unescape(c[2])).rstrip(" ।॥").title() for c in CATALOG})
