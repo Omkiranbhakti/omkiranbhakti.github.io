@@ -1,2 +1,2 @@
-cand
-# b18-b20 300 new cards
+build
+# b18-b20 first image pick (167)
