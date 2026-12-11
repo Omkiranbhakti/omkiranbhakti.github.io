@@ -48,6 +48,7 @@ LP = {
  "iskcon-bangalore": ("इस्कॉन बेंगलुरु", "iskcon-bangalore-live-darshan.html"),
  "iskcon-delhi": ("इस्कॉन दिल्ली", "iskcon-delhi-live-darshan.html"),
 }
+exec(open(os.path.join(os.path.dirname(__file__), "live_more.py"), encoding="utf-8").read())
 _GUIDE_OF = {g["live"]: g for g in DARSHAN if g.get("live")}
 _lp_rows = [d for d in LIVE if d[0] in LP]
 
@@ -86,7 +87,7 @@ def _lp_glance(slug, g):
     if d.get("tip"): rows.append(("ध्यान दें", e(d["tip"])))
     tr = "".join(f"<tr><th>{k}</th><td>{v}</td></tr>" for k, v in rows)
     html = (f'<div class="tbl"><table class="ptable lp-glance"><tbody>{tr}</tbody></table></div>'
-            f'<p class="small">समय मौसम और त्योहारों पर बदल जाता है। जानकारी की जाँच: {LI_CHECKED if slug in LI else DG_CHECKED}।</p>')
+            f'<p class="small">समय मौसम और त्योहारों पर बदल जाता है। जानकारी की जाँच: {LM_CHECKED if slug in LM else (LI_CHECKED if slug in LI else DG_CHECKED)}।</p>')
     return html, d
 
 for slug, name, place, cid, cname, note, art, aarti, rel in _lp_rows:
@@ -95,10 +96,15 @@ for slug, name, place, cid, cname, note, art, aarti, rel in _lp_rows:
     kws = LIVE_KW.get(slug, [])
     ans = (f"{e(name)}, {e(place)} के <strong>आज के लाइव दर्शन</strong> इसी पेज पर देखें — सीधे मंदिर के आधिकारिक YouTube चैनल “{e(cname)}” से। "
            "प्रसारण आरती और विशेष अवसरों पर लाइव आता है; उस समय लाइव न हो तो ‘दर्शन और आरती’ दबाएँ, मंदिर के सबसे नए दर्शन चलेंगे।")
+    lm = LM.get(slug)
     secs = ['<h2 class="k-h">आज के लाइव दर्शन</h2>' + _dg_player(slug, name)]
+    if lm and lm.get("hours"): secs.append(_lm_status(slug, lm))
     gl, gd = _lp_glance(slug, g)
     if gl:
         secs.append(f'<h2 class="k-h">{e(short)} दर्शन का समय, आरती और टिकट — एक नज़र में</h2>' + gl)
+    if lm:
+        if lm.get("intro"): secs.append(f'<h2 class="k-h">{e(name)} के बारे में</h2>' + "".join(f"<p>{e(x)}</p>" for x in lm["intro"]))
+        secs.append(_lm_sections(slug, short, lm))
     en = _lp_en(slug)
     kws = kws + [f"आज के {short} दर्शन", f"{short} दर्शन का समय", f"{short} आरती का समय", f"{short} VIP दर्शन टिकट बुकिंग", f"{short} आधिकारिक वेबसाइट"]
     if en:
@@ -127,6 +133,10 @@ for slug, name, place, cid, cname, note, art, aarti, rel in _lp_rows:
         faqs.append((f"{short} में VIP या शीघ्र दर्शन का टिकट कितने का है?", gd["ticket"] + (f"। बुकिंग: {gd['book'][1]}" if gd.get("book") else "") + "।"))
     if gd.get("official"):
         faqs.append((f"{short} मंदिर की आधिकारिक वेबसाइट कौन सी है?", f"{gd['official'][1]} — बुकिंग और दान सिर्फ़ आधिकारिक वेबसाइट से करें, किसी एजेंट या WhatsApp नंबर को पैसे न भेजें।"))
+    if lm and lm.get("prasad"):
+        faqs.append((f"{short} में प्रसाद क्या चढ़ता है?", lm["prasad"]))
+    if lm and lm.get("crowd"):
+        faqs.append((f"{short} में भीड़ कब कम रहती है?", lm["crowd"]))
     if g:
         faqs.append((f"{short} में दर्शन की बुकिंग कैसे करें?", f"टिकट, बुकिंग, समय और नियम की पूरी जानकारी हमारी <a href=\"{g['slug']}\">{short} दर्शन गाइड</a> में है।"))
     body = (band(f"{short} लाइव दर्शन: आज के दर्शन और आरती", ans, f"{short} लाइव दर्शन") +
@@ -135,6 +145,7 @@ for slug, name, place, cid, cname, note, art, aarti, rel in _lp_rows:
             '<section class="band no-print"><div class="wrap">' + sec_head("दूसरे मंदिरों के लाइव दर्शन") + more + "</div></section>" +
             faq_html(faqs) + DG_JS)
     temple = {"@type": "HinduTemple", "name": name, "address": {"@type": "PostalAddress", "addressLocality": place, "addressCountry": "IN"}}
+    if lm and lm.get("hours"): temple["openingHoursSpecification"] = _lm_hours_ld(lm)
     if gd.get("official"): temple["sameAs"] = gd["official"][0]
     ld = [{"@type": "WebPage", "name": f"{short} लाइव दर्शन", "about": temple}, faq_ld(faqs)]
     add(ps, (f"{short} लाइव दर्शन आज — दर्शन का समय, आरती टाइम" + (", VIP टिकट बुकिंग" if gd.get("book") or gd.get("ticket") else "") + " | OmKiran Bhakti") if gd else f"{short} लाइव दर्शन आज — आधिकारिक प्रसारण, आरती और आज के दर्शन | OmKiran Bhakti",
