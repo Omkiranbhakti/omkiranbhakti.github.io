@@ -1,2 +1,2 @@
-cand
-# second image search for 110 cards without images
+build
+# images for 52 older emoji cards (second Commons search)
