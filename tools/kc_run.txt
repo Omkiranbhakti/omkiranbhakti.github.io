@@ -1,2 +1,2 @@
-build
-# batch-14+15 images (135 picks)
+cand
+# second image search for 110 cards without images
