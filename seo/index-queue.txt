@@ -1,5 +1,11 @@
 # Google Search Console "Request indexing" queue — one URL path per line, top = highest priority.
 # The daily task requests up to Google's quota (~10/day), then moves done lines to seo/index-done.txt.
+# --- bhakti samachar 2026-12-11 ---
+bhakti-samachar.html
+bhakti-samachar-2026-12-11.html
+shankh-kyon-bajate-hain.html
+parikrama-kaise-karen.html
+jankari.html
 # --- roadmap pages 2026-12-11 ---
 makar-sankranti-daan-snan.html
 paush-putrada-ekadashi-katha.html

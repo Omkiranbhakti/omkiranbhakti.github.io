@@ -235,7 +235,8 @@ def ico(name, cls="ic"):
 # Grouped main navigation (URLs unchanged; only the menu is reorganised)
 NAVG = [
  ("आज", "sun", [("aaj-ka-panchang.html","आज का पंचांग","तिथि, नक्षत्र, राहुकाल"),("aaj-ka-choghadiya.html","चौघड़िया","आपके शहर का शुभ समय"),
-                ("bhadra-kaal.html","भद्रा काल","कब है, कब तक"),("panchak-kab-hai.html","पंचक","तारीख़ें और नियम")]),
+                ("bhadra-kaal.html","भद्रा काल","कब है, कब तक"),("panchak-kab-hai.html","पंचक","तारीख़ें और नियम"),
+                ("bhakti-samachar.html","भक्ति समाचार","मंदिर-दर्शन की ताज़ा खबरें"),("jankari.html","जानकारी","पूजा-परंपरा की बातें")]),
  ("त्योहार", "calendar", [("tyohar-calendar.html","त्योहार कैलेंडर","2026–27 सभी त्योहार"),("tyohar-kab-hai.html","कौन सा त्योहार कब है","हर सवाल का जवाब"),
                 ("ekadashi-2026-2027.html","एकादशी","तारीख़ और पारण"),("purnima-amavasya-2026-2027.html","पूर्णिमा-अमावस्या","पूरी सूची"),
                 ("lok-parv.html","लोक पर्व","राज्य के अनुसार"),("navratri-2026.html","नवरात्रि","नौ दिन, नौ देवियाँ")]),
@@ -769,6 +770,10 @@ exec(open(os.path.join(os.path.dirname(__file__), "live_pages.py"), encoding="ut
 exec(open(os.path.join(os.path.dirname(__file__), "roadmap_section.py"), encoding="utf-8").read())
 exec(open(os.path.join(os.path.dirname(__file__), "whatsapp_section.py"), encoding="utf-8").read())
 exec(open(os.path.join(os.path.dirname(__file__), "harmonium_section.py"), encoding="utf-8").read())
+try:   # भक्ति समाचार + जानकारी (11 Dec 2026): data in src/samachar/, written by a daily cloud task
+    exec(open(os.path.join(os.path.dirname(__file__), "samachar_section.py"), encoding="utf-8").read())
+except Exception as _sx:
+    SAMACHAR_HOME = ""; print("samachar section skipped:", _sx)
 
 # ---------------- Home ----------------
 ORG = {"@type":"Organization","@id":SITE+"#organization","name":"OmKiran Bhakti","alternateName":["Om Kiran Bhakti","ओमकिरण भक्ति"],"url":SITE,
@@ -881,6 +886,9 @@ if MON.AMAZON_TAG:
         _b = MON.festival_box(_s)
         if _b and "samagri-box" not in PAGES[_s]:
             PAGES[_s] = PAGES[_s].replace('<section class="xplore no-print">', _b + '<section class="xplore no-print">', 1)
+if SAMACHAR_HOME and "index.html" in PAGES:   # home: today's bhakti news box above the first "hot" list
+    _hp = PAGES["index.html"]
+    PAGES["index.html"] = _hp.replace('<section class="hot">', SAMACHAR_HOME + '<section class="hot">', 1) if '<section class="hot">' in _hp else _hp.replace('<section class="faq">', SAMACHAR_HOME + '<section class="faq">', 1)
 exec(open(os.path.join(os.path.dirname(__file__), "thin_extra.py"), encoding="utf-8").read())  # extra sections for short pages
 # ---------------- English edition of every page (src/en_auto.py + src/en_tr/*.json) ----------------
 import en_auto as _EA
