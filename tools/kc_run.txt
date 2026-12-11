@@ -1,2 +1,2 @@
-cand
-# Commons search for b16+b17 (200 new cards)
+build
+# images for b16+b17
