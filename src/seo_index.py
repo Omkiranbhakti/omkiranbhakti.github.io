@@ -5,9 +5,8 @@
 # - Sitemap <lastmod> comes from a content hash kept in seo/lastmod.json: the date only moves when a page really changes.
 import hashlib, json, os, re
 
-KEEP_CITIES = {  # biggest search demand — these choghadiya pages stay indexed
-    "delhi", "noida", "gurugram", "ghaziabad", "faridabad", "mumbai", "pune", "jaipur", "lucknow", "kolkata",
-    "patna", "ahmedabad", "bengaluru", "hyderabad", "indore", "varanasi", "chandigarh", "bhopal", "kanpur", "chennai",
+KEEP_CITIES = {  # biggest search demand — these choghadiya pages stay indexed (cut from 20 to 10 on 11 Dec 2026: AdSense "low-value content")
+    "delhi", "noida", "mumbai", "pune", "jaipur", "lucknow", "kolkata", "patna", "bengaluru", "varanasi",
 }
 INDEX_META = '<meta name="robots" content="index,follow,max-image-preview:large">'
 NOINDEX_META = '<meta name="robots" content="noindex,follow">'
@@ -19,6 +18,10 @@ THIN_WORDS = 300
 KEEP_ADS = {"index.html", "about.html", "contact.html", "privacy-policy.html", "disclaimer.html",
             "jaap-mala.html", "puja-samagri.html", "gayatri-mantra.html", "mahamrityunjay-mantra.html"}  # tools + top mantras
 NO_ADS = set()   # filled by mark_no_ads() from the Hindi pages before apply()
+# AdSense review (9 Dec 2026) flagged only "low-value content". Thin pages (fewer than THIN_WORDS words of their own)
+# now also get "noindex,follow" and leave the sitemap, so Google and AdSense judge the site on its full pages.
+# A page comes back into the index by itself once it is expanded past THIN_WORDS. Live-darshan pages are not thin by this rule.
+THIN = set()     # filled by mark_no_ads() from the Hindi pages, applied to both languages
 _ADS = re.compile(r'<script async src="https://pagead2\.googlesyndication\.com/pagead/js/adsbygoogle\.js[^"]*"[^>]*></script>')
 
 
@@ -30,14 +33,18 @@ def _own_words(html):
 
 
 def mark_no_ads(pages):
-    NO_ADS.clear()
+    NO_ADS.clear(); THIN.clear()
     for s, h in pages.items():
         if s in KEEP_ADS or not s.endswith(".html"): continue
-        if s == "live-darshan.html" or s.endswith("-live-darshan.html") or _own_words(h) < THIN_WORDS: NO_ADS.add(s)
+        live = s == "live-darshan.html" or s.endswith("-live-darshan.html")
+        thin = not live and _own_words(h) < THIN_WORDS
+        if live or thin: NO_ADS.add(s)
+        if thin and s not in ("404.html", "whatsapp-sandesh.html"): THIN.add(s)
     return len(NO_ADS)
 
 
 def is_noindex(slug, english=False):
+    if slug in THIN: return True
     m = re.fullmatch(r"choghadiya-([a-z-]+)\.html", slug)
     if not m: return False
     return m.group(1) not in KEEP_CITIES   # same rule in both languages, so hreflang pairs stay consistent
@@ -48,7 +55,7 @@ _ROBOTS = re.compile(r'<meta (?:name="robots" content="[^"]*"|content="[^"]*" na
 
 def apply(pages, english=False):
     if not english:   # Hindi pages are applied first; decide no-ads pages from them
-        print(f"ADS: {mark_no_ads(pages)} live-stream/thin pages without AdSense code")
+        print(f"ADS: {mark_no_ads(pages)} live-stream/thin pages without AdSense code; {len(THIN)} thin pages noindex")
     for s in NO_ADS & set(pages):
         pages[s] = _ADS.sub("", pages[s])
     n = 0

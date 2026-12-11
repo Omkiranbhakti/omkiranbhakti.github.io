@@ -6,6 +6,8 @@ on:
   schedule:
     # 00:05 IST every day (18:35 UTC) — refreshes "आज का पंचांग", upcoming festivals and sitemap dates
     - cron: "35 18 * * *"
+    # Backup run 03:05 IST: GitHub sometimes starts scheduled runs hours late or skips one
+    - cron: "35 21 * * *"
   workflow_dispatch:
 
 permissions:
@@ -15,7 +17,7 @@ permissions:
 
 concurrency:
   group: "pages"
-  cancel-in-progress: true
+  cancel-in-progress: false   # queue runs; cancelling a deploy mid-upload failed the 7 Dec run
 
 jobs:
   deploy:
