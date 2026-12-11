@@ -1,2 +1,2 @@
-cand
-# batch-13 image candidates (46 new slugs)
+build
+# batch-13 images (34 picks)
