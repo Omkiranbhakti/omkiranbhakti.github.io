@@ -1,2 +1,2 @@
-build
-# images for b09-b12 picks (168 new)
+cand
+# batch-13 image candidates (46 new slugs)
