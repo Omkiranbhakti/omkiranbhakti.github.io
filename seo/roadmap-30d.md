@@ -29,8 +29,8 @@ Search Console query data is not used yet (the browser was offline on 27 Oct). R
 | 18 | 13 Dec 2026 | dattatreya-jayanti-katha.html: Datta janm katha, pradosh puja vidhi, mantra, 24 guru, Datta dham | informational | 23 Dec | done 2026-12-03 |
 | 19 | 24 Dec 2026 | saphala-ekadashi-katha.html: katha (Raja Mahishmat / Lumpak), vidhi, parana (parent saphala-ekadashi-kab-hai.html) | informational | 3 Jan 2027 | done 2026-12-07 |
 | 20 | 3 Jan 2027 | lohri-kab-hai.html: Lohri = the night before Makar Sankranti (take the date from makar-sankranti-kab-hai.html, write "लगभग" if unsure), bonfire, Dulla Bhatti story, traditional folk songs only (parent makar-sankranti-kab-hai.html) | informational | Jan 2027 | done 2026-12-07 |
-| 21 | 4 Jan 2027 | makar-sankranti-daan-snan.html: punya kaal, snan-daan, til-gud, khichdi, kite flying, regional names (Pongal, Uttarayan, Bihu); samagri link (parent makar-sankranti-kab-hai.html) | informational / commercial | 15 Jan 2027 | todo |
-| 22 | 9 Jan 2027 | paush-putrada-ekadashi-katha.html: katha (Raja Suketuman), vidhi, parana (parent paush-putrada-ekadashi-kab-hai.html) | informational | 19 Jan 2027 | todo |
+| 21 | 4 Jan 2027 | makar-sankranti-daan-snan.html: punya kaal, snan-daan, til-gud, khichdi, kite flying, regional names (Pongal, Uttarayan, Bihu); samagri link (parent makar-sankranti-kab-hai.html) | informational / commercial | 15 Jan 2027 | done 2026-12-11 |
+| 22 | 9 Jan 2027 | paush-putrada-ekadashi-katha.html: katha (Raja Suketuman), vidhi, parana (parent paush-putrada-ekadashi-kab-hai.html) | informational | 19 Jan 2027 | done 2026-12-11 |
 | 23 | 14 Jan 2027 | sakat-chauth-katha.html: Sakat Chauth katha, vidhi, til-kut, moonrise time from the site (parent sakat-chauth-kab-hai.html) | informational | 25 Jan 2027 | todo |
 | 24 | 22 Jan 2027 | shattila-ekadashi-katha.html: katha, the 6 uses of til, vidhi, parana (parent shattila-ekadashi-kab-hai.html) | informational | 2 Feb 2027 | todo |
 | 25 | 26 Jan 2027 | mauni-amavasya-snan-daan.html: maun vrat, snan-daan, Prayagraj Magh Mela (parent mauni-amavasya-kab-hai.html) | informational / travel | 6 Feb 2027 | todo |
