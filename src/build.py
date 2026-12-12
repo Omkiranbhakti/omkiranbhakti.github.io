@@ -889,6 +889,7 @@ if MON.AMAZON_TAG:
 if SAMACHAR_HOME and "index.html" in PAGES:   # home: today's bhakti news box above the first "hot" list
     _hp = PAGES["index.html"]
     PAGES["index.html"] = _hp.replace('<section class="hot">', SAMACHAR_HOME + '<section class="hot">', 1) if '<section class="hot">' in _hp else _hp.replace('<section class="faq">', SAMACHAR_HOME + '<section class="faq">', 1)
+exec(open(os.path.join(os.path.dirname(__file__), "home_layout.py"), encoding="utf-8").read())  # 12 Dec 2026: news-first home layout
 exec(open(os.path.join(os.path.dirname(__file__), "thin_extra.py"), encoding="utf-8").read())  # extra sections for short pages
 # ---------------- English edition of every page (src/en_auto.py + src/en_tr/*.json) ----------------
 import en_auto as _EA
