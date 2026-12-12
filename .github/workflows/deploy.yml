@@ -1,0 +1,40 @@
+name: Deploy site to GitHub Pages
+
+# The site is built in the private repo okb-src and pushed here ready to serve.
+# This workflow only uploads it to GitHub Pages.
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+      - name: Copy the site files (leave out the live-now helper scripts)
+        run: |
+          mkdir _site
+          tar --exclude=./.git --exclude=./.github --exclude=./src --exclude=./tools --exclude=./_site -cf - . | tar -xf - -C _site
+      - name: Configure Pages
+        uses: actions/configure-pages@v6
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: "_site"
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
