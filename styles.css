@@ -1377,3 +1377,14 @@ button.jm-scene:focus-visible{outline:2px solid var(--gold-hi);outline-offset:4p
 .jm-hint{font-size:.9rem;color:#D8C29E;margin-top:1rem}
 @media (max-width:760px){.jm-wrap{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){#jm-thumb,#jm-back,#jm-front,.jm-toast{transition:none}}
+/* Home: tool chips under the search box (tools/promo.py strip(), 12 Dec 2026) */
+.nx-tools{margin:1.5rem auto 0;max-width:60rem}
+.nx-tools-h{margin:0 0 .5rem;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:#F6D27A;opacity:.8}
+.nx-tools ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem}
+.nx-tools a{display:flex;align-items:center;gap:.55rem;padding:.4rem .9rem .4rem .45rem;border-radius:999px;background:#ffffff0d;border:1px solid #F6D27A33;color:#F7EBD3;text-decoration:none;text-align:left;transition:background .2s,border-color .2s}
+.nx-tools a:hover,.nx-tools a:focus-visible{background:#ffffff1f;border-color:#F6D27A99}
+.nx-tools i{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#F6D27A22;font-style:normal;font-size:1.05rem;overflow:hidden}
+.nx-tools i img{width:28px;height:28px;border-radius:50%}
+.nx-tools b{display:block;font-size:.9rem;font-weight:600;color:#F6D27A;line-height:1.2}
+.nx-tools small{display:block;font-size:.76rem;opacity:.8;line-height:1.25}
+@media (max-width:700px){.nx-tools ul{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:.3rem;scrollbar-width:none}.nx-tools ul::-webkit-scrollbar{display:none}.nx-tools li{flex:none;scroll-snap-align:start}}
