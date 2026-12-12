@@ -9542,5 +9542,581 @@
   "licurl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
   "artist": "President's Secretariat",
   "kb": 22
+ },
+ "jada-bharata-rahugana-dialogue": {
+  "file": "File:Bharata saving a deer (cropped).jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Bharata_saving_a_deer_(cropped).jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Unknown authorUnknown author",
+  "kb": 40
+ },
+ "brahma-pushkar-yajna-savitri-curse": {
+  "file": "File:Brahma Temple, Pushkar, RJ.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Brahma_Temple,_Pushkar,_RJ.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Adityavijayavargia",
+  "kb": 30
+ },
+ "chandra-kshaya-curse-somnath-jyotirlinga": {
+  "file": "File:Chandra the Moon, by Ravi Varma Press.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Chandra_the_Moon,_by_Ravi_Varma_Press.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Ravi Varma Press",
+  "kb": 18
+ },
+ "annapurna-feeds-shiva-kashi": {
+  "file": "File:Annapurna Shiva.JPG",
+  "desc": "https://commons.wikimedia.org/wiki/File:Annapurna_Shiva.JPG",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Sssxccal",
+  "kb": 38
+ },
+ "ganesha-kartikeya-prithvi-parikrama-race": {
+  "file": "File:Ganesha Basohli miniature circa 1730 Dubost p73.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Ganesha_Basohli_miniature_circa_1730_Dubost_p73.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "anonymous",
+  "kb": 26
+ },
+ "andhakasura-shiva-bhringi": {
+  "file": "File:Shiva kills the demon Andhaka.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Shiva_kills_the_demon_Andhaka.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Harivamsa illustration,\nhttp://collections.vam.ac.uk/item/O434102/painting-shiva-kills-the-demon-andhaka/",
+  "kb": 23
+ },
+ "bhasmasura-mohini-dance": {
+  "file": "File:Mohini bhasmasura.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Mohini_bhasmasura.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Raja Ravi Varma",
+  "kb": 19
+ },
+ "shakambhari-shatakshi-durgamasura": {
+  "file": "File:Shakambhari devi.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Shakambhari_devi.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Neil Sagri",
+  "kb": 23
+ },
+ "dhanvantari-amrit-kalash-ayurveda-deva": {
+  "file": "File:Godofayurveda.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Godofayurveda.jpg",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "The original uploader was F16 at Hebrew Wikipedia.",
+  "kb": 23
+ },
+ "chandra-tara-budha-birth-tarakamaya": {
+  "file": "File:Budha graha.JPG",
+  "desc": "https://commons.wikimedia.org/wiki/File:Budha_graha.JPG",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "E. A. Rodrigues",
+  "kb": 36
+ },
+ "dadhichi-bones-vajra-vritra": {
+  "file": "File:Stamp of India - 1988 - Colnect 165244 - Maharshi Dadhichi.jpeg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Stamp_of_India_-_1988_-_Colnect_165244_-_Maharshi_Dadhichi.jpeg",
+  "lic": "GODL-India",
+  "licurl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+  "artist": "Post of India",
+  "kb": 20
+ },
+ "kacha-devayani-sanjivani-vidya": {
+  "file": "File:Lithograph of Devayani.png",
+  "desc": "https://commons.wikimedia.org/wiki/File:Lithograph_of_Devayani.png",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "AnonymousUnknown author",
+  "kb": 35
+ },
+ "yayati-puru-gift-of-youth": {
+  "file": "File:Emperor Yayati gray.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Emperor_Yayati_gray.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "P. Shungoonny Menon",
+  "kb": 34
+ },
+ "nara-narayana-tapas-badarikashrama": {
+  "file": "File:Nara Narayana Deogarh.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Nara_Narayana_Deogarh.jpg",
+  "lic": "CC BY 2.0",
+  "licurl": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Bob King",
+  "kb": 31
+ },
+ "hiranyakashipu-tapas-brahma-boon": {
+  "file": "File:(An) Avatar of Vishnu in the form of the man-lion Narasimha, Holika Holi, 12th Century Indian Art, Museum of San Francisco.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:(An)_Avatar_of_Vishnu_in_the_form_of_the_man-lion_Narasimha,_Holika_Holi,_12th_Century_Indian_Art,_Museum_of_San_Francisco.jpg",
+  "lic": "CC BY-SA 2.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Marshall Astor",
+  "kb": 17
+ },
+ "ajamila-narayana-nama": {
+  "file": "File:Nam Mahatya - Vishnu rescues Azamila.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Nam_Mahatya_-_Vishnu_rescues_Azamila.jpg",
+  "lic": "CC0",
+  "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Gita Press Gorakhpur",
+  "kb": 34
+ },
+ "trishanku-swarga-vishvamitra": {
+  "file": "File:Indra prevents Trisanku from ascending to Heaven in physical form.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Indra_prevents_Trisanku_from_ascending_to_Heaven_in_physical_form.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Ghulam 'Ali , (Indian, Mughal dynasty)",
+  "kb": 22
+ },
+ "renuka-jamadagni-parashurama-boon": {
+  "file": "File:Renukadevi mahur.JPG",
+  "desc": "https://commons.wikimedia.org/wiki/File:Renukadevi_mahur.JPG",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "V.narsikar",
+  "kb": 41
+ },
+ "kartavirya-sahasrarjuna-kamadhenu": {
+  "file": "File:Paraśurāma fighting King Kartavirya Arjuna..jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Para%C5%9Bur%C4%81ma_fighting_King_Kartavirya_Arjuna..jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Unknown artistUnknown artist",
+  "kb": 27
+ },
+ "agastya-drinks-ocean-kalakeyas": {
+  "file": "File:The Hindu Sage Agastya.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:The_Hindu_Sage_Agastya.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "LACMA",
+  "kb": 17
+ },
+ "gautama-rishi-godavari-descent-trimbak": {
+  "file": "File:Rishi Gautam saptrishi 100.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Rishi_Gautam_saptrishi_100.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Raja ravi verma",
+  "kb": 17
+ },
+ "ravana-kubera-lanka-pushpaka": {
+  "file": "File:Kubera, God of Wealth, and His Consort Riddhi.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Kubera,_God_of_Wealth,_and_His_Consort_Riddhi.jpg",
+  "lic": "CC0",
+  "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Unknown authorUnknown author",
+  "kb": 13
+ },
+ "vedavati-curse-ravana": {
+  "file": "File:Vedavathi refuses Ravana.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Vedavathi_refuses_Ravana.jpg",
+  "lic": "CC0",
+  "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Gita Press Gorakhpur",
+  "kb": 34
+ },
+ "ravana-lifts-kailash-shiva-tandava-stotram": {
+  "file": "File:Cave 29 Ravananugraha, Ellora Caves, Maharashtra.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Cave_29_Ravananugraha,_Ellora_Caves,_Maharashtra.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "SpeakingArch",
+  "kb": 37
+ },
+ "dasharatha-shravana-kumar-curse": {
+  "file": "File:Dashrath Raja and Shravan.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Dashrath_Raja_and_Shravan.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Raja ravi varma",
+  "kb": 30
+ },
+ "rishyashringa-shanta-anga-rain": {
+  "file": "File:Rishyashringa Lured into Anga Desha by Dancing Girls.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Rishyashringa_Lured_into_Anga_Desha_by_Dancing_Girls.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Ramachandra Madhwa Mahishi, Illustrated by Balasaheb Pandit Pant Pratinidhi",
+  "kb": 21
+ },
+ "putrakameshti-yajna-payasam-dasharatha": {
+  "file": "File:Dasharatha give Payasa to his wives.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Dasharatha_give_Payasa_to_his_wives.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Raja Ravi Varma",
+  "kb": 37
+ },
+ "vasishtha-teaches-rama-yoga-vasistha": {
+  "file": "File:Meister des Jog-Vashisht-Manuskripts 001.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Meister_des_Jog-Vashisht-Manuskripts_001.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Meister des Jog-Vashisht-Manuskripts",
+  "kb": 17
+ },
+ "tataka-vadh-rama-vishvamitra": {
+  "file": "File:Rama and Laksmana attack Tataka.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Rama_and_Laksmana_attack_Tataka.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Mushfiq",
+  "kb": 26
+ },
+ "parashurama-meets-rama-vishnu-bow": {
+  "file": "File:Meeting of Rama and Parashurama, from the Mewar Ramayana.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Meeting_of_Rama_and_Parashurama,_from_the_Mewar_Ramayana.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Manohar of Mewar",
+  "kb": 34
+ },
+ "kaikeyi-two-boons-manthara": {
+  "file": "File:Kaikeyi and Manthara - M. V. Dhurandhar.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Kaikeyi_and_Manthara_-_M._V._Dhurandhar.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "M. V. Dhurandhar",
+  "kb": 34
+ },
+ "dasharatha-death-putra-viyog": {
+  "file": "File:King Dasharatha grieves inconsolably at his obligation to banish Rama to the forest.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:King_Dasharatha_grieves_inconsolably_at_his_obligation_to_banish_Rama_to_the_forest.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "bazaar art",
+  "kb": 56
+ },
+ "panchavati-shurpanakha-nose-cut": {
+  "file": "File:Scuola di paithan, aranyakanda pothi, lakshmana recide il naso di shurpanakha, 1890 ca.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Scuola_di_paithan,_aranyakanda_pothi,_lakshmana_recide_il_naso_di_shurpanakha,_1890_ca.jpg",
+  "lic": "CC BY 3.0",
+  "licurl": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Sailko",
+  "kb": 48
+ },
+ "maricha-golden-deer": {
+  "file": "File:Rama stalks the demon Marica, who has assumed the form of a golden deer.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Rama_stalks_the_demon_Marica,_who_has_assumed_the_form_of_a_golden_deer.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Fazl , azl , (Indian, Mughal dynas\n\n(Life time: Fazl , (Indian, Mughal dynasty))",
+  "kb": 26
+ },
+ "kabandha-uddhar-rama": {
+  "file": "File:Kabandha tells Rama and Laksmana how he came to have his hideous form.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Kabandha_tells_Rama_and_Laksmana_how_he_came_to_have_his_hideous_form.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Shyam Sundar , (Indian,\n\nMughal dynasty",
+  "kb": 26
+ },
+ "vali-vadh-kishkindha": {
+  "file": "File:Brooklyn Museum - Vali and Sugriva Fighting Folio from the Dispersed 'Shangri Ramayana'.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Vali_and_Sugriva_Fighting_Folio_from_the_Dispersed_%27Shangri_Ramayana%27.jpg",
+  "lic": "No restrictions",
+  "licurl": "",
+  "artist": "Unknown authorUnknown author",
+  "kb": 24
+ },
+ "sampati-finds-sita-lanka": {
+  "file": "File:Hanuman with Jambavan and Angada Meet Sampati, the Elder Brother of Jatayu - 1700-1800.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Hanuman_with_Jambavan_and_Angada_Meet_Sampati,_the_Elder_Brother_of_Jatayu_-_1700-1800.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "anonymous",
+  "kb": 43
+ },
+ "ashok-vatika-hanuman-sita-ring": {
+  "file": "File:Hanuman Encounters Sita in Ashokavana.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Hanuman_Encounters_Sita_in_Ashokavana.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Balasaheb Pant Pratinidhi (dead before 1952 (April 13, 1951) - see en:Bhawanrao Shriniwasrao Pant Pratinidhi)",
+  "kb": 43
+ },
+ "vibhishana-sharanagati": {
+  "file": "File:Vibhishana Meets Rama.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Vibhishana_Meets_Rama.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Ramachandra Madhwa Mahishi\nIllustrated by Balasaheb Pandit Pant Pratinidhi",
+  "kb": 37
+ },
+ "rama-installs-rameshwaram-shivling": {
+  "file": "File:Ramanathaswamy Temple, Rameshwaram, Tamil Nadu.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Ramanathaswamy_Temple,_Rameshwaram,_Tamil_Nadu.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Wanderlusts",
+  "kb": 24
+ },
+ "angad-doot-ravan-sabha": {
+  "file": "File:The monkey prince Angad is first sent to give diplomacy one last chance (Ravi Varma studio, 1910's).jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:The_monkey_prince_Angad_is_first_sent_to_give_diplomacy_one_last_chance_(Ravi_Varma_studio,_1910%27s).jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "http://www.columbia.edu/itc/mealac/pritchett/00routesdata/bce_299_200/ramayana/attack/attack.html",
+  "kb": 26
+ },
+ "kumbhakarna-vadh": {
+  "file": "File:Kumbhakarna yawns as he is roused from sleep;.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Kumbhakarna_yawns_as_he_is_roused_from_sleep;.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Nadir (Bihhud) , (Indian,\n\nMughal dynasty",
+  "kb": 20
+ },
+ "meghnad-vadh-lakshman": {
+  "file": "File:Indrajit worships Devi before battle Lakshmana kills him on the battle field.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Indrajit_worships_Devi_before_battle_Lakshmana_kills_him_on_the_battle_field.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "anonymous",
+  "kb": 46
+ },
+ "aditya-hridayam-agastya-rama": {
+  "file": "File:Surya graha.JPG",
+  "desc": "https://commons.wikimedia.org/wiki/File:Surya_graha.JPG",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "E. A. Rodrigues",
+  "kb": 36
+ },
+ "sita-bhumi-pravesh-earth": {
+  "file": "File:Sita Bhumipravesh.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Sita_Bhumipravesh.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Template:Raja Ravi Varma",
+  "kb": 26
+ },
+ "shantanu-ganga-eight-vasus": {
+  "file": "File:Raja Ravi Varma, Ganga and Shantanu (1890).jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma,_Ganga_and_Shantanu_(1890).jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Raja Ravi Varma",
+  "kb": 27
+ },
+ "amba-shikhandi-rebirth-vow": {
+  "file": "File:Amba Mahabharata.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Amba_Mahabharata.jpg",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "https://profiles.google.com/115033649438787413628/about",
+  "kb": 21
+ },
+ "kamsa-imprisons-devaki-vasudeva": {
+  "file": "File:King Kamsa in His Inner Apartment, folio from a Bhagavata Purana.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:King_Kamsa_in_His_Inner_Apartment,_folio_from_a_Bhagavata_Purana.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Unknown artistUnknown artist",
+  "kb": 30
+ },
+ "radha-birth-barsana-radhashtami": {
+  "file": "File:Radha- Krishna, Kalighat Painting.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Radha-_Krishna,_Kalighat_Painting.jpg",
+  "lic": "CC0",
+  "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Rajan Guptta",
+  "kb": 32
+ },
+ "aghasura-vadh-krishna-python": {
+  "file": "File:Mewar School - Krishna's Victory Over Aghasura - Google Art Project.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Mewar_School_-_Krishna%27s_Victory_Over_Aghasura_-_Google_Art_Project.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Mewar School ca. 1600-1900",
+  "kb": 29
+ },
+ "akrura-comes-to-vrindavan": {
+  "file": "File:Brooklyn Museum - Akrura Speaks to the Cowherds Page from an Unidentified Hindu Manuscript.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Akrura_Speaks_to_the_Cowherds_Page_from_an_Unidentified_Hindu_Manuscript.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Unknown authorUnknown author",
+  "kb": 13
+ },
+ "krishna-kubja-mathura": {
+  "file": "File:Krishna Making Kubja Beautiful, Folio from a Bhagavata Purana (Ancient Stories of the Lord) LACMA M.72.1.27.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Krishna_Making_Kubja_Beautiful,_Folio_from_a_Bhagavata_Purana_(Ancient_Stories_of_the_Lord)_LACMA_M.72.1.27.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Image: http://collections.lacma.org/sites/default/files/remote_images/piction/ma-31954514-O3.jpg\nGallery: http://collect",
+  "kb": 50
+ },
+ "pandu-curse-kindama-deer": {
+  "file": "File:Pandu Shoots the Ascetic Kindama.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Pandu_Shoots_the_Ascetic_Kindama.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Artist/maker unknown, India",
+  "kb": 45
+ },
+ "muchukunda-kalayavana-cave": {
+  "file": "File:Vishnu Appears to King Muchukunda in a Cave in the Himalayas.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Vishnu_Appears_to_King_Muchukunda_in_a_Cave_in_the_Himalayas.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Unidentified, Indian",
+  "kb": 28
+ },
+ "narakasura-vadh-naraka-chaturdashi": {
+  "file": "File:Krishna Cleaves the Demon Narakasura with his Discus.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Krishna_Cleaves_the_Demon_Narakasura_with_his_Discus.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Mughal",
+  "kb": 48
+ },
+ "satyabhama-parijata-tree": {
+  "file": "File:Krishna and Satyabhama carrying Parijata tree, 1800 CE, National Museum Delhi.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Krishna_and_Satyabhama_carrying_Parijata_tree,_1800_CE,_National_Museum_Delhi.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "SpeakingArch",
+  "kb": 48
+ },
+ "drona-drupada-enmity": {
+  "file": "File:Drupada and Pandavas.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Drupada_and_Pandavas.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "This image has been extracted from another file",
+  "kb": 24
+ },
+ "paundraka-false-vasudeva": {
+  "file": "File:Paundraka Vasudeva impersonating as Shri Krishna.png",
+  "desc": "https://commons.wikimedia.org/wiki/File:Paundraka_Vasudeva_impersonating_as_Shri_Krishna.png",
+  "lic": "CC0",
+  "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Yodha74k",
+  "kb": 30
+ },
+ "usha-aniruddha-banasura": {
+  "file": "File:Aniruddha captured by Banasura, circa 1800 CE, Kullu School of Art, Government Museum and Art Gallery, Chandigarh.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Aniruddha_captured_by_Banasura,_circa_1800_CE,_Kullu_School_of_Art,_Government_Museum_and_Art_Gallery,_Chandigarh.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "SpeakingArch",
+  "kb": 21
+ },
+ "arjuna-ulupi-chitrangada-pilgrimage": {
+  "file": "File:Uluchi Arujann.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Uluchi_Arujann.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "N.Gopala rao",
+  "kb": 6
+ },
+ "arjun-subhadra-haran-vivah": {
+  "file": "File:Ravi Varma-Arjuna and Subhadra.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Ravi_Varma-Arjuna_and_Subhadra.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Raja Ravi Varma",
+  "kb": 27
+ },
+ "pandav-agyatvas-virat-nagar": {
+  "file": "File:Raja Ravi Varma, Keechaka and Sairandhri, 1890.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma,_Keechaka_and_Sairandhri,_1890.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Raja Ravi Varma",
+  "kb": 23
+ },
+ "uttara-abhimanyu-vivah": {
+  "file": "File:Uttara Abhimanyu.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Uttara_Abhimanyu.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Unknown authorUnknown author",
+  "kb": 30
+ },
+ "sanjay-divya-drishti-dhritarashtra": {
+  "file": "File:The blind king Dhrtarastra listens as the visionary narrator Sanjaya relates the events of the battle between the Kaurava and the Pandava clans.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:The_blind_king_Dhrtarastra_listens_as_the_visionary_narrator_Sanjaya_relates_the_events_of_the_battle_between_the_Kaurava_and_the_Pandava_clans.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Unknown artistUnknown artist",
+  "kb": 69
+ },
+ "jayadrath-vadh-arjun-pratigya": {
+  "file": "File:Arjuna Kills Jaydhratha.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Arjuna_Kills_Jaydhratha.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "http://www.harekrsna.com/sun/editorials/mahabharata/virata/mahabharata72.htm",
+  "kb": 50
+ },
+ "balram-tirth-yatra-saraswati": {
+  "file": "File:Balarama.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Balarama.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Unknown authorUnknown author",
+  "kb": 32
+ },
+ "karn-vadh-rath-pahiya": {
+  "file": "File:Karna and Arjuna.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Karna_and_Arjuna.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Evelyn Stuart Hardy",
+  "kb": 22
+ },
+ "duryodhan-bhim-gada-yudh": {
+  "file": "File:Bhima fighting Duryodhana.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Bhima_fighting_Duryodhana.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Unknown authorUnknown author",
+  "kb": 16
+ },
+ "ashwatthama-ratri-hamla-sauptik": {
+  "file": "File:Arastthaman propitiates Śiva before making a night attack on the Pandava camp.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Arastthaman_propitiates_%C5%9Aiva_before_making_a_night_attack_on_the_Pandava_camp.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "https://www.britishmuseum.org/collection/object/A_2008-3020-76",
+  "kb": 47
+ },
+ "parikshit-garbh-raksha-krishna": {
+  "file": "File:Vishnu and Parikshit.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Vishnu_and_Parikshit.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "19th century Indian Painter",
+  "kb": 33
+ },
+ "gandhari-shrap-krishna-yaduvansh": {
+  "file": "File:Gandhari with maids.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Gandhari_with_maids.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Purkhu",
+  "kb": 24
+ },
+ "dhritarashtra-gandhari-kunti-vanvas": {
+  "file": "File:Totheforest.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Totheforest.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Author:  Naqib Khan (translator).\nIllustrator:  Dhanu.",
+  "kb": 31
  }
 }
