@@ -1,62 +1,133 @@
-/* OmKiran Bhakti jaap mala: a mala drawn from a gomukhi; each tap moves one bead past the thumb.
-   Keeps the old counter's saved keys (okb-count, okb-malas, okb-total, okb-mantra). */
+/* OmKiran Bhakti jaap mala: a real hand holds the mala over a gomukhi; each tap or swipe moves one bead past the thumb.
+   Keeps the old counter's saved keys (okb-count, okb-malas, okb-total, okb-mantra, okb-bead, okb-jm-p, okb-jm-dir). */
 (function(){
-const TRACK=[[[190,352],[186,290],[184,220],[190,178]],[[190,178],[193,155],[195,138],[197,127]],[[197,127],[215,116],[247,138],[259,184]],[[259,184],[271,230],[264,295],[252,352]]];
-const BEADS={rud:{r:12.5,gap:27.5,sym:'b-rud'},tul:{r:9.5,gap:21,sym:'b-tul'},sph:{r:11,gap:24.5,sym:'b-sph'}};
-const RING=109,SUM=0;
-function bez(s,t){const u=1-t;return[0,1].map(k=>u*u*u*s[0][k]+3*u*u*t*s[1][k]+3*u*t*t*s[2][k]+t*t*t*s[3][k]);}
-const PTS=[];let L=0,SA=0;
-TRACK.forEach((s,i)=>{for(let n=(i?1:0);n<=200;n++){const p=bez(s,n/200);if(PTS.length){const q=PTS[PTS.length-1];L+=Math.hypot(p[0]-q[0],p[1]-q[1]);}PTS.push([p[0],p[1],L]);}if(i===1)SA=L;});
-function at(s){s=Math.max(0,Math.min(L,s));let lo=0,hi=PTS.length-1;while(hi-lo>1){const m=(lo+hi)>>1;if(PTS[m][2]<s)lo=m;else hi=m;}const a=PTS[lo],b=PTS[hi],f=(s-a[2])/((b[2]-a[2])||1);return[a[0]+(b[0]-a[0])*f,a[1]+(b[1]-a[1])*f,Math.atan2(b[1]-a[1],b[0]-a[0])*180/Math.PI];}
-function wrap(d){d=((d%RING)+RING)%RING;return d>RING/2?d-RING:d;}
-/* layout: for continuous pointer pA and direction, list beads (j, x, y, angle, back?) */
-function layout(type,pA,dir){const B=BEADS[type],out=[];for(let j=0;j<RING;j++){const d=wrap(dir*(j-pA));const s=SA+d*B.gap;const sum=j===SUM;const lim=sum?B.r*1.4:B.r;if(s<lim*.4||s>L-lim*.4)continue;const p=at(s);out.push({j,x:p[0],y:p[1],a:p[2],back:s>SA+B.gap*.45,sum,kd:wrap(dir*(j-pA)+.5)});}return out;}
-const G={TRACK,BEADS,RING,SUM,layout,at,get L(){return L},get SA(){return SA},trackD:'M'+TRACK.map((s,i)=>(i?'':s[0].join(',')+'C')+[s[1],s[2],s[3]].map(p=>p.join(',')).join(' ')).join(' C')};
-
-const NS='http://www.w3.org/2000/svg',$=id=>document.getElementById(id),scene=$('jm-scene');
-if(!scene)return;
+"use strict";
+const $=id=>document.getElementById(id), scene=$('jm-scene'), cv=$('jm-cv');
+if(!scene||!cv||!cv.getContext)return;
 const st={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-let type=st.get('okb-bead')||'rud';if(!BEADS[type])type='rud';
-let count=parseInt(st.get('okb-count'))||0,malas=parseInt(st.get('okb-malas'))||0,total=parseInt(st.get('okb-total'))||0;
+const RING=109, BASE=(scene.dataset.base||'assets/jm/'), VER=(scene.dataset.v||'');
+
+/* ---------- saved state ---------- */
+const SPR={rud:'rudraksha',tul:'tulsi',sph:'sphatik'}, SIZE={rud:24,tul:19,sph:21};
+let type=st.get('okb-bead')||'rud'; if(!SPR[type])type='rud';
+let count=parseInt(st.get('okb-count'))||0, malas=parseInt(st.get('okb-malas'))||0, total=parseInt(st.get('okb-total'))||0;
 if(count<0||count>=108)count=0;
-let dir=st.get('okb-jm-dir')==='-1'?-1:1,p=parseInt(st.get('okb-jm-p'));if(isNaN(p))p=1+count;let pA=p,busy=false,anim=null;
-const backL=$('jm-back'),frontL=$('jm-front'),toast=$('jm-toast'),thumb=$('jm-thumb'),sel=$('mantra'),custom=$('custom');
-const turn=on=>{backL.classList.toggle('turning',on);frontL.classList.toggle('turning',on)};
-const layers={back:{g:backL,beads:[]},front:{g:frontL,beads:[]}};
-backL.style.filter='brightness(.68)';
-function mk(n,a){const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);return e}
-for(const side of ['back','front']){const Lr=layers[side];
- Lr.th=mk('path',{d:G.trackD,fill:'none',stroke:'#B8321F','stroke-width':'2.2'});Lr.g.appendChild(Lr.th);
- for(let j=0;j<RING;j++){const k=mk('ellipse',{rx:'2.3',ry:'1.9',fill:'#9E2A18',visibility:'hidden'});const u=mk('use',{visibility:'hidden'});Lr.g.appendChild(k);Lr.g.appendChild(u);Lr.beads.push({u,k})}
- Lr.tas=mk('use',{href:'#tassel',visibility:'hidden'});Lr.g.appendChild(Lr.tas);}
-function setSym(){const s='#'+BEADS[type].sym;for(const side in layers)for(const b of layers[side].beads)b.u.setAttribute('href',s);
- layers.front.th.setAttribute('stroke-dasharray',SA+' '+L);layers.back.th.setAttribute('stroke-dasharray','0 '+SA+' '+L);}
-function render(){const B=BEADS[type],lay=layout(type,pA,dir),seen={};
- for(const side in layers)layers[side].tas.setAttribute('visibility','hidden');
- for(const o of lay){const side=o.back?'back':'front',b=layers[side].beads[o.j],sc=o.sum?1.38:1;seen[side+o.j]=1;
-  b.u.setAttribute('transform','translate('+o.x.toFixed(1)+' '+o.y.toFixed(1)+') rotate('+o.a.toFixed(1)+') scale('+sc+')');b.u.setAttribute('visibility','visible');
-  const ks=SA+o.kd*B.gap;if(ks>3&&ks<L-3){const kp=at(ks);b.k.setAttribute('cx',kp[0].toFixed(1));b.k.setAttribute('cy',kp[1].toFixed(1));b.k.setAttribute('visibility',(ks>SA+1)===o.back?'visible':'hidden')}else b.k.setAttribute('visibility','hidden');
-  if(o.sum){const t=layers[side].tas;t.setAttribute('transform','translate('+o.x.toFixed(1)+' '+(o.y+B.r*sc-1).toFixed(1)+')');t.setAttribute('visibility','visible')}}
- for(const side in layers)layers[side].beads.forEach((b,j)=>{if(!seen[side+j]){b.u.setAttribute('visibility','hidden');b.k.setAttribute('visibility','hidden')}});}
+let dir=st.get('okb-jm-dir')==='-1'?-1:1, p=parseInt(st.get('okb-jm-p')); if(isNaN(p))p=1+count;
+let muted=st.get('okb-jm-mute')==='1';
+let days={}; try{days=JSON.parse(st.get('okb-jm-days')||'{}')||{}}catch(e){days={}}
+
+/* ---------- images ---------- */
+const IMG={}, names=['plate','hand','thumb','bagfront','rudraksha','tulsi','sphatik']; let loaded=0, ready=false;
+names.forEach(n=>{const i=new Image(); i.decoding='async'; i.onload=i.onerror=()=>{if(++loaded===names.length){ready=true;scene.classList.add('ready');kick()}}; i.src=BASE+n+'.webp'+(VER?'?v='+VER:''); IMG[n]=i});
+const HAND_AT=[150,200], THUMB_AT=[380,250], BAG_AT=[110,505];
+
+/* ---------- strand path ---------- */
+const F=[[336,618],[352,594],[378,562],[413,519],[451,471],[477,425],[486,378],[483,342],[476,318]];
+const B=[[476,318],[452,326],[410,345],[362,384],[331,430],[318,472],[314,522],[316,572],[318,620]];
+function catmull(pts,steps){const out=[];for(let i=0;i<pts.length-1;i++){const p0=pts[Math.max(i-1,0)],p1=pts[i],p2=pts[i+1],p3=pts[Math.min(i+2,pts.length-1)];for(let t=0;t<steps;t++){const s=t/steps,s2=s*s,s3=s2*s;out.push([0,1].map(k=>0.5*((2*p1[k])+(-p0[k]+p2[k])*s+(2*p0[k]-5*p1[k]+4*p2[k]-p3[k])*s2+(-p0[k]+3*p1[k]-3*p2[k]+p3[k])*s3)))}}out.push(pts[pts.length-1]);return out}
+const PATH=catmull(F.concat(B.slice(1)),24), CUM=[0];
+for(let i=1;i<PATH.length;i++)CUM.push(CUM[i-1]+Math.hypot(PATH[i][0]-PATH[i-1][0],PATH[i][1]-PATH[i-1][1]));
+const L=CUM[CUM.length-1]; let SH=0;{const fp=catmull(F,24);for(let i=1;i<fp.length;i++)SH+=Math.hypot(fp[i][0]-fp[i-1][0],fp[i][1]-fp[i-1][1])}
+function at(s){s=Math.max(0,Math.min(L,s));let lo=0,hi=CUM.length-1;while(hi-lo>1){const m=(lo+hi)>>1;if(CUM[m]<=s)lo=m;else hi=m}const t=(s-CUM[lo])/((CUM[hi]-CUM[lo])||1),a=PATH[lo],b=PATH[hi];return{x:a[0]+(b[0]-a[0])*t,y:a[1]+(b[1]-a[1])*t,ang:Math.atan2(b[1]-a[1],b[0]-a[0])}}
+
+/* ---------- drawing ---------- */
+const cx=cv.getContext('2d');
+let shiftFrom=0, shiftT0=-1e9, swingT0=-1e9, pops=[], glowT0=-1e9, turnT0=-1e9, raf=0, lastBusy=0;
+const SHIFT_MS=reduce?1:240;
+function off(k){let o=dir>0?(k-p):(p-k);o=((o%RING)+RING)%RING;if(o>54)o-=RING;return o}
+function thread(s0,s1){if(s1<=s0)return;cx.save();cx.lineCap='round';cx.lineJoin='round';
+ for(const [w,c] of [[3.2,'rgba(40,0,0,.55)'],[2.1,'#a3201f'],[0.8,'rgba(255,140,120,.45)']]){cx.beginPath();let q=at(s0);cx.moveTo(q.x,q.y);for(let s=s0+3;s<s1;s+=3){q=at(s);cx.lineTo(q.x,q.y)}q=at(s1);cx.lineTo(q.x,q.y);cx.lineWidth=w;cx.strokeStyle=c;cx.stroke()}
+ cx.restore()}
+function bead(k,s,now){
+ const q=at(s), sum=k===0, D=SIZE[type]*(sum?1.38:1); let x=q.x;
+ if(off(k)===-1){const t=(now-swingT0)/1000;if(t>0&&t<1.2)x+=Math.exp(-t*4)*Math.sin(t*18)*3}
+ cx.save();cx.translate(x,q.y);cx.rotate(q.ang-Math.PI/2);if(!sum)cx.scale(k%2?-1:1,k%3===0?-1:1);
+ cx.shadowColor='rgba(0,0,0,.5)';cx.shadowBlur=5;cx.shadowOffsetX=2;cx.shadowOffsetY=3;
+ const S=D*1.07;cx.drawImage(IMG[sum?'rudraksha':SPR[type]],-S/2,-S/2,S,S);cx.restore();
+ if(sum){cx.save();cx.translate(x,q.y);
+  const g=(now-glowT0)/1000;if(g>0&&g<2.5){const a=1-g/2.5,r=cx.createRadialGradient(0,0,4,0,0,70);r.addColorStop(0,'rgba(255,215,120,'+(0.85*a)+')');r.addColorStop(1,'rgba(255,200,80,0)');cx.fillStyle=r;cx.beginPath();cx.arc(0,0,70,0,7);cx.fill()}
+  cx.rotate(q.ang-Math.PI/2+Math.PI*0.08);
+  for(let i=-4;i<=4;i++){cx.strokeStyle=i%2?'#b8261f':'#d8a640';cx.lineWidth=1.3;cx.beginPath();cx.moveTo(i*0.8,D*0.55);cx.quadraticCurveTo(i*1.6,D*1.2,i*2.4,D*1.9);cx.stroke()}
+  cx.fillStyle='#d8a640';cx.beginPath();cx.ellipse(0,D*0.62,3.2,2.4,0,0,7);cx.fill();cx.restore()}
+}
+function embroidery(){const T='ओमकिरण भक्ति';cx.save();cx.translate(272,806);cx.rotate(0.255);
+ cx.font="600 17px 'Mukta','Noto Sans Devanagari',sans-serif";cx.textAlign='center';cx.textBaseline='middle';
+ cx.globalAlpha=0.55;cx.fillStyle='rgba(40,0,10,.7)';cx.fillText(T,1,1.3);
+ const g=cx.createLinearGradient(-60,0,60,0);g.addColorStop(0,'#9c7a3a');g.addColorStop(.5,'#e8cd8a');g.addColorStop(1,'#9c7a3a');
+ cx.globalAlpha=0.62;cx.fillStyle=g;cx.fillText(T,0,0);
+ cx.globalAlpha=0.25;cx.setLineDash([1.2,1.6]);cx.lineWidth=0.6;cx.strokeStyle='#fff2c8';cx.strokeText(T,0,0);cx.restore()}
+function frame(now){raf=0;if(!ready)return;
+ const t=Math.min(1,(now-shiftT0)/SHIFT_MS), shift=shiftFrom*(1-(1-Math.pow(1-t,3))), press=Math.max(0,1-(now-shiftT0)/180);
+ cx.clearRect(0,0,665,945);cx.drawImage(IMG.plate,0,0);
+ const G=SIZE[type]*0.98, list=[];
+ for(let k=0;k<RING;k++){const o=off(k);if(o<-30||o>30)continue;const s=SH-(o+shift)*G;if(s<-G||s>L+G)continue;list.push([k,s])}
+ list.sort((a,b)=>a[1]-b[1]);
+ thread(SH,Math.min(L,SH+30*G));
+ list.filter(b=>b[1]>SH+G*0.55).forEach(b=>bead(b[0],b[1],now));
+ cx.drawImage(IMG.hand,HAND_AT[0],HAND_AT[1]);
+ thread(Math.max(0,SH-30*G),SH);
+ list.filter(b=>b[1]<=SH+G*0.55).forEach(b=>bead(b[0],b[1],now));
+ cx.drawImage(IMG.thumb,THUMB_AT[0]+press*1.5,THUMB_AT[1]+press*2.2);
+ cx.drawImage(IMG.bagfront,BAG_AT[0],BAG_AT[1]);
+ embroidery();
+ pops=pops.filter(q=>now-q.t<1600);
+ pops.forEach(q=>{const a=(now-q.t)/1600;cx.save();cx.globalAlpha=a<.15?a/.15:1-(a-.15)/.85;cx.font='800 40px system-ui,sans-serif';cx.textAlign='center';cx.lineWidth=5;cx.strokeStyle='rgba(30,12,0,.75)';cx.fillStyle='#ffe7a6';const y=332-a*34,x=532+a*16;cx.strokeText(q.n,x,y);cx.fillText(q.n,x,y);cx.restore()});
+ const tt=(now-turnT0)/700;if(tt>0&&tt<1){cx.fillStyle='rgba(0,0,0,'+(0.35*Math.sin(tt*Math.PI))+')';cx.fillRect(0,0,665,945)}
+ /* keep animating only while something moves */
+ if(now-shiftT0<SHIFT_MS+40||now-swingT0<1300||pops.length||now-glowT0<2600||now-turnT0<760||now<lastBusy)kick();
+}
+function kick(){if(!raf)raf=requestAnimationFrame(frame)}
+
+/* ---------- sound ---------- */
+let AC=null;function ac(){if(!AC){try{AC=new (window.AudioContext||window.webkitAudioContext)()}catch(e){}}if(AC&&AC.state==='suspended')AC.resume();return AC}
+function noiseBuf(a){const b=a.createBuffer(1,Math.floor(a.sampleRate*0.08),a.sampleRate),d=b.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/d.length,3);return b}
+function click(){if(muted)return;const a=ac();if(!a)return;const t=a.currentTime;
+ if(type==='sph'){[2350,3520,4700].forEach((f,i)=>{const o=a.createOscillator(),g=a.createGain();o.type='sine';o.frequency.value=f*(1+Math.random()*0.01);g.gain.setValueAtTime(0.0001,t);g.gain.exponentialRampToValueAtTime(0.18/(i+1),t+0.004);g.gain.exponentialRampToValueAtTime(0.0001,t+0.28-i*0.06);o.connect(g).connect(a.destination);o.start(t);o.stop(t+0.3)});return}
+ const r=type==='rud',s=a.createBufferSource();s.buffer=noiseBuf(a);const f=a.createBiquadFilter();f.type='bandpass';f.frequency.value=r?1900:950;f.Q.value=r?4:2.5;const g=a.createGain();g.gain.value=r?0.9:0.55;s.connect(f).connect(g).connect(a.destination);s.start(t);
+ const o=a.createOscillator(),g2=a.createGain();o.frequency.value=r?620:380;g2.gain.setValueAtTime(0.12,t);g2.gain.exponentialRampToValueAtTime(0.0001,t+0.05);o.connect(g2).connect(a.destination);o.start(t);o.stop(t+0.06)}
+function shankh(){if(muted)return;const a=ac();if(!a)return;const t=a.currentTime,out=a.createGain();out.gain.setValueAtTime(0.0001,t);out.gain.exponentialRampToValueAtTime(0.35,t+0.45);out.gain.setValueAtTime(0.35,t+1.5);out.gain.exponentialRampToValueAtTime(0.0001,t+2.6);
+ const lp=a.createBiquadFilter();lp.type='lowpass';lp.frequency.setValueAtTime(500,t);lp.frequency.linearRampToValueAtTime(1600,t+0.8);lp.Q.value=6;lp.connect(out).connect(a.destination);
+ const lfo=a.createOscillator(),lg=a.createGain();lfo.frequency.value=5.2;lg.gain.value=2.5;lfo.connect(lg);
+ [[233,'sawtooth',0.5],[466,'triangle',0.3],[699,'sine',0.12]].forEach(([f,ty,v])=>{const o=a.createOscillator(),g=a.createGain();o.type=ty;o.frequency.setValueAtTime(f*0.94,t);o.frequency.linearRampToValueAtTime(f,t+0.35);lg.connect(o.frequency);g.gain.value=v;o.connect(g).connect(lp);o.start(t);o.stop(t+2.7)});lfo.start(t);lfo.stop(t+2.7)}
+
+/* ---------- counting ---------- */
+const sel=$('mantra'), custom=$('custom'), toastEl=$('jm-toast'), hint=$('jm-hint2'), muteBtn=$('jm-mute');
 const savedM=st.get('okb-mantra');if(savedM){if([].some.call(sel.options,o=>o.value===savedM))sel.value=savedM;else{sel.value='custom';custom.value=savedM}}
 function mantra(){return sel.value==='custom'?(custom.value.trim()||'अपना मंत्र लिखें'):sel.value}
-function draw(){$('jm-count').textContent=count;$('malas').textContent=malas;$('total').textContent=total;$('jm-mshow').textContent=mantra();custom.parentNode.hidden=sel.value!=='custom'}
-function save(){st.set('okb-count',count);st.set('okb-malas',malas);st.set('okb-total',total);st.set('okb-jm-p',((p%RING)+RING)%RING);st.set('okb-jm-dir',dir);st.set('okb-bead',type);st.set('okb-mantra',mantra())}
-function go(to){if(anim)cancelAnimationFrame(anim);if(reduce){pA=to;render();return}const from=pA,t0=performance.now(),D=210;
- const step=t=>{const f=Math.min(1,(t-t0)/D),e=1-Math.pow(1-f,3);pA=from+(to-from)*e;render();anim=f<1?requestAnimationFrame(step):null};anim=requestAnimationFrame(step)}
-function say(msg,ms){toast.textContent=msg;toast.classList.add('on');clearTimeout(say.t);say.t=setTimeout(()=>toast.classList.remove('on'),ms||2200)}
-function tap(){if(busy)return;count++;total++;p+=dir;go(p);
- thumb.classList.add('press');setTimeout(()=>thumb.classList.remove('press'),120);
- if(count>=108){malas++;busy=true;if(navigator.vibrate)navigator.vibrate([80,60,80]);draw();save();
-  say('माला पूरी हुई। सुमेरु आ गया, अब माला पलटते हैं',2400);
-  setTimeout(()=>{turn(true);setTimeout(()=>{dir=-dir;p=p+dir;pA=p;count=0;render();draw();save();turn(false);busy=false},200)},reduce?400:1300);return}
- if(navigator.vibrate)navigator.vibrate(12);draw();save()}
-scene.addEventListener('click',tap);
-document.addEventListener('keydown',e=>{if((e.code==='Space'||e.key==='Enter')&&e.target===document.body){e.preventDefault();tap()}});
-document.querySelectorAll('.jm-beads button').forEach(b=>b.addEventListener('click',()=>{type=b.dataset.b;document.querySelectorAll('.jm-beads button').forEach(x=>x.setAttribute('aria-pressed',x===b));setSym();render();save()}));
+function dayKey(d){d=d||new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+function streak(){let n=0;const d=new Date();if(!days[dayKey(d)])d.setDate(d.getDate()-1);while(days[dayKey(d)]){n++;d.setDate(d.getDate()-1)}return n}
+function setText(id,v){const el=$(id);if(el)el.textContent=v}
+function draw(){setText('jm-count',count);setText('malas',malas);setText('total',total);setText('jm-today',days[dayKey()]||0);setText('jm-streak',streak());setText('jm-mshow',mantra());custom.parentNode.hidden=sel.value!=='custom'}
+function save(){st.set('okb-count',count);st.set('okb-malas',malas);st.set('okb-total',total);st.set('okb-jm-p',((p%RING)+RING)%RING);st.set('okb-jm-dir',dir);st.set('okb-bead',type);st.set('okb-mantra',mantra());
+ const keep={};Object.keys(days).sort().slice(-400).forEach(k=>keep[k]=days[k]);days=keep;st.set('okb-jm-days',JSON.stringify(days))}
+function say(msg,ms){toastEl.textContent=msg;toastEl.classList.add('on');clearTimeout(say.t);say.t=setTimeout(()=>toastEl.classList.remove('on'),ms||2200)}
+let busyUntil=0;
+function tap(){const now=performance.now();if(now<busyUntil)return;
+ count++;total++;p+=dir;const dk=dayKey();days[dk]=(days[dk]||0)+1;
+ shiftFrom=1;shiftT0=now;swingT0=now+SHIFT_MS*0.6;pops.push({n:count,t:now});click();
+ if(hint)hint.classList.add('off');
+ if(count>=108){malas++;busyUntil=lastBusy=now+1500;glowT0=now+SHIFT_MS;
+  if(navigator.vibrate)try{navigator.vibrate([80,60,80])}catch(e){}
+  setTimeout(()=>{shankh();say('1 माला पूर्ण 🙏 ('+malas+')',2400)},SHIFT_MS);
+  setTimeout(()=>{dir=-dir;p=p+dir;count=0;turnT0=performance.now();draw();save();kick()},reduce?400:1300);
+ }else if(navigator.vibrate)try{navigator.vibrate(8)}catch(e){}
+ draw();save();kick()}
+
+/* ---------- input ---------- */
+let down=null;
+scene.addEventListener('pointerdown',e=>{down={x:e.clientX,y:e.clientY,used:false};ac()});
+scene.addEventListener('pointermove',e=>{if(!down||down.used)return;if(e.clientY-down.y>28&&Math.abs(e.clientX-down.x)<60){down.used=true;tap()}});
+scene.addEventListener('pointerup',e=>{if(down&&!down.used&&Math.hypot(e.clientX-down.x,e.clientY-down.y)<12)tap();down=null});
+scene.addEventListener('pointercancel',()=>{down=null});
+scene.addEventListener('keydown',e=>{if(e.code==='Space'||e.key==='Enter'||e.code==='ArrowDown'){e.preventDefault();ac();tap()}});
+document.addEventListener('keydown',e=>{if((e.code==='Space'||e.key==='Enter')&&e.target===document.body){e.preventDefault();ac();tap()}});
+function setMute(){if(!muteBtn)return;muteBtn.textContent=muted?'🔇 आवाज़ बंद':'🔊 आवाज़ चालू';muteBtn.setAttribute('aria-pressed',muted?'true':'false');st.set('okb-jm-mute',muted?'1':'0')}
+if(muteBtn)muteBtn.addEventListener('click',()=>{muted=!muted;setMute();if(!muted)click()});
+const bbtn=document.querySelectorAll('.jm-beads button');
+bbtn.forEach(b=>b.addEventListener('click',()=>{type=SPR[b.dataset.b]?b.dataset.b:'rud';bbtn.forEach(x=>x.setAttribute('aria-pressed',x===b));save();click();kick()}));
+bbtn.forEach(x=>x.setAttribute('aria-pressed',x.dataset.b===type));
 sel.addEventListener('change',()=>{draw();save()});custom.addEventListener('input',()=>{draw();save()});
-$('reset').addEventListener('click',()=>{count=0;dir=1;p=1;pA=1;render();draw();save()});
-document.querySelectorAll('.jm-beads button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.b===type));
-setSym();render();draw();
+$('reset').addEventListener('click',()=>{if(!confirm('इस माला की गिनती शून्य करें? पूरी मालाएँ और कुल जाप बने रहेंगे।'))return;count=0;dir=1;p=1;draw();save();kick()});
+setMute();draw();
 })();
