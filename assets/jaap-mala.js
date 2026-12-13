@@ -24,7 +24,7 @@ const HAND_AT=[150,200], THUMB_AT=[380,250], BAG_AT=[110,505];
 
 /* ---------- strand path ---------- */
 const F=[[344,618],[347,596],[356,570],[375,540],[410,505],[451,471],[477,425],[486,378],[483,342],[476,318]];
-const B=[[476,318],[452,326],[410,345],[362,384],[331,430],[318,472],[314,522],[316,572],[318,620]];
+const B=[[476,318],[462,330],[450,358],[438,394],[422,432],[398,468],[368,500],[338,530],[314,560],[300,590],[296,620]];
 function catmull(pts,steps){const out=[];for(let i=0;i<pts.length-1;i++){const p0=pts[Math.max(i-1,0)],p1=pts[i],p2=pts[i+1],p3=pts[Math.min(i+2,pts.length-1)];for(let t=0;t<steps;t++){const s=t/steps,s2=s*s,s3=s2*s;out.push([0,1].map(k=>0.5*((2*p1[k])+(-p0[k]+p2[k])*s+(2*p0[k]-5*p1[k]+4*p2[k]-p3[k])*s2+(-p0[k]+3*p1[k]-3*p2[k]+p3[k])*s3)))}}out.push(pts[pts.length-1]);return out}
 const PATH=catmull(F.concat(B.slice(1)),24), CUM=[0];
 for(let i=1;i<PATH.length;i++)CUM.push(CUM[i-1]+Math.hypot(PATH[i][0]-PATH[i-1][0],PATH[i][1]-PATH[i-1][1]));
@@ -44,10 +44,10 @@ function bead(k,s,now){
  if(off(k)===-1){const t=(now-swingT0)/1000;if(t>0&&t<1.2)x+=Math.exp(-t*4)*Math.sin(t*18)*3}
  cx.save();cx.translate(x,q.y);cx.rotate(q.ang-Math.PI/2);if(!sum)cx.scale(k%2?-1:1,k%3===0?-1:1);
  cx.shadowColor='rgba(0,0,0,.5)';cx.shadowBlur=5;cx.shadowOffsetX=2;cx.shadowOffsetY=3;
- const S=D*1.07;cx.drawImage(IMG[sum?'rudraksha':SPR[type]],-S/2,-S/2,S,S);cx.restore();
+ const S=D*1.07;cx.drawImage(IMG[SPR[type]],-S/2,-S/2,S,S);cx.restore();
  if(sum){cx.save();cx.translate(x,q.y);
   const g=(now-glowT0)/1000;if(g>0&&g<2.5){const a=1-g/2.5,r=cx.createRadialGradient(0,0,4,0,0,70);r.addColorStop(0,'rgba(255,215,120,'+(0.85*a)+')');r.addColorStop(1,'rgba(255,200,80,0)');cx.fillStyle=r;cx.beginPath();cx.arc(0,0,70,0,7);cx.fill()}
-  cx.rotate(q.ang-Math.PI/2+Math.PI*0.08);
+  cx.rotate(0.05*Math.sin(now/900)); /* tassel always hangs down */
   for(let i=-4;i<=4;i++){cx.strokeStyle=i%2?'#b8261f':'#d8a640';cx.lineWidth=1.3;cx.beginPath();cx.moveTo(i*0.8,D*0.55);cx.quadraticCurveTo(i*1.6,D*1.2,i*2.4,D*1.9);cx.stroke()}
   cx.fillStyle='#d8a640';cx.beginPath();cx.ellipse(0,D*0.62,3.2,2.4,0,0,7);cx.fill();cx.restore()}
 }
