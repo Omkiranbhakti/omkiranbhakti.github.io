@@ -23,7 +23,7 @@ names.forEach(n=>{const i=new Image(); i.decoding='async'; i.onload=i.onerror=()
 const HAND_AT=[150,200], THUMB_AT=[380,250], BAG_AT=[110,505];
 
 /* ---------- strand path ---------- */
-const F=[[336,618],[352,594],[378,562],[413,519],[451,471],[477,425],[486,378],[483,342],[476,318]];
+const F=[[344,618],[347,596],[356,570],[375,540],[410,505],[451,471],[477,425],[486,378],[483,342],[476,318]];
 const B=[[476,318],[452,326],[410,345],[362,384],[331,430],[318,472],[314,522],[316,572],[318,620]];
 function catmull(pts,steps){const out=[];for(let i=0;i<pts.length-1;i++){const p0=pts[Math.max(i-1,0)],p1=pts[i],p2=pts[i+1],p3=pts[Math.min(i+2,pts.length-1)];for(let t=0;t<steps;t++){const s=t/steps,s2=s*s,s3=s2*s;out.push([0,1].map(k=>0.5*((2*p1[k])+(-p0[k]+p2[k])*s+(2*p0[k]-5*p1[k]+4*p2[k]-p3[k])*s2+(-p0[k]+3*p1[k]-3*p2[k]+p3[k])*s3)))}}out.push(pts[pts.length-1]);return out}
 const PATH=catmull(F.concat(B.slice(1)),24), CUM=[0];
@@ -57,6 +57,9 @@ function embroidery(){const T='ओमकिरण भक्ति';cx.save();cx.
  const g=cx.createLinearGradient(-60,0,60,0);g.addColorStop(0,'#9c7a3a');g.addColorStop(.5,'#e8cd8a');g.addColorStop(1,'#9c7a3a');
  cx.globalAlpha=0.62;cx.fillStyle=g;cx.fillText(T,0,0);
  cx.globalAlpha=0.25;cx.setLineDash([1.2,1.6]);cx.lineWidth=0.6;cx.strokeStyle='#fff2c8';cx.strokeText(T,0,0);cx.restore()}
+/* soft shade just inside the gomukhi's front lip, so the beads sink into the opening */
+const LIP=[[255,544],[270,553],[300,570],[330,583],[360,595],[390,603],[410,609]];
+function lipShade(){cx.save();cx.lineCap='round';cx.lineJoin='round';for(const w of [16,11,6]){cx.beginPath();LIP.forEach((q,i)=>i?cx.lineTo(q[0],q[1]-2):cx.moveTo(q[0],q[1]-2));cx.lineWidth=w;cx.strokeStyle='rgba(12,0,0,.14)';cx.stroke()}cx.restore()}
 function frame(now){raf=0;if(!ready)return;
  const t=Math.min(1,(now-shiftT0)/SHIFT_MS), shift=shiftFrom*(1-(1-Math.pow(1-t,3))), press=Math.max(0,1-(now-shiftT0)/180);
  cx.clearRect(0,0,665,945);cx.drawImage(IMG.plate,0,0);
@@ -69,6 +72,7 @@ function frame(now){raf=0;if(!ready)return;
  thread(Math.max(0,SH-30*G),SH);
  list.filter(b=>b[1]<=SH+G*0.55).forEach(b=>bead(b[0],b[1],now));
  cx.drawImage(IMG.thumb,THUMB_AT[0]+press*1.5,THUMB_AT[1]+press*2.2);
+ lipShade();
  cx.drawImage(IMG.bagfront,BAG_AT[0],BAG_AT[1]);
  embroidery();
  pops=pops.filter(q=>now-q.t<1600);
