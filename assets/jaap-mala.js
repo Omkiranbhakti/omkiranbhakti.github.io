@@ -20,11 +20,11 @@ let days={}; try{days=JSON.parse(st.get('okb-jm-days')||'{}')||{}}catch(e){days=
 /* ---------- images ---------- */
 const IMG={}, names=['plate','hand','thumb','bagfront','rudraksha','tulsi','sphatik']; let loaded=0, ready=false;
 names.forEach(n=>{const i=new Image(); i.decoding='async'; i.onload=i.onerror=()=>{if(++loaded===names.length){ready=true;scene.classList.add('ready');kick()}}; i.src=BASE+n+'.webp'+(VER?'?v='+VER:''); IMG[n]=i});
-const HIDE_Y=405, HAND_AT=[150,200], THUMB_AT=[380,250], BAG_AT=[110,505];
+const HIDE_Y=405, HAND_AT=[150,200], THUMB_AT=[380,250], BAG_AT=[153,555];
 
 /* ---------- strand path ---------- */
-const F=[[398,621],[405,596],[420,571],[440,545],[457,516],[470,486],[478,454],[483,420],[484,385],[482,350],[476,318]];
-const B=[[476,318],[462,330],[452,358],[445,392],[440,428],[432,462],[419,493],[401,521],[380,548],[361,574],[348,598],[342,622]];
+const F=[[452,672],[456,648],[464,620],[472,590],[478,558],[483,522],[485,486],[486,450],[486,414],[485,380],[482,350],[476,318]];
+const B=[[476,318],[462,330],[452,358],[446,392],[443,428],[440,462],[436,496],[430,530],[423,564],[416,596],[411,622],[408,644],[407,662]];
 function catmull(pts,steps){const out=[];for(let i=0;i<pts.length-1;i++){const p0=pts[Math.max(i-1,0)],p1=pts[i],p2=pts[i+1],p3=pts[Math.min(i+2,pts.length-1)];for(let t=0;t<steps;t++){const s=t/steps,s2=s*s,s3=s2*s;out.push([0,1].map(k=>0.5*((2*p1[k])+(-p0[k]+p2[k])*s+(2*p0[k]-5*p1[k]+4*p2[k]-p3[k])*s2+(-p0[k]+3*p1[k]-3*p2[k]+p3[k])*s3)))}}out.push(pts[pts.length-1]);return out}
 const PATH=catmull(F.concat(B.slice(1)),24), CUM=[0];
 for(let i=1;i<PATH.length;i++)CUM.push(CUM[i-1]+Math.hypot(PATH[i][0]-PATH[i-1][0],PATH[i][1]-PATH[i-1][1]));
@@ -52,14 +52,14 @@ function bead(k,s,now){
   for(let i=-4;i<=4;i++){cx.strokeStyle=i%2?'#b8261f':'#d8a640';cx.lineWidth=1.3;cx.beginPath();cx.moveTo(i*0.8,D*0.55);cx.quadraticCurveTo(i*1.6,D*1.2,i*2.4,D*1.9);cx.stroke()}
   cx.fillStyle='#d8a640';cx.beginPath();cx.ellipse(0,D*0.62,3.2,2.4,0,0,7);cx.fill();cx.restore()}
 }
-function embroidery(){const T='ओमकिरण भक्ति';cx.save();cx.translate(272,806);cx.rotate(0.255);
- cx.font="600 17px 'Mukta','Noto Sans Devanagari',sans-serif";cx.textAlign='center';cx.textBaseline='middle';
+function embroidery(){const T='ओमकिरण भक्ति';cx.save();cx.translate(328,908);cx.rotate(0.255);
+ cx.font="600 21px 'Mukta','Noto Sans Devanagari',sans-serif";cx.textAlign='center';cx.textBaseline='middle';
  cx.globalAlpha=0.55;cx.fillStyle='rgba(40,0,10,.7)';cx.fillText(T,1,1.3);
  const g=cx.createLinearGradient(-60,0,60,0);g.addColorStop(0,'#9c7a3a');g.addColorStop(.5,'#e8cd8a');g.addColorStop(1,'#9c7a3a');
  cx.globalAlpha=0.62;cx.fillStyle=g;cx.fillText(T,0,0);
  cx.globalAlpha=0.25;cx.setLineDash([1.2,1.6]);cx.lineWidth=0.6;cx.strokeStyle='#fff2c8';cx.strokeText(T,0,0);cx.restore()}
 /* soft shade just inside the gomukhi's front lip, so the beads sink into the opening */
-const LIP=[[255,544],[270,553],[300,570],[330,583],[360,595],[390,603],[410,609]];
+const LIP=[[307,580],[326,592],[363,613],[401,629],[438,644],[476,654],[501,662]];
 function lipShade(){cx.save();cx.lineCap='round';cx.lineJoin='round';for(const w of [16,11,6]){cx.beginPath();LIP.forEach((q,i)=>i?cx.lineTo(q[0],q[1]-2):cx.moveTo(q[0],q[1]-2));cx.lineWidth=w;cx.strokeStyle='rgba(12,0,0,.14)';cx.stroke()}cx.restore()}
 function frame(now){raf=0;if(!ready)return;
  const t=Math.min(1,(now-shiftT0)/SHIFT_MS), shift=shiftFrom*(1-(1-Math.pow(1-t,3))), press=Math.max(0,1-(now-shiftT0)/180);
