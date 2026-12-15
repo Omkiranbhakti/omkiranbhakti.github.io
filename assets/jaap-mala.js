@@ -9,7 +9,7 @@ const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const RING=109, BASE=(scene.dataset.base||'assets/jm/'), VER=(scene.dataset.v||'');
 
 /* ---------- saved state ---------- */
-const SPR={rud:'rudraksha',tul:'tulsi',sph:'sphatik'}, SIZE={rud:24,tul:19,sph:21};
+const SPR={rud:'rudraksha',tul:'tulsi',sph:'sphatik'}, SIZE={rud:31,tul:25,sph:27};
 let type=st.get('okb-bead')||'rud'; if(!SPR[type])type='rud';
 let count=parseInt(st.get('okb-count'))||0, malas=parseInt(st.get('okb-malas'))||0, total=parseInt(st.get('okb-total'))||0;
 if(count<0||count>=108)count=0;
@@ -20,11 +20,11 @@ let days={}; try{days=JSON.parse(st.get('okb-jm-days')||'{}')||{}}catch(e){days=
 /* ---------- images ---------- */
 const IMG={}, names=['plate','hand','thumb','bagfront','rudraksha','tulsi','sphatik']; let loaded=0, ready=false;
 names.forEach(n=>{const i=new Image(); i.decoding='async'; i.onload=i.onerror=()=>{if(++loaded===names.length){ready=true;scene.classList.add('ready');kick()}}; i.src=BASE+n+'.webp'+(VER?'?v='+VER:''); IMG[n]=i});
-const HAND_AT=[150,200], THUMB_AT=[380,250], BAG_AT=[110,505];
+const HIDE_Y=405, HAND_AT=[150,200], THUMB_AT=[380,250], BAG_AT=[110,505];
 
 /* ---------- strand path ---------- */
-const F=[[344,618],[347,596],[356,570],[375,540],[410,505],[451,471],[477,425],[486,378],[483,342],[476,318]];
-const B=[[476,318],[462,330],[450,358],[438,394],[422,432],[398,468],[368,500],[338,530],[314,560],[300,590],[296,620]];
+const F=[[398,621],[405,596],[420,571],[440,545],[457,516],[470,486],[478,454],[483,420],[484,385],[482,350],[476,318]];
+const B=[[476,318],[462,330],[452,358],[445,392],[440,428],[432,462],[419,493],[401,521],[380,548],[361,574],[348,598],[342,622]];
 function catmull(pts,steps){const out=[];for(let i=0;i<pts.length-1;i++){const p0=pts[Math.max(i-1,0)],p1=pts[i],p2=pts[i+1],p3=pts[Math.min(i+2,pts.length-1)];for(let t=0;t<steps;t++){const s=t/steps,s2=s*s,s3=s2*s;out.push([0,1].map(k=>0.5*((2*p1[k])+(-p0[k]+p2[k])*s+(2*p0[k]-5*p1[k]+4*p2[k]-p3[k])*s2+(-p0[k]+3*p1[k]-3*p2[k]+p3[k])*s3)))}}out.push(pts[pts.length-1]);return out}
 const PATH=catmull(F.concat(B.slice(1)),24), CUM=[0];
 for(let i=1;i<PATH.length;i++)CUM.push(CUM[i-1]+Math.hypot(PATH[i][0]-PATH[i-1][0],PATH[i][1]-PATH[i-1][1]));
@@ -42,7 +42,8 @@ function thread(s0,s1){if(s1<=s0)return;cx.save();cx.lineCap='round';cx.lineJoin
 function bead(k,s,now){
  const q=at(s), sum=k===0, D=SIZE[type]*(sum?1.38:1); let x=q.x;
  if(off(k)===-1){const t=(now-swingT0)/1000;if(t>0&&t<1.2)x+=Math.exp(-t*4)*Math.sin(t*18)*3}
- cx.save();cx.translate(x,q.y);cx.rotate(q.ang-Math.PI/2);if(!sum)cx.scale(k%2?-1:1,k%3===0?-1:1);
+ cx.save();cx.translate(x,q.y);let r=q.ang-Math.PI/2;while(r>Math.PI)r-=2*Math.PI;while(r<-Math.PI)r+=2*Math.PI;if(r>Math.PI/2)r-=Math.PI;else if(r<-Math.PI/2)r+=Math.PI; /* keep the light on top */
+ cx.rotate(r);if(!sum&&k%2)cx.scale(-1,1);
  cx.shadowColor='rgba(0,0,0,.5)';cx.shadowBlur=5;cx.shadowOffsetX=2;cx.shadowOffsetY=3;
  const S=D*1.07;cx.drawImage(IMG[SPR[type]],-S/2,-S/2,S,S);cx.restore();
  if(sum){cx.save();cx.translate(x,q.y);
@@ -66,8 +67,8 @@ function frame(now){raf=0;if(!ready)return;
  const G=SIZE[type]*0.98, list=[];
  for(let k=0;k<RING;k++){const o=off(k);if(o<-30||o>30)continue;const s=SH-(o+shift)*G;if(s<-G||s>L+G)continue;list.push([k,s])}
  list.sort((a,b)=>a[1]-b[1]);
- thread(SH,Math.min(L,SH+30*G));
- list.filter(b=>b[1]>SH+G*0.55).forEach(b=>bead(b[0],b[1],now));
+ let sh=SH;while(sh<L&&at(sh).y<=HIDE_Y)sh+=2;thread(sh,Math.min(L,SH+30*G));
+ list.filter(b=>b[1]>SH+G*0.55&&at(b[1]).y>HIDE_Y).forEach(b=>bead(b[0],b[1],now)); /* beads behind the fingers stay hidden */
  cx.drawImage(IMG.hand,HAND_AT[0],HAND_AT[1]);
  thread(Math.max(0,SH-30*G),SH);
  list.filter(b=>b[1]<=SH+G*0.55).forEach(b=>bead(b[0],b[1],now));
