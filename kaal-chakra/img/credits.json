@@ -9364,7 +9364,7 @@
   "desc": "https://commons.wikimedia.org/wiki/File:Kira%E1%B9%87%C4%81vali,_par_Udayan%C4%81c%C4%81rya._-_btv1b10462853r_(112_of_158).jpg",
   "lic": "Public domain",
   "licurl": "",
-  "artist": "Bibliothèque nationale de France. Département des Manuscrits. Sanscrit 870\n{{ARK-BNF{{|}}ark:/12148/btv1b10462853r}}",
+  "artist": "Bibliothèque nationale de France",
   "kb": 27
  },
  "bhoja-tattvaprakasha-shaiva-treatise": {
@@ -11478,5 +11478,309 @@
   "licurl": "",
   "artist": "Unknown authorUnknown author",
   "kb": 25
+ },
+ "patanjali-mahabhashya-grammar": {
+  "file": "File:2nd century BCE book manuscript, Patanjali Mahabhasya, Sanskrit Hindu text India, now at University of Pennsylvania.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:2nd_century_BCE_book_manuscript,_Patanjali_Mahabhasya,_Sanskrit_Hindu_text_India,_now_at_University_of_Pennsylvania.jpg",
+  "lic": "CC0",
+  "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Ms Sarah Welch and University of Pennsylvania Libraries",
+  "kb": 38
+ },
+ "my-son-bhadreshvara-shiva-temple": {
+  "file": "File:2024 - Mỹ Sơn Sanctuary Temple E7 - img 01.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:2024_-_M%E1%BB%B9_S%C6%A1n_Sanctuary_Temple_E7_-_img_01.jpg",
+  "lic": "CC BY 4.0",
+  "licurl": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Chainwit.",
+  "kb": 42
+ },
+ "halmidi-inscription-kannada": {
+  "file": "File:Halmidi OldKannada inscription.JPG",
+  "desc": "https://commons.wikimedia.org/wiki/File:Halmidi_OldKannada_inscription.JPG",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "en:User:Dineshkannambadi",
+  "kb": 40
+ },
+ "sittanavasal-jain-cave-paintings": {
+  "file": "File:N-TN-C166 Rock cut Jain Temple Sittannavasal Pudukkottai.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:N-TN-C166_Rock_cut_Jain_Temple_Sittannavasal_Pudukkottai.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "R.K.Lakshmi",
+  "kb": 43
+ },
+ "al-biruni-kitab-al-hind": {
+  "file": "File:Abū Al-Rayḥān Al-Bīrūnī, Sayr mulhimah min al-Sharq wa-al-Gharb.png",
+  "desc": "https://commons.wikimedia.org/wiki/File:Ab%C5%AB_Al-Ray%E1%B8%A5%C4%81n_Al-B%C4%ABr%C5%ABn%C4%AB,_Sayr_mulhimah_min_al-Sharq_wa-al-Gharb.png",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Unknown authorUnknown author",
+  "kb": 21
+ },
+ "majapahit-fall-hindu-migration-bali": {
+  "file": "File:Arca Saptaresi di Museum Majapahit Trowulan.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Arca_Saptaresi_di_Museum_Majapahit_Trowulan.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Risanprasetyo/Febri Ady Prasetyo",
+  "kb": 20
+ },
+ "francis-xavier-paravas-pearl-fishery-coast": {
+  "file": "File:Franciscus de Xabier.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Franciscus_de_Xabier.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "『中公バックス 日本の歴史 別巻2 図録 鎌倉から戦国』より。",
+  "kb": 24
+ },
+ "east-india-company-charter-1600": {
+  "file": "File:East-india-company-1601 Woolwich.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:East-india-company-1601_Woolwich.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Unknown authorUnknown author",
+  "kb": 35
+ },
+ "bhushan-shivraj-bhushan-braj": {
+  "file": "File:कवी भूषण ( Kavi Bhushan).jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:%E0%A4%95%E0%A4%B5%E0%A5%80_%E0%A4%AD%E0%A5%82%E0%A4%B7%E0%A4%A3_(_Kavi_Bhushan).jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Ketanpagare",
+  "kb": 38
+ },
+ "ambedkar-birth-mhow": {
+  "file": "File:Bhim Janmabhoomi Memorial in Dr. Ambedkar Nagar (Mhow).jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Bhim_Janmabhoomi_Memorial_in_Dr._Ambedkar_Nagar_(Mhow).jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Shraddha rahul waghmare",
+  "kb": 21
+ },
+ "abhira-gopala-krishna-debate": {
+  "file": "File:Coin of Abhira Mahakshtrapa Isvaradatta.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Coin_of_Abhira_Mahakshtrapa_Isvaradatta.jpg",
+  "lic": "CC0",
+  "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Hcsrctu",
+  "kb": 29
+ },
+ "prajna-pathashala-wai": {
+  "file": "File:Wai Temples.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Wai_Temples.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Swapnildamle1729",
+  "kb": 26
+ },
+ "deendayal-upadhyaya-integral-humanism": {
+  "file": "File:Deendayal Upadhyaya 2018 stamp of India (cropped).jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Deendayal_Upadhyaya_2018_stamp_of_India_(cropped).jpg",
+  "lic": "GODL-India",
+  "licurl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+  "artist": "India Post, Government of India",
+  "kb": 10
+ },
+ "yoga-unesco-intangible-heritage-2016": {
+  "file": "File:Painting of yoga asana Virasana in Persian 1602.png",
+  "desc": "https://commons.wikimedia.org/wiki/File:Painting_of_yoga_asana_Virasana_in_Persian_1602.png",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Muhammad Ghawth Gwaliyari.\n\nPhotograph taken by, The Chester Beatty Library Copyright holder (C) The Trustees of the Che",
+  "kb": 30
+ },
+ "shiv-shakti-point-chandrayaan-3": {
+  "file": "File:Chandrayaan 3 lander.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Chandrayaan_3_lander.jpg",
+  "lic": "GODL-India",
+  "licurl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+  "artist": "ISRO",
+  "kb": 67
+ },
+ "ganga-becomes-sacred-heartland": {
+  "file": "File:Ganga on Makara.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Ganga_on_Makara.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Company School",
+  "kb": 28
+ },
+ "vasishtha-dharma-sutra": {
+  "file": "File:Vasistha summons Sabala, the cow of abundance, to provide for a feast.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Vasistha_summons_Sabala,_the_cow_of_abundance,_to_provide_for_a_feast.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Fazi (Mughal dynasty)",
+  "kb": 24
+ },
+ "faxian-travels-in-india": {
+  "file": "File:Faxian zhuan.JPG",
+  "desc": "https://commons.wikimedia.org/wiki/File:Faxian_zhuan.JPG",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Faxian (5th century)",
+  "kb": 29
+ },
+ "bagh-caves-paintings": {
+  "file": "File:PAINTING IN BAGH CAVE 2 Bodhisattva.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:PAINTING_IN_BAGH_CAVE_2_Bodhisattva.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Baghprint",
+  "kb": 36
+ },
+ "chand-bardai-prithviraj-raso": {
+  "file": "File:Posthumous painting depicting Prithviraj Chauhan from Kota (colour).jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Posthumous_painting_depicting_Prithviraj_Chauhan_from_Kota_(colour).jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Unknown authorUnknown author",
+  "kb": 25
+ },
+ "vasco-da-gama-reaches-kozhikode": {
+  "file": "File:Vasco da Gama perante o Samorim de Calecute.png",
+  "desc": "https://commons.wikimedia.org/wiki/File:Vasco_da_Gama_perante_o_Samorim_de_Calecute.png",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Veloso Salgado",
+  "kb": 30
+ },
+ "guru-hargobind-akal-takht": {
+  "file": "File:Mural of Guru Hargobind seated atop the original Akal Bunga (later known as the Akal Takht), from Gurdwara Baba Atal.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Mural_of_Guru_Hargobind_seated_atop_the_original_Akal_Bunga_(later_known_as_the_Akal_Takht),_from_Gurdwara_Baba_Atal.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Painted by Gian Singh Naqqash, Jaimal Singh Naqqash (1860–1916), Mehtab Singh Naqqash (1871–1940), and Hukum Singh. The ",
+  "kb": 45
+ },
+ "kashi-pandit-assemblies-dharma": {
+  "file": "File:Charles D'Oyly (1781-1845) - Bathing Scene at a Ghat (probably the Lalita Ghat) on the Ganges at Benares (Varanasi) - 70-1880 - Victoria and Albert Museum.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Charles_D%27Oyly_(1781-1845)_-_Bathing_Scene_at_a_Ghat_(probably_the_Lalita_Ghat)_on_the_Ganges_at_Benares_(Varanasi)_-_70-1880_-_Victoria_and_Albert_Museum.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Sir Charles D'Oyly, 7th Baronet",
+  "kb": 19
+ },
+ "paramananda-shivabharata-sanskrit-epic": {
+  "file": "File:Detail of Shivaji from a contemporary manuscript painting depicting Shivaji Shahaji Bhonsale, from an illustrated Aparokshanubhuti Granth manuscript, ca.1664–66.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Detail_of_Shivaji_from_a_contemporary_manuscript_painting_depicting_Shivaji_Shahaji_Bhonsale,_from_an_illustrated_Aparokshanubhuti_Granth_manuscript,_ca.1664%E2%80%9366.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Unknown manuscript artist",
+  "kb": 15
+ },
+ "jones-institutes-of-hindu-law-menu": {
+  "file": "File:Sir William Jones.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Sir_William_Jones.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "James Posselwhite / After Joshua Reynolds",
+  "kb": 9
+ },
+ "gandhi-pietermaritzburg-train": {
+  "file": "File:Railway station Pietermaritzburg, South Africa - Winterton Collection of East African Photographs 6-13-1.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Railway_station_Pietermaritzburg,_South_Africa_-_Winterton_Collection_of_East_African_Photographs_6-13-1.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Unknown authorUnknown author",
+  "kb": 13
+ },
+ "raja-harishchandra-phalke-1913-film": {
+  "file": "File:A scene from film, Raja Harishchandra, 1913.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:A_scene_from_film,_Raja_Harishchandra,_1913.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Unknown authorUnknown author",
+  "kb": 41
+ },
+ "statue-of-unity-kevadia": {
+  "file": "File:Statue of Unity.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Statue_of_Unity.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Snehrashmi",
+  "kb": 14
+ },
+ "kashi-varanasi-centre-of-learning": {
+  "file": "File:Varanasi Munshi Ghat3.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Varanasi_Munshi_Ghat3.jpg",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Marcin Białek",
+  "kb": 28
+ },
+ "megasthenes-indica-pataliputra": {
+  "file": "File:Megasthenes in Chandragupta's Court.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Megasthenes_in_Chandragupta%27s_Court.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "অসিত কুমার হালদার",
+  "kb": 23
+ },
+ "vopadeva-muktaphala-bhagavata": {
+  "file": "File:Mugdhabodhavyākaraṇa, par Vopadeva. - btv1b53189968j (077 of 329).jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Mugdhabodhavy%C4%81kara%E1%B9%87a,_par_Vopadeva._-_btv1b53189968j_(077_of_329).jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Vopadeva. Auteur du texte",
+  "kb": 10
+ },
+ "hampi-vitthala-and-krishna-temples": {
+  "file": "File:Hampi, India, Stone ornaments at Vijaya Vitthala Temple.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Hampi,_India,_Stone_ornaments_at_Vijaya_Vitthala_Temple.jpg",
+  "lic": "CC BY 4.0",
+  "licurl": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Vyacheslav Argenberg",
+  "kb": 33
+ },
+ "ain-i-akbari-hindu-sciences": {
+  "file": "File:Ain-i-Akbari (The Chronicles of Emperor Akbar), Lahore, Pakistan, c. 1822 - Royal Ontario Museum - DSC09640.JPG",
+  "desc": "https://commons.wikimedia.org/wiki/File:Ain-i-Akbari_(The_Chronicles_of_Emperor_Akbar),_Lahore,_Pakistan,_c._1822_-_Royal_Ontario_Museum_-_DSC09640.JPG",
+  "lic": "CC0",
+  "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Daderot",
+  "kb": 29
+ },
+ "madras-granted-east-india-company-1639": {
+  "file": "File:Fort St George on the Coromandel Coast.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Fort_St_George_on_the_Coromandel_Coast.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Unsigned",
+  "kb": 25
+ },
+ "krishnanattam-manaveda-guruvayur": {
+  "file": "File:Krishnanattam (théâtre rituel du Kerala).jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Krishnanattam_(th%C3%A9%C3%A2tre_rituel_du_Kerala).jpg",
+  "lic": "CC BY 2.0",
+  "licurl": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Jean-Pierre Dalbéra",
+  "kb": 35
+ },
+ "tilak-arctic-home-orion": {
+  "file": "File:Book Page.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Book_Page.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "B.G.Tilak",
+  "kb": 6
+ },
+ "kosambi-introduction-study-of-indian-history": {
+  "file": "File:Kosambi-dd.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Kosambi-dd.jpg",
+  "lic": "CC BY 2.5",
+  "licurl": "https://creativecommons.org/licenses/by/2.5",
+  "artist": "\"Image is from my personal archives.\"",
+  "kb": 6
+ },
+ "samskrita-bharati-spoken-sanskrit-movement": {
+  "file": "File:Aksharam, Samskrita Bharati.JPG",
+  "desc": "https://commons.wikimedia.org/wiki/File:Aksharam,_Samskrita_Bharati.JPG",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Sbblr0803",
+  "kb": 16
  }
 }
