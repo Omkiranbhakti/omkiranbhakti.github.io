@@ -87,7 +87,7 @@ function kick(){if(!raf)raf=requestAnimationFrame(frame)}
 
 /* ---------- sound ---------- */
 let AC=null;function ac(){if(!AC){try{AC=new (window.AudioContext||window.webkitAudioContext)()}catch(e){}if(AC)Object.keys(SND).forEach(dec)}if(AC&&AC.state==='suspended')AC.resume();return AC}
-/* recorded bells: ghanti (100) and ghanti + shankh (108) */
+/* bells: one soft ghanti at 100, the same ghanti rung three times at 108 */
 const SND={};['ghanti','mala-poorn'].forEach(n=>{SND[n]={};if(!window.fetch)return;fetch(BASE+n+'.mp3'+(VER?'?v='+VER:'')).then(r=>r.ok?r.arrayBuffer():null).then(b=>{SND[n].raw=b;dec(n)}).catch(()=>{})});
 function dec(n){const s=SND[n];if(!AC||!s||!s.raw||s.buf||s.busy)return;s.busy=1;try{AC.decodeAudioData(s.raw.slice(0),b=>{s.buf=b},()=>{})}catch(e){}}
 function playSnd(n,vol){const a=ac(),s=SND[n];if(!a||!s||!s.buf){dec(n);return false}const src=a.createBufferSource(),g=a.createGain();g.gain.value=vol||1;src.buffer=s.buf;src.connect(g).connect(a.destination);src.start();return true}
@@ -100,10 +100,6 @@ function click(){if(!opt.tick)return;const a=ac();if(!a)return;const t=a.current
  if(type==='sph'){[2350,3520,4700].forEach((f,i)=>{const o=a.createOscillator(),g=a.createGain();o.type='sine';o.frequency.value=f*(1+Math.random()*0.01);g.gain.setValueAtTime(0.0001,t);g.gain.exponentialRampToValueAtTime(0.18/(i+1),t+0.004);g.gain.exponentialRampToValueAtTime(0.0001,t+0.28-i*0.06);o.connect(g).connect(a.destination);o.start(t);o.stop(t+0.3)});return}
  const r=type==='rud',s=a.createBufferSource();s.buffer=noiseBuf(a);const f=a.createBiquadFilter();f.type='bandpass';f.frequency.value=r?1900:950;f.Q.value=r?4:2.5;const g=a.createGain();g.gain.value=r?0.9:0.55;s.connect(f).connect(g).connect(a.destination);s.start(t);
  const o=a.createOscillator(),g2=a.createGain();o.frequency.value=r?620:380;g2.gain.setValueAtTime(0.12,t);g2.gain.exponentialRampToValueAtTime(0.0001,t+0.05);o.connect(g2).connect(a.destination);o.start(t);o.stop(t+0.06)}
-function shankh(){const a=ac();if(!a)return;const t=a.currentTime,out=a.createGain();out.gain.setValueAtTime(0.0001,t);out.gain.exponentialRampToValueAtTime(0.35,t+0.45);out.gain.setValueAtTime(0.35,t+1.5);out.gain.exponentialRampToValueAtTime(0.0001,t+2.6);
- const lp=a.createBiquadFilter();lp.type='lowpass';lp.frequency.setValueAtTime(500,t);lp.frequency.linearRampToValueAtTime(1600,t+0.8);lp.Q.value=6;lp.connect(out).connect(a.destination);
- const lfo=a.createOscillator(),lg=a.createGain();lfo.frequency.value=5.2;lg.gain.value=2.5;lfo.connect(lg);
- [[233,'sawtooth',0.5],[466,'triangle',0.3],[699,'sine',0.12]].forEach(([f,ty,v])=>{const o=a.createOscillator(),g=a.createGain();o.type=ty;o.frequency.setValueAtTime(f*0.94,t);o.frequency.linearRampToValueAtTime(f,t+0.35);lg.connect(o.frequency);g.gain.value=v;o.connect(g).connect(lp);o.start(t);o.stop(t+2.7)});lfo.start(t);lfo.stop(t+2.7)}
 
 /* ---------- counting ---------- */
 const sel=$('mantra'), custom=$('custom'), toastEl=$('jm-toast'), hint=$('jm-hint2');
@@ -125,10 +121,10 @@ function tap(){const now=performance.now();if(pendingTurn)doTurn();
  shiftFrom=1;shiftT0=now;swingT0=now+SHIFT_MS*0.6;pops.push({n:count,t:now});click();
  if(hint)hint.classList.add('off');
  if(opt.voice&&!spoke)speak('');
- if(count===100&&opt.warn){vib([120,90,120]);playSnd('ghanti',0.75);say('100 जाप · 8 बाकी',1800)}
+ if(count===100&&opt.warn){vib([120,90,120]);playSnd('ghanti',0.6);say('100 जाप · 8 बाकी',1800)}
  else if(count>=108){malas++;lastBusy=now+1500;glowT0=now+SHIFT_MS;dzDone();
   vib([400,150,400,150,700]);
-  setTimeout(()=>{if(opt.sig&&!playSnd('mala-poorn',1))shankh();say('1 माला पूर्ण 🙏 ('+malas+')',2400)},SHIFT_MS);
+  setTimeout(()=>{if(opt.sig)playSnd('mala-poorn',0.9);say('1 माला पूर्ण 🙏 ('+malas+')',2400)},SHIFT_MS);
   if(opt.voice){const m=malas;setTimeout(()=>speak('माला पूर्ण। कुल '+m+' मालाएँ।'),opt.sig?3400:SHIFT_MS)}
   pendingTurn=true;turnTimer=setTimeout(()=>{doTurn();draw();save();kick()},reduce?400:1300);
  }else vib(12);
@@ -147,7 +143,7 @@ const vibOK=!!navigator.vibrate, iOS=/iP(hone|ad|od)/.test(navigator.userAgent)|
 if(!vibOK&&$('jm-vibrow'))$('jm-vibrow').hidden=true;
 if(iOS&&$('jm-ionote'))$('jm-ionote').hidden=false;
 document.querySelectorAll('.jm-sw input[data-o]').forEach(i=>{const k=i.dataset.o;i.checked=!!opt[k];i.addEventListener('change',()=>{opt[k]=i.checked;st.set('okb-jm-'+k,i.checked?'1':'0');if(!i.checked)return;ac();
- if(k==='tick')click();else if(k==='warn')playSnd('ghanti',0.75);else if(k==='sig'){if(!playSnd('mala-poorn',1))shankh()}else if(k==='vib')vib(200);else if(k==='voice')speak('माला पूर्ण। कुल '+malas+' मालाएँ।')})});
+ if(k==='tick')click();else if(k==='warn')playSnd('ghanti',0.6);else if(k==='sig')playSnd('mala-poorn',0.9);else if(k==='vib')vib(200);else if(k==='voice')speak('माला पूर्ण। कुल '+malas+' मालाएँ।')})});
 
 /* ---------- dhyan mode: black screen, tap anywhere, dim count with a ring ---------- */
 let dz=null, dzWake=null, dzHint=0;
