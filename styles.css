@@ -1426,3 +1426,7 @@ section.nx-tick{padding:0!important}
 .short-frame img{width:100%;height:100%;object-fit:cover;display:block}
 .short-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .short-box figcaption{text-align:center;font-size:.95rem;margin-top:.55rem}
+.short-frame .play{position:absolute;inset:0;width:100%;height:100%;border:0;background:transparent;cursor:pointer;display:grid;place-items:center}
+.short-frame .play::before{content:"";width:60px;height:60px;border-radius:50%;background:rgba(184,50,31,.92);box-shadow:0 0 0 6px rgba(255,248,238,.35)}
+.short-frame .play::after{content:"";position:absolute;border-style:solid;border-width:12px 0 12px 19px;border-color:transparent transparent transparent #fff;margin-left:5px}
+.short-frame .play:hover::before{background:var(--sindoor-deep)}
