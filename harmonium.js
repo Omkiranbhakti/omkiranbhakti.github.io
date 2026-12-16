@@ -285,6 +285,7 @@
     }).join("") + "</div>";
   }
   root.innerHTML =
+    (songs.length && !data.app ? '<div class="hm-now" hidden aria-hidden="true"><p class="hm-now-t"></p><div class="hm-now-win"><p class="hm-notes hm-now-n"></p></div></div>' : "") +
     '<div class="hm-inst">' +
     '<div class="hm-bellows" aria-hidden="true"><div class="hm-pleats"></div><span class="hm-pumphint">↕ धौंकनी चलाएँ</span></div>' +
     '<i class="screw tl"></i><i class="screw tr"></i><i class="screw bl"></i><i class="screw br"></i>' +
@@ -568,11 +569,13 @@
     song = null; lines = []; linesEl.innerHTML = ""; chipEls = [];
     songs.forEach(function (sg) { if (sg.id === id) song = sg; });
     playBtn.disabled = pracBtn.disabled = !song;
+    if (nowEl) nowEl.hidden = true;
     if (!song) { status.textContent = "ऊपर से कोई गाना चुनें, या पट्टियों पर खुला बजाएँ।"; return; }
     speed = 100; showSpeed();
     var taal = song.taal || 0;
     lines = song.lines.map(function (ln) {
-      var ns = parse(ln.n), u = 0; ns.forEach(function (n) { u += n.dur; });
+      var ns = parse(ln.n), u = 0, bs = ln.b ? ln.b.trim().split(/\s+/) : null, k = 0;
+      ns.forEach(function (n) { u += n.dur; if (bs && n.s !== null) n.b = bs[k++] || ""; });
       var pad = taal ? (taal - u % taal) % taal : (song.gap || 0);
       var L = ns[ns.length - 1], breath = taal ? Math.max(1, Math.round(taal / 4)) : pad;
       if (pad > breath && L && L.s !== null) { L.dur += pad - breath; pad = breath; } // hold the last word first…
@@ -589,17 +592,51 @@
       return '<li data-l="' + li + '"><p class="hm-lyric">' + ln.t + '</p><p class="hm-notes">' +
         ln.notes.map(function (n, ni) {
           if (n.s === null) return '<span class="chip rest" data-i="' + ni + '" title="विराम">' + new Array(n.dur + 1).join("॰") + "</span>";
-          return '<span class="chip" data-i="' + ni + '">' + label(n.s) + (n.dur > 1 ? '<i class="hold">' + new Array(n.dur).join("–") + "</i>" : "") + "</span>"; }).join("") +
+          var nt = label(n.s) + (n.dur > 1 ? '<i class="hold">' + new Array(n.dur).join("–") + "</i>" : "");
+          if (n.b === undefined) return '<span class="chip" data-i="' + ni + '">' + nt + "</span>";
+          return '<span class="chip by" data-i="' + ni + '"><b class="syl' + (n.b === "ऽ" ? " cont" : "") + '">' + n.b + '</b><span class="nt">' + nt + "</span></span>"; }).join("") +
         "</p></li>";
     }).join("");
     chipEls = lines.map(function (ln, li) { return linesEl.querySelectorAll('li[data-l="' + li + '"] .chip'); });
+    lastL = -1;
+    if (nowN) { // one long track of every line; the current note stays in the middle and the track slides under it
+      nowN.innerHTML = lines.map(function (ln, li) { return linesEl.querySelector('li[data-l="' + li + '"] .hm-notes').innerHTML; }).join('<span class="brk">|</span>');
+      var all = nowN.querySelectorAll(".chip"), k = 0;
+      nowFlat = all; nowChips = lines.map(function (ln) { var a = []; ln.notes.forEach(function () { a.push(all[k++]); }); return a; });
+      nowN.style.transform = "";
+    }
+  }
+  function slideNow() {
+    if (!nowN || nowEl.hidden) return;
+    var c = nowChips[cur.l] && nowChips[cur.l][cur.i]; if (!c) return;
+    var at = Array.prototype.indexOf.call(nowFlat, c);
+    Array.prototype.forEach.call(nowFlat, function (x, i) { var d = Math.abs(i - at); x.classList.toggle("on", d === 0); x.classList.toggle("near", d > 0 && d <= 2); x.classList.toggle("done", i < at); });
+    var w = nowN.parentNode.clientWidth;
+    nowN.style.transform = "translateX(" + Math.round(w / 2 - (c.offsetLeft + c.offsetWidth / 2)) + "px)";
+  }
+  // keep the current line in view inside the song box (never scrolls the page), and mirror it in the strip above the keys
+  var nowEl = root.querySelector(".hm-now"), nowT = nowEl && nowEl.querySelector(".hm-now-t"), nowN = nowEl && nowEl.querySelector(".hm-now-n"), nowChips = [], nowFlat = [], lastL = -1;
+  window.addEventListener("resize", function () { slideNow(); });
+  var calm = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function followLine(li) {
+    var b = linesEl;
+    if (li && b.scrollHeight > b.clientHeight + 2) {
+      var d = li.getBoundingClientRect().top - b.getBoundingClientRect().top;
+      if (d < 0 || d + li.offsetHeight > b.clientHeight) b.scrollTo({ top: b.scrollTop + d - Math.round(b.clientHeight * 0.2), behavior: calm ? "auto" : "smooth" });
+    }
+    if (nowEl) {
+      nowEl.hidden = !li;
+      if (li) nowT.textContent = lines[cur.l].t + "  (" + (cur.l + 1) + "/" + lines.length + ")";
+    }
   }
   window._hmRelabel = function () { if (song) { renderLines(); mark(); } };
   function mark() {
     Array.prototype.forEach.call(linesEl.querySelectorAll(".chip.on, li.on"), function (x) { x.classList.remove("on"); });
     Array.prototype.forEach.call(root.querySelectorAll(".key.next"), function (x) { x.classList.remove("next"); });
     var li = linesEl.querySelector('li[data-l="' + cur.l + '"]'); if (li) li.classList.add("on");
+    if (cur.l !== lastL || !li) { lastL = cur.l; followLine(li); }
     var c = chipEls[cur.l] && chipEls[cur.l][cur.i]; if (c) c.classList.add("on");
+    slideNow();
     var n = lines[cur.l] && lines[cur.l].notes[cur.i];
     if (n && n.s !== null && keyEls[n.s]) keyEls[n.s].classList.add("next");
   }
