@@ -1417,3 +1417,12 @@ section.nx-tick{padding:0!important}
 .jm-dz-x.hold::before{transform:scale(1);transition:transform 1s linear}
 .jm-dz-x span{position:relative}
 @media (prefers-reduced-motion:reduce){.jm-dz.done .jm-dz-ring{animation:none}.jm-dz-ring .fg{transition:none}}
+/* Kharmas katha + vertical Short (16 Dec 2026) */
+.kh-katha{display:grid;gap:1.25rem;align-items:start;max-width:62rem;margin:0 auto}
+.kh-katha-text p{max-width:var(--measure)}
+@media (min-width:760px){.kh-katha{grid-template-columns:minmax(0,1fr) 260px}}
+.short-box{margin:0 auto;width:100%;max-width:260px}
+.short-frame{position:relative;aspect-ratio:9/16;border-radius:var(--r-m);overflow:hidden;background:#1d1510;box-shadow:0 0 0 1px var(--chandan)}
+.short-frame img{width:100%;height:100%;object-fit:cover;display:block}
+.short-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.short-box figcaption{text-align:center;font-size:.95rem;margin-top:.55rem}
