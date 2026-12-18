@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+# Paath PDFs: searchers should land on the paath page, which has the download button
+Disallow: /pdf/
 
 Sitemap: https://omkiranbhakti.com/sitemap.xml

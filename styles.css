@@ -1430,3 +1430,8 @@ section.nx-tick{padding:0!important}
 .short-frame .play::before{content:"";width:60px;height:60px;border-radius:50%;background:rgba(184,50,31,.92);box-shadow:0 0 0 6px rgba(255,248,238,.35)}
 .short-frame .play::after{content:"";position:absolute;border-style:solid;border-width:12px 0 12px 19px;border-color:transparent transparent transparent #fff;margin-left:5px}
 .short-frame .play:hover::before{background:var(--sindoor-deep)}
+/* Paath PDF download (tools/paath_pdf.py) */
+.chip-pdf{text-decoration:none;display:inline-flex;align-items:center;font-weight:600;border-color:var(--genda)}
+.pdf-get{margin:1.4rem 0 .6rem;padding:.8rem 1rem;border:1px dashed var(--chandan);border-radius:12px;display:flex;flex-wrap:wrap;gap:.3rem 1rem;align-items:center}
+.pdf-get a{font-weight:600}
+.pdf-get span{font-size:.9rem;opacity:.8}
