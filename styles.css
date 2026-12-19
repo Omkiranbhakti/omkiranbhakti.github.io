@@ -1435,3 +1435,10 @@ section.nx-tick{padding:0!important}
 .pdf-get{margin:1.4rem 0 .6rem;padding:.8rem 1rem;border:1px dashed var(--chandan);border-radius:12px;display:flex;flex-wrap:wrap;gap:.3rem 1rem;align-items:center}
 .pdf-get a{font-weight:600}
 .pdf-get span{font-size:.9rem;opacity:.8}
+/* Aarti sangrah PDF (tools/aarti_sangrah.py) */
+.sangrah-box{margin:1.6rem 0 .4rem;padding:1rem 1.2rem;border:1px solid var(--genda);border-radius:var(--r-m,12px);background:rgba(200,144,46,.08)}
+.sangrah-box strong{font-size:1.15rem}
+.sangrah-box p{margin:.4rem 0 0}
+.sangrah-box .btn{margin:.6rem .4rem 0 0}
+.pdf-get.sangrah{margin-top:.4rem}
+.pdf-get .wa{font-weight:600}
