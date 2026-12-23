@@ -1442,3 +1442,7 @@ section.nx-tick{padding:0!important}
 .sangrah-box .btn{margin:.6rem .4rem 0 0}
 .pdf-get.sangrah{margin-top:.4rem}
 .pdf-get .wa{font-weight:600}
+
+/* passed festival date note (23 Dec 2026) */
+.past-note{background:#fff6e0;border-left:4px solid #e0a100;padding:.55rem .8rem;border-radius:6px;margin:.6rem 0 0;font-size:.95rem;color:#3a2a00}
+.past-note a{font-weight:600}
