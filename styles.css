@@ -1446,3 +1446,9 @@ section.nx-tick{padding:0!important}
 /* passed festival date note (23 Dec 2026) */
 .past-note{background:#fff6e0;border-left:4px solid #e0a100;padding:.55rem .8rem;border-radius:6px;margin:.6rem 0 0;font-size:.95rem;color:#3a2a00}
 .past-note a{font-weight:600}
+/* live status v2 (live_more.py) */
+.lp-now.open{border-left:6px solid #2e8b3d}.lp-now.shut{border-left:6px solid var(--sindoor)}.lp-now.na{border-left:6px solid #888}
+.lv-week{list-style:none;padding:0;margin:.5rem 0;display:grid;gap:.35rem}
+.lv-week li{display:flex;flex-wrap:wrap;gap:.4rem;align-items:baseline;padding:.45rem .7rem;border-radius:var(--r-s);background:var(--paper-2);border-left:5px solid #c9b25a}
+.lv-week li b{min-width:4.5rem}.lv-week li small{color:var(--ink-soft)}
+.lv-week .lv-c0{border-left-color:#6fb37a}.lv-week .lv-c1{border-left-color:#c9b25a}.lv-week .lv-c2{border-left-color:#e08a3c}.lv-week .lv-c3{border-left-color:var(--sindoor)}
