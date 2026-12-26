@@ -1452,3 +1452,27 @@ section.nx-tick{padding:0!important}
 .lv-week li{display:flex;flex-wrap:wrap;gap:.4rem;align-items:baseline;padding:.45rem .7rem;border-radius:var(--r-s);background:var(--paper-2);border-left:5px solid #c9b25a}
 .lv-week li b{min-width:4.5rem}.lv-week li small{color:var(--ink-soft)}
 .lv-week .lv-c0{border-left-color:#6fb37a}.lv-week .lv-c1{border-left-color:#c9b25a}.lv-week .lv-c2{border-left-color:#e08a3c}.lv-week .lv-c3{border-left-color:var(--sindoor)}
+/* राशिफल 2027 (26 Dec 2026) */
+.rf-sign{padding:2.2rem 0;border-top:1px solid var(--chandan);scroll-margin-top:5rem}
+.rf-h{font-family:var(--display);font-weight:400;color:var(--sindoor-deep);margin:0}
+.rf-h small{display:block;font-family:inherit;font-size:.95rem;color:var(--ink-soft);margin-top:.2rem}
+.rf-line{font-size:1.15rem;font-weight:500;margin:.5rem 0 1rem}
+.rf-grid{display:grid;gap:1.5rem;align-items:start}
+@media (min-width:760px){.rf-grid{grid-template-columns:minmax(0,1fr) 260px}.rf-grid.no-short{grid-template-columns:minmax(0,1fr)}}
+.rf-text{max-width:var(--measure)}
+.rf-text p{font-size:1.08rem;line-height:1.8}
+.rf-facts{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;font-size:.95rem!important;color:var(--ink-soft)}
+.rf-chitthi{margin:1rem 0;padding:.8rem 1rem;border-left:4px solid var(--sindoor);background:var(--paper-2);border-radius:0 var(--r-m) var(--r-m) 0;font-size:1.08rem}
+.rf-chitthi span{display:block;font-size:.88rem;color:var(--ink-soft);margin-bottom:.2rem}
+.rf-when{padding:.7rem 1rem;border:1px solid var(--chandan);border-radius:var(--r-m)}
+.rf-dd{display:grid;gap:1rem;margin:1rem 0}
+@media (min-width:600px){.rf-dd{grid-template-columns:1fr 1fr}}
+.rf-dd h3{font-size:1.05rem;margin:0 0 .3rem}.rf-dd ul{margin:0;padding-left:1.2rem}.rf-dd li{margin:.25rem 0}
+.rf-top{font-size:.92rem;margin:1rem 0 0}
+.rf-jump{display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:.45rem;margin-top:1rem}
+.rf-jump a{--c:#c0571c;display:flex;flex-direction:column;align-items:center;gap:.1rem;padding:.45rem .3rem;border:1px solid color-mix(in srgb,var(--c) 40%,transparent);border-radius:var(--r-m);background:color-mix(in srgb,var(--c) 10%,var(--paper));text-decoration:none;color:var(--ink);line-height:1.15}
+.rf-jump a.rf-jal{--c:#1f7a8c}.rf-jump a.rf-vayu{--c:#5b5fc7}.rf-jump a.rf-prithvi{--c:#5f7d2e}
+.rf-jump .rf-sym{font-family:"Noto Sans Symbols","Segoe UI Symbol","Apple Symbols",sans-serif;font-weight:400;font-size:1.25rem;line-height:1;color:var(--c);font-variant-emoji:text}
+.rf-jump a strong{font-family:var(--display);font-weight:400;font-size:1.02rem}
+.rf-jump a span{font-size:.72rem;color:var(--ink-soft)}
+.rf-jump a:hover,.rf-jump a:focus-visible{border-color:var(--c);background:color-mix(in srgb,var(--c) 18%,var(--paper))}
