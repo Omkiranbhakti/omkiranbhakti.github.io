@@ -1476,3 +1476,5 @@ section.nx-tick{padding:0!important}
 .rf-jump a strong{font-family:var(--display);font-weight:400;font-size:1.02rem}
 .rf-jump a span{font-size:.72rem;color:var(--ink-soft)}
 .rf-jump a:hover,.rf-jump a:focus-visible{border-color:var(--c);background:color-mix(in srgb,var(--c) 18%,var(--paper))}
+.rf-full{max-width:760px;margin:1.25rem auto 0}
+.rf-full figcaption{text-align:center;margin-top:.5rem;font-size:.92rem}
