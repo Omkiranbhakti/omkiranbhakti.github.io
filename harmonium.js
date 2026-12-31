@@ -60,7 +60,10 @@
   var touchy = !!data.app || (window.matchMedia && matchMedia("(pointer: coarse)").matches);
   var showKeys = typeof store.keys === "boolean" ? store.keys : !touchy; // A S D… letters only help on a computer keyboard
   var names = store.names || "sargam";
-  var pumpMode = !!store.pump, airLvl = 1; // "धौंकनी ख़ुद चलाएँ": sound needs air you pump in
+  // "धौंकनी ख़ुद चलाएँ" (sound needs air you pump in) is an opt-in under एडवांस्ड, for this visit only.
+  // Every visit starts like a normal harmonium app: a key press sounds at once. Old saved "pump" choices are dropped.
+  var pumpMode = false, airLvl = 1;
+  if ("pump" in store) { delete store.pump; save(); }
   var mech = typeof store.mech === "number" ? store.mech : 0.3; // key clatter + bellows air, 0..1
   var bassOn = store.bass !== false, highOn = !!store.high, coupOn = !!store.coup, echoOn = store.echo !== false;
   var SCALES = ["सफ़ेद 1 (C)", "काली 1 (C#)", "सफ़ेद 2 (D)", "काली 2 (D#)", "सफ़ेद 3 (E)", "सफ़ेद 4 (F)",
@@ -546,7 +549,7 @@
     ev.preventDefault(); if (!ev.repeat) pumpIn(0.22); else pumpIn(0.05);
   });
   function setPump(on) {
-    pumpMode = on; store.pump = on; save(); airLvl = on ? 0.6 : 1;
+    pumpMode = on; airLvl = on ? 0.6 : 1;
     root.classList.toggle("pumpmode", on); meter.hidden = !on; applyAir();
   }
   root.querySelector(".hm-pump").addEventListener("change", function () { setPump(this.checked); });
