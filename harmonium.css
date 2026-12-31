@@ -370,3 +370,40 @@
 }
 /* phone landscape: the WhatsApp button sits on the keys, so hide it on harmonium pages */
 @media (max-height:520px) and (orientation:landscape){.wa-float{display:none}}
+
+/* ---------- phone fixes (31 Dec 2026): play mode, WhatsApp button off the keys ---------- */
+/* the floating WhatsApp button sat on top of the तार keys; the harmonium pages don't show it */
+.wa-float{display:none!important}
+/* ⛶ play mode on the web page: only the instrument on the screen (like the app); the reed cover keeps its ad space */
+.hm-fullbtn{font-size:1.15rem;line-height:1}
+html.hm-fullpage,html.hm-fullpage body{overflow:hidden;overscroll-behavior:none}
+.hm.full{position:fixed;inset:0;z-index:2147483000;margin:0;display:flex;flex-direction:column;height:100%;height:100dvh;background:#2a1405}
+.hm.full .hm-song,.hm.full .hm-rotate,.hm.full .hm-hint,.hm.full .hm-load{display:none!important}
+.hm.full .hm-now{flex:none;margin:0;border-radius:0}
+.hm.full .hm-inst{flex:1;min-height:0;display:flex;flex-direction:column;border-radius:0;margin:0}
+.hm.full .hm-keybed{flex:1;min-height:0}
+.hm.full .hm-kbd-wrap,.hm.full .hm-kbd{height:100%}
+.hm.full .hm-drawer{max-height:100dvh;overflow-y:auto}
+@media (orientation:landscape) and (max-height:520px){
+ .hm.full .hm-bellows{height:4px;margin:0 8px -1px;border-radius:4px 4px 0 0}
+ .hm.full .screw{width:10px;height:10px}.hm.full .screw::after{top:4px}
+ .hm.full .hm-top{height:max(58px,15dvh);box-sizing:border-box;padding:5px 24px;border-bottom-width:2px;display:flex}
+ .hm.full .hm-cover{flex:1;height:auto}
+ .hm.full .hm-ad{transform:translate(-50%,-50%) scale(.86)}
+ .hm.full .hm-rail{height:max(48px,13dvh);box-sizing:border-box;padding:0 24px;gap:10px}
+ .hm.full .rbtn{width:calc(max(48px,13dvh) - 10px);height:calc(max(48px,13dvh) - 10px);font-size:1.2rem}
+ .hm.full .hm-dronebtn{width:auto;padding:0 16px;font-size:1rem}
+ .hm.full .hm-nav{padding-bottom:12px}
+ .hm.full .hm-navnums{font-size:.66rem;height:11px}
+ .hm.full .hm-felt{height:4px}
+ .hm.full .hm-cheek{width:26px}.hm.full .hm-cheek .brand-v{display:block;font-size:1.05rem}
+ .hm.full .hm-kbd .wht{padding-bottom:20px;font-size:1.15rem}
+ .hm.full .hm-kbd .blk{padding-bottom:14px}
+ .hm.full .hm-now{padding:2px 0 3px}
+}
+/* help box shown once when the phone's 3-finger gesture takes the touches away from the keys */
+.hm-gtip{position:fixed;left:50%;top:10px;transform:translateX(-50%);width:min(580px,94vw);max-height:84vh;max-height:84dvh;overflow-y:auto;z-index:2147483001;
+ background:var(--ivory);color:#2e1604;border:2px solid var(--brass-d);border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,.45);padding:12px 14px;font-size:.92rem;line-height:1.5}
+.hm-gtip p{margin:0 0 6px}.hm-gtip ul{margin:0 0 8px;padding-left:1.1em}.hm-gtip li{margin:0 0 4px}
+.hm-gtip-b{display:flex;gap:8px;flex-wrap:wrap;margin:0}
+.hm-dbg{position:fixed;left:4px;bottom:4px;z-index:2147483002;margin:0;padding:4px 6px;max-width:96vw;background:rgba(0,0,0,.78);color:#9f9;font:11px/1.35 monospace;white-space:pre;pointer-events:none;border-radius:6px}

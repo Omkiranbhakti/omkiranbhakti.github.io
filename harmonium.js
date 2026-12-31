@@ -58,6 +58,8 @@
   var LOUD = 2.2; // overall loudness; a limiter after the master keeps it from distorting
   var speed = 100; // % of the song's real tempo
   var touchy = !!data.app || (window.matchMedia && matchMedia("(pointer: coarse)").matches);
+  // phone: lighter room echo and a quicker release, so fast sargam stays clear (a real reed stops almost at once)
+  var WET = touchy ? 0.12 : 0.28, REL = touchy ? 0.028 : 0.05;
   var showKeys = typeof store.keys === "boolean" ? store.keys : !touchy; // A S D… letters only help on a computer keyboard
   var names = store.names || "sargam";
   // "धौंकनी ख़ुद चलाएँ" (sound needs air you pump in) is an opt-in under एडवांस्ड, for this visit only.
@@ -73,7 +75,7 @@
   // Free-reed model: a narrow-pulse reed spectrum (strong, buzzy upper partials), two middle reeds a few
   // cents apart (the slow "beating" of a real harmonium), a bass reed an octave down, a little air from the
   // reed slot, and a shared body EQ (nasal formants) with a slow bellows swell. No vibrato, no tremolo.
-  var ac = null, master = null, bus = null, dry = null, room = null, roomIn = null, roomWet = null, voices = {}, drone = null, waves = {}, noiseBuf = null;
+  var ac = null, master = null, poly = null, bus = null, dry = null, room = null, roomIn = null, roomWet = null, voices = {}, drone = null, waves = {}, noiseBuf = null;
   function reedWave(duty, tilt) {
     var N = 48, re = new Float32Array(N), im = new Float32Array(N);
     for (var n = 1; n < N; n++) im[n] = (Math.abs(Math.sin(Math.PI * n * duty)) + 0.12) / Math.pow(n, tilt);
@@ -93,20 +95,29 @@
       var bellows = ac.createGain(); bellows.gain.value = 1;
       var lfo = ac.createOscillator(), lfoG = ac.createGain();
       lfo.frequency.value = 0.45; lfoG.gain.value = 0.03; lfo.connect(lfoG); lfoG.connect(bellows.gain); lfo.start();
+      // polyphony gain ("air shared by the reeds"): every reed is already close to full scale, so 3-5 keys pressed
+      // together used to hit the limiter 8-13 dB over its threshold at once (+1 to +4 dBFS before it). Now the
+      // level of the reeds follows 1/n^0.4: a chord is a little louder than one key, never a sudden slam.
+      poly = ac.createGain(); poly.gain.value = 1; poly.connect(master);
       var comp = ac.createDynamicsCompressor(); comp.threshold.value = -9; comp.knee.value = 6; comp.ratio.value = 8; comp.attack.value = 0.003; comp.release.value = 0.2;
-      bus.connect(hp); hp.connect(f1); f1.connect(f2); f2.connect(lp); lp.connect(bellows); bellows.connect(master);
-      dry = ac.createGain(); dry.connect(master);
+      bus.connect(hp); hp.connect(f1); f1.connect(f2); f2.connect(lp); lp.connect(bellows); bellows.connect(poly);
+      dry = ac.createGain(); dry.connect(poly);
       // a small Indian room: generated impulse response (no files), mixed under the dry reed
       room = ac.createConvolver(); roomIn = ac.createGain(); roomWet = ac.createGain();
       var len = Math.round(ac.sampleRate * 1.5), ir = ac.createBuffer(2, len, ac.sampleRate);
       for (var c = 0; c < 2; c++) { var dd = ir.getChannelData(c); for (var j = 0; j < len; j++) dd[j] = (Math.random() * 2 - 1) * Math.pow(1 - j / len, 3.2) * (j < 400 ? j / 400 : 1); }
-      room.buffer = ir; roomWet.gain.value = echoOn ? 0.28 : 0;
-      roomIn.connect(room); room.connect(roomWet); roomWet.connect(master);
-      master.connect(comp); comp.connect(ac.destination);
+      room.buffer = ir; roomWet.gain.value = echoOn ? WET : 0;
+      roomIn.connect(room); room.connect(roomWet); roomWet.connect(poly);
+      // last safety: a soft clipper, straight below 0.7, rounding off smoothly to 1 (never a hard digital clip)
+      var clip = ac.createWaveShaper(), cv = new Float32Array(2049);
+      for (var q = 0; q < cv.length; q++) { var xv = q / 1024 - 1, ax = Math.abs(xv); cv[q] = ax < 0.7 ? xv : (xv < 0 ? -1 : 1) * (0.7 + 0.3 * Math.tanh((ax - 0.7) / 0.3)); }
+      clip.curve = cv; clip.oversample = "2x";
+      master.connect(comp); comp.connect(clip); clip.connect(ac.destination);
       waves.mid = reedWave(0.23, 0.72); waves.bass = reedWave(0.38, 0.95);
       noiseBuf = ac.createBuffer(1, ac.sampleRate, ac.sampleRate);
       var d = noiseBuf.getChannelData(0); for (var i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
     }
+    if (!ac._dbg) { ac._dbg = 1; ac.onstatechange = function () { dbg("audio " + ac.state); }; }
     if (ac.state === "suspended") ac.resume();
     loadSamples();
     return ac;
@@ -129,18 +140,29 @@
     }
     b._a = a / sr; b._b = e / sr; return b;
   }
-  function loadSamples() {
-    if (loading || !ac || !window.fetch) return; loading = true;
-    var sa = 48 + saPc, order = SMP.slice().sort(function (x, y) { return Math.abs(x - sa - 3) - Math.abs(y - sa - 3); });
-    var st = root.querySelector(".hm-load"); if (st) st.hidden = false;
-    order.forEach(function (m) {
-      fetch(SBASE + "h" + m + ".mp3").then(function (r) { if (!r.ok) throw 0; return r.arrayBuffer(); })
-        .then(function (ab) { return new Promise(function (ok, no) { ac.decodeAudioData(ab, ok, no); }); })
-        .then(function (b) { bufs[m] = prepLoop(b); })
-        .catch(function () {})
-        .then(function () { loadedN++; if (st && loadedN >= SMP.length) st.hidden = true; });
-    });
+  // the bytes are fetched as soon as the page opens (no tap needed), nearest to सा first and only 4 at a time,
+  // so the middle saptak is ready before the first touch; they are decoded once the audio context exists.
+  var raw = {};
+  function loadDone() { loadedN++; var st = root.querySelector(".hm-load"); if (st && loadedN >= SMP.length) st.hidden = true; }
+  function decodeOne(m) {
+    if (!ac || !raw[m]) return;
+    var ab = raw[m]; raw[m] = null;
+    try { ac.decodeAudioData(ab, function (b) { bufs[m] = prepLoop(b); loadDone(); }, loadDone); } catch (e) { loadDone(); }
   }
+  function fetchSamples() {
+    if (loading || !window.fetch) return; loading = true;
+    var sa = 48 + saPc, order = SMP.slice().sort(function (x, y) { return Math.abs(x - sa - 3) - Math.abs(y - sa - 3); }), i = 0;
+    var st = root.querySelector(".hm-load"); if (st) st.hidden = false;
+    function next() {
+      if (i >= order.length) return;
+      var m = order[i++];
+      fetch(SBASE + "h" + m + ".mp3").then(function (r) { if (!r.ok) throw 0; return r.arrayBuffer(); })
+        .then(function (ab) { raw[m] = ab; decodeOne(m); }, loadDone)
+        .then(next);
+    }
+    for (var k = 0; k < 4; k++) next();
+  }
+  function loadSamples() { fetchSamples(); if (ac) Object.keys(raw).forEach(function (m) { decodeOne(+m); }); }
   function nearest(m) {
     var best = null;
     SMP.forEach(function (k) { if (bufs[k] && (best === null || Math.abs(k - m) < Math.abs(best - m))) best = k; });
@@ -166,8 +188,8 @@
     return { out: out, stop: function () {
       var n = ac.currentTime;
       out.gain.cancelScheduledValues(n); out.gain.setValueAtTime(out.gain.value, n);
-      out.gain.setTargetAtTime(0, n, 0.05);
-      srcs.forEach(function (x) { if (x) try { x.stop(n + 0.4); } catch (e) {} });
+      out.gain.setTargetAtTime(0, n, REL);
+      srcs.forEach(function (x) { if (x) try { x.stop(n + REL * 8); } catch (e) {} });
     } };
   }
   function synthReed(f, level) {
@@ -255,12 +277,19 @@
     }
     setTimeout(function () { el.remove(); flying--; }, 2000);
   }
+  function polyTo(fast) {
+    if (!poly) return;
+    var n = Object.keys(voices).length + (drone ? 1 : 0), t = ac.currentTime;
+    poly.gain.cancelScheduledValues(t); poly.gain.setValueAtTime(poly.gain.value, t);
+    poly.gain.setTargetAtTime(Math.pow(Math.max(1, n), -0.4), t, fast ? 0.012 : 0.08); // down as fast as a reed speaks, up slowly
+  }
   function breathe() {
     var on = Object.keys(voices).length > 0 || !!drone;
+    polyTo(Object.keys(voices).length + (drone ? 1 : 0) > (breathe.n || 0)); breathe.n = Object.keys(voices).length + (drone ? 1 : 0);
     root.classList.toggle("playing", on); air(on);
     root.style.setProperty("--pump", (1.6 - Math.min(3, Object.keys(voices).length) * 0.3) + "s");
   }
-  function allOff() { Object.keys(voices).forEach(function (s) { noteOff(+s); }); }
+  function allOff() { if (Object.keys(voices).length) dbg("सब बंद"); Object.keys(voices).forEach(function (s) { noteOff(+s); }); }
   function setDrone(on) {
     if (drone) { drone.forEach(function (v) { v.stop(); }); drone = null; }
     if (on && audio()) drone = [reed(freq(-12), 0.06, true), reed(freq(-5), 0.045, true)];
@@ -297,6 +326,7 @@
     '<button type="button" class="rbtn hm-menu" aria-label="हारमोनियम सेटिंग्स खोलें" aria-expanded="false"><span class="bars"></span></button>' +
     '<button type="button" class="rbtn hm-dronebtn" aria-pressed="false" title="सा-प ड्रोन">सा·प</button>' +
     '<span class="hm-airmeter" hidden title="धौंकनी में हवा"><i></i></span>' +
+    (data.app ? "" : '<button type="button" class="rbtn hm-fullbtn" aria-label="फ़ुल स्क्रीन बजाएँ" title="फ़ुल स्क्रीन — सिर्फ़ हारमोनियम">⛶</button>') +
     (data.app ? '<button type="button" class="rbtn hm-songsbtn" aria-expanded="false">♪ गाने</button>' : "") +
     '<div class="hm-nav"><input type="range" class="hm-navr" min="0" max="1000" value="0" aria-label="पट्टियाँ खिसकाएँ (सप्तक)"><div class="hm-navnums" aria-hidden="true"></div></div>' +
     '<button type="button" class="rbtn hm-zout" aria-label="पट्टियाँ छोटी करें">−</button>' +
@@ -322,10 +352,17 @@
     '<label class="dr-inline" title="ऊपर की धौंकनी को उँगली/माउस से ऊपर-नीचे खींचें, या कंप्यूटर पर Space दबाते रहें। हवा ख़त्म तो आवाज़ भी बंद।"><input type="checkbox" class="hm-pump"' + (pumpMode ? " checked" : "") + '> धौंकनी ख़ुद चलाएँ</label>' +
     '<div class="dr-inline"><button type="button" class="hm-midi hm-mini">MIDI कीबोर्ड जोड़ें</button><small class="hm-midist">Chrome / Edge में</small></div>' +
     '</div></div></div>' +
+    '<p class="dr-note"><button type="button" class="hm-mini hm-gtip-open">3 उँगली से आवाज़ कटे तो?</button></p>' +
     '<p class="dr-note">आवाज़: असली हारमोनियम की रिकॉर्डिंग (CC0)। कपलर: हर पट्टी के साथ एक सप्तक नीचे वाली पट्टी भी बजती है।</p>' +
     "</div>" +
     "</div>" +
-    '<p class="hm-rotate">📱 फ़ोन को आड़ा (लैंडस्केप) करें — पट्टियाँ बड़ी दिखेंगी।</p>' +
+    '<div class="hm-gtip" role="alert" hidden><p><b>आपके फ़ोन ने 3 उँगलियों वाला छूना अपने इशारे के लिए ले लिया।</b> सुर बजते रहेंगे और अगली बार पट्टी छूते ही रुकेंगे। पर ग़लती से स्क्रीनशॉट न बने और उँगली उठाते ही सुर रुके, इसके लिए फ़ोन का "3 उँगली स्क्रीनशॉट" इशारा एक बार बंद कर दें (नाम थोड़ा अलग हो सकता है):</p><ul>' +
+    '<li><b>Redmi / Xiaomi / POCO:</b> सेटिंग्स → अतिरिक्त सेटिंग्स (या Accessibility) → जेस्चर शॉर्टकट → स्क्रीनशॉट लें → "3 उँगलियाँ नीचे स्लाइड करें" बंद; "आंशिक स्क्रीनशॉट" में 3 उँगली दबाकर रखना भी बंद।</li>' +
+    '<li><b>Realme / Oppo / OnePlus:</b> सेटिंग्स → सुविधा टूल या Accessibility &amp; convenience → जेस्चर और मोशन (या स्क्रीनशॉट) → "3 उँगली से स्क्रीनशॉट" और "3 उँगली दबाकर रखें" बंद।</li>' +
+    '<li><b>Vivo / iQOO:</b> सेटिंग्स → शॉर्टकट और सुलभता → स्क्रीनशॉट → "3 उँगली स्वाइप" बंद।</li>' +
+    '<li>Samsung में यह इशारा नहीं होता; स्क्रीनशॉट पावर + आवाज़-कम बटन से बनता रहेगा।</li></ul>' +
+    '<p class="hm-gtip-b"><button type="button" class="hm-mini hm-gtip-ok">ठीक है</button> <button type="button" class="hm-mini hm-gtip-off">फिर न दिखाएँ</button></p></div>' +
+    '<p class="hm-rotate">📱 फ़ोन को आड़ा (लैंडस्केप) करें या ⛶ दबाएँ — स्क्रीन पर सिर्फ़ हारमोनियम रहेगा, पट्टियाँ बड़ी दिखेंगी।</p>' +
     '<p class="hm-load" hidden>असली हारमोनियम की आवाज़ लोड हो रही है…</p><p class="hm-hint">पट्टी पर उँगली या माउस रखें। कंप्यूटर पर <b>A S D F G H J K</b> = सा रे ग म प ध नि सां, ऊपर की लाइन (W E T Y U) = काली पट्टियाँ।</p>' +
     (songs.length ?
       '<div class="hm-song">' +
@@ -375,7 +412,7 @@
     var w = 100 / whites, wi = 0;
     for (s = lo; s <= hi; s++) {
       var b = isBlack(s), kb = KEYOF[s] ? '<i class="kk">' + KEYOF[s].toUpperCase() + "</i>" : "";
-      var style = b ? "left:" + (wi * w - w * 0.3) + "%;width:" + (w * 0.6) + "%" : "width:" + w + "%";
+      var style = b ? "left:" + (wi * w - w * 0.32) + "%;width:" + (w * 0.64) + "%" : "width:" + w + "%";
       html += '<button type="button" tabindex="-1" class="key ' + (b ? "blk" : "wht") + (s === 0 ? " sa" : "") + '" data-s="' + s +
         '" style="' + style + '" aria-label="' + plain(s) + '">' + label(s) + kb + "</button>";
       if (!b) wi++;
@@ -391,11 +428,17 @@
     centerSa();
   }
   var wrap = root.querySelector(".hm-kbd-wrap"), navr = root.querySelector(".hm-navr");
-  // default view: one full octave (सा…नि) with three keys below (मंद्र प ध नि) and two above (तार सा रे)
+  // default view by screen width: wide screen / phone on its side = two saptak (मंद्र म … तार प),
+  // medium = one saptak with a few keys either side, upright phone = just सा … सां, so each key is finger-sized
   var VIEW_LO = -5, VIEW_HI = 14;
+  function pickView() {
+    var w = wrap.clientWidth;
+    if (w >= 700) { VIEW_LO = -7; VIEW_HI = 19; } else if (w >= 470) { VIEW_LO = -5; VIEW_HI = 14; } else { VIEW_LO = 0; VIEW_HI = 12; }
+  }
   function viewWhites() { var n = 0; for (var s = VIEW_LO; s <= VIEW_HI; s++) if (!isBlack(s)) n++; return n; }
   function fitView() {
     if (userZoom || !wrap.clientWidth) return false;
+    pickView();
     var want = Math.max(34, Math.floor(wrap.clientWidth / viewWhites()));
     if (want !== kw) { kw = want; return true; }
     return false;
@@ -403,6 +446,12 @@
   function centerSa() {
     var k = keyEls[userZoom ? 0 : VIEW_LO] || keyEls[VIEW_LO + 1] || keyEls[0]; if (!k) return;
     wrap.scrollLeft = Math.max(0, userZoom ? k.offsetLeft - kw * 2.5 : k.offsetLeft); syncNav();
+  }
+  // the glowing next key slides into view when it is off screen (only while no finger is on the keys)
+  function showKey(k) {
+    if (Object.keys(fingers).length) return;
+    var l = k.offsetLeft, r = l + k.offsetWidth, a = wrap.scrollLeft, z = a + wrap.clientWidth;
+    if (l < a || r > z) wrap.scrollLeft = Math.max(0, l - (wrap.clientWidth - k.offsetWidth) / 2);
   }
   function syncNav() {
     var max = wrap.scrollWidth - wrap.clientWidth;
@@ -423,6 +472,54 @@
   menuBtn.addEventListener("click", function () { openDrawer(drawer.hidden); });
   root.querySelector(".hm-close").addEventListener("click", function () { openDrawer(false); menuBtn.focus(); });
   drawer.addEventListener("keydown", function (ev) { if (ev.key === "Escape") { openDrawer(false); menuBtn.focus(); } });
+
+  var gtip = root.querySelector(".hm-gtip");
+  function gestureTip(asked) {
+    if (!asked && (store.gtipOff || gestureTip.shown)) return;
+    gestureTip.shown = true; openDrawer(false); gtip.hidden = false;
+  }
+  root.querySelector(".hm-gtip-ok").addEventListener("click", function () { gtip.hidden = true; });
+  root.querySelector(".hm-gtip-off").addEventListener("click", function () { gtip.hidden = true; store.gtipOff = true; save(); });
+  root.querySelector(".hm-gtip-open").addEventListener("click", function () { gestureTip(true); });
+
+  // ---------- play mode on the web page: only the harmonium on the screen, like the app ----------
+  // ⛶ turns it on (and asks the browser for real full screen, turned sideways where the phone allows);
+  // a phone turned on its side gets it by itself, until the player closes it with ✕ for that turn.
+  var fullBtn = root.querySelector(".hm-fullbtn"), fullOff = false, fullApi = false;
+  function fsEl() { return document.fullscreenElement || document.webkitFullscreenElement || null; }
+  function setFull(on, tap) {
+    if (!fullBtn || on === root.classList.contains("full")) return;
+    root.classList.toggle("full", on); document.documentElement.classList.toggle("hm-fullpage", on);
+    fullBtn.textContent = on ? "✕" : "⛶";
+    fullBtn.setAttribute("aria-label", on ? "फ़ुल स्क्रीन बंद करें" : "फ़ुल स्क्रीन बजाएँ");
+    if (on && tap) {
+      var rq = root.requestFullscreen || root.webkitRequestFullscreen;
+      try {
+        var pr = rq ? rq.call(root) : null;
+        if (pr && pr.then) pr.then(function () {
+          fullApi = true;
+          if (screen.orientation && screen.orientation.lock) screen.orientation.lock("landscape").catch(function () {});
+        }).catch(function () {});
+      } catch (e) {}
+    }
+    if (!on && fsEl()) { fullApi = false; try { (document.exitFullscreen || document.webkitExitFullscreen).call(document); } catch (e) {} }
+    allOff(); setTimeout(refit, 60); setTimeout(refit, 450);
+  }
+  if (fullBtn) {
+    fullBtn.addEventListener("click", function () {
+      if (root.classList.contains("full")) { fullOff = true; setFull(false); } else { fullOff = false; setFull(true, true); }
+    });
+    ["fullscreenchange", "webkitfullscreenchange"].forEach(function (t) {
+      document.addEventListener(t, function () { if (!fsEl() && fullApi) { fullApi = false; if (!landQ || !landQ.matches) setFull(false); } });
+    });
+    document.addEventListener("keydown", function (ev) { if (ev.key === "Escape" && root.classList.contains("full") && drawer.hidden) { fullOff = true; setFull(false); } });
+    var landQ = touchy && window.matchMedia ? matchMedia("(orientation: landscape) and (max-height: 520px)") : null;
+    var autoFull = function () {
+      if (landQ.matches) { if (!fullOff) setFull(true); }
+      else { fullOff = false; if (!fullApi) setFull(false); }
+    };
+    if (landQ) { if (landQ.addEventListener) landQ.addEventListener("change", autoFull); else if (landQ.addListener) landQ.addListener(autoFull); autoFull(); }
+  }
   fitView(); drawKeys(); setTimeout(refit, 80); setTimeout(refit, 700);
 
   // pointer input: every finger is tracked on its own (chords), a finger sliding across keys changes the note,
@@ -434,8 +531,9 @@
   kbd.addEventListener("pointerdown", function (ev) {
     var s = sOf(ev.target); if (s === null) return;
     ev.preventDefault();
+    if (!Object.keys(fingers).length) dropOrphans(); // a fresh touch after the phone took the last one: let those go
     try { kbd.setPointerCapture(ev.pointerId); } catch (e) {}
-    fingers[ev.pointerId] = s; press(s);
+    fingers[ev.pointerId] = s; press(s); dbg("↓ " + ev.pointerId + " " + plain(s));
   });
   kbd.addEventListener("pointermove", function (ev) {
     var cur = fingers[ev.pointerId]; if (cur === undefined) return;
@@ -443,8 +541,47 @@
     if (s === null || s === cur) return;
     lift(cur); fingers[ev.pointerId] = s; press(s);
   });
-  function up(ev) { var cur = fingers[ev.pointerId]; if (cur === undefined) return; delete fingers[ev.pointerId]; lift(cur); }
-  kbd.addEventListener("pointerup", up); kbd.addEventListener("pointercancel", up); kbd.addEventListener("lostpointercapture", up);
+  function up(ev) {
+    var cur = fingers[ev.pointerId]; if (cur === undefined) return; delete fingers[ev.pointerId]; lift(cur);
+    if (!Object.keys(fingers).length) dropOrphans(); // last real finger lifted
+    dbg("↑ " + ev.pointerId + " " + plain(cur));
+  }
+  // pointercancel is NOT a finger lifting. Android sends it for every finger when it decides a touch is a system
+  // gesture (3-finger screenshot / touch-and-hold, palm rejection) or when the view changes under the fingers —
+  // usually exactly when 3 or more fingers land together. Stopping the notes there cut the chord while the fingers
+  // were still on the keys (other harmonium apps simply ignore it). Now those notes keep sounding until the player
+  // touches the keys again, lifts the last other finger, the page is hidden, or 12 s pass.
+  var orphans = {}, orphanT = null;
+  function dropOrphans() {
+    clearTimeout(orphanT);
+    Object.keys(orphans).forEach(function (id) { var s = orphans[id]; delete orphans[id]; lift(s); });
+  }
+  function cancelTouch(ev) {
+    var cur = fingers[ev.pointerId]; if (cur === undefined) return;
+    delete fingers[ev.pointerId]; orphans[ev.pointerId] = cur;
+    clearTimeout(orphanT); orphanT = setTimeout(dropOrphans, 12000);
+    dbg("✕ cancel " + ev.pointerId + " " + plain(cur) + " (सुर चालू)");
+  }
+  // Many Android phones (Redmi/Xiaomi/POCO, Realme, Oppo, OnePlus, Vivo) keep a "3-finger screenshot" or
+  // "3-finger touch and hold" gesture on. When 3 fingers land together the phone takes the touches away from the
+  // page: the browser sends pointercancel for every finger and the chord stops. A web page can't switch that off,
+  // so when it happens we show, once, where to switch it off on the phone.
+  // on-screen event log, only where the page sets window.HM_DEBUG (the preview), to see on a real phone what stops a note
+  var dbgEl = null;
+  function dbg(t) {
+    if (!window.HM_DEBUG) return;
+    if (!dbgEl) { dbgEl = document.createElement("pre"); dbgEl.className = "hm-dbg"; document.body.appendChild(dbgEl); }
+    var line = (performance.now() / 1000).toFixed(2) + " " + t + " | बज रहे: " + Object.keys(voices).length + (ac ? " | " + ac.state : "");
+    dbgEl.textContent = (line + "\n" + dbgEl.textContent).split("\n").slice(0, 14).join("\n");
+  }
+  var cancels = [];
+  kbd.addEventListener("pointercancel", function (ev) {
+    if (fingers[ev.pointerId] === undefined) return;
+    var now = Date.now(), n = Object.keys(fingers).length;
+    cancels = cancels.filter(function (x) { return now - x < 250; }); cancels.push(now);
+    if (n >= 3 || cancels.length >= 2) gestureTip(false);
+  });
+  kbd.addEventListener("pointerup", up); kbd.addEventListener("pointercancel", cancelTouch); kbd.addEventListener("lostpointercapture", function (ev) { if (fingers[ev.pointerId] !== undefined) dbg("lost capture " + ev.pointerId); up(ev); });
   ["touchstart", "touchmove", "gesturestart"].forEach(function (t) { kbd.addEventListener(t, function (e) { e.preventDefault(); }, { passive: false }); });
   kbd.addEventListener("contextmenu", function (ev) { ev.preventDefault(); });
 
@@ -457,7 +594,10 @@
     ev.preventDefault(); noteOn(s);
   });
   document.addEventListener("keyup", function (ev) { var s = KEYMAP[ev.key.toLowerCase()]; if (s !== undefined) noteOff(s); });
-  window.addEventListener("blur", allOff);
+  // blur no longer stops notes held by fingers (an Android overlay can take focus while the fingers stay on the
+  // keys); it still stops computer-keyboard notes, whose keyup would never come. A hidden page stops everything.
+  window.addEventListener("blur", function () { dbg("blur"); if (!Object.keys(fingers).length && !Object.keys(orphans).length) allOff(); });
+  document.addEventListener("visibilitychange", function () { dbg("page " + document.visibilityState); if (document.hidden) { fingers = {}; held = {}; orphans = {}; clearTimeout(orphanT); allOff(); } });
 
   // controls
   root.querySelector(".hm-sa").addEventListener("change", function () {
@@ -508,7 +648,7 @@
   root.querySelector(".hm-coup").addEventListener("change", function () { coupOn = this.checked; store.coup = coupOn; save(); });
   root.querySelector(".hm-high").addEventListener("change", function () { highOn = this.checked; store.high = highOn; save(); });
   root.querySelector(".hm-echo").addEventListener("change", function () {
-    echoOn = this.checked; store.echo = echoOn; save(); if (roomWet) roomWet.gain.value = echoOn ? 0.28 : 0;
+    echoOn = this.checked; store.echo = echoOn; save(); if (roomWet) roomWet.gain.value = echoOn ? WET : 0;
   });
   root.querySelector(".hm-showkeys").addEventListener("change", function () {
     showKeys = this.checked; store.keys = showKeys; save(); root.classList.toggle("nokeys", !showKeys);
@@ -555,7 +695,8 @@
   root.querySelector(".hm-pump").addEventListener("change", function () { setPump(this.checked); });
   setPump(pumpMode);
 
-  // start fetching the recorded sound early (the context stays silent until the first tap)
+  // start fetching the recorded sound at once (the context stays silent until the first tap)
+  fetchSamples();
   setTimeout(function () { try { audio(); } catch (e) {} }, 600);
 
   // ---------- song player ----------
@@ -641,7 +782,7 @@
     var c = chipEls[cur.l] && chipEls[cur.l][cur.i]; if (c) c.classList.add("on");
     slideNow();
     var n = lines[cur.l] && lines[cur.l].notes[cur.i];
-    if (n && n.s !== null && keyEls[n.s]) keyEls[n.s].classList.add("next");
+    if (n && n.s !== null && keyEls[n.s]) { keyEls[n.s].classList.add("next"); showKey(keyEls[n.s]); }
   }
   function advance() {
     cur.i++;
