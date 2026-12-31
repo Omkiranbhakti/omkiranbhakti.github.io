@@ -289,7 +289,22 @@
     root.classList.toggle("playing", on); air(on);
     root.style.setProperty("--pump", (1.6 - Math.min(3, Object.keys(voices).length) * 0.3) + "s");
   }
-  function allOff() { if (Object.keys(voices).length) dbg("सब बंद"); Object.keys(voices).forEach(function (s) { noteOff(+s); }); }
+  // Every note that sounds is wanted by someone: a finger ("f"+id), a computer key ("k"+code), a MIDI key ("m"+note),
+  // the song player ("p") or a touch the phone cancelled ("o"+id). sync() makes the reeds match that list exactly,
+  // so a note can never stay stuck on, and one owner letting go never cuts a note another owner still holds.
+  var want = {};
+  function sync() {
+    var need = {}; Object.keys(want).forEach(function (id) { need[want[id]] = true; });
+    Object.keys(voices).forEach(function (s) { if (!need[s]) noteOff(+s); });
+    Object.keys(need).forEach(function (s) { if (!voices[s]) noteOn(+s); });
+  }
+  function setWant(id, s) { if (s === null || s === undefined) delete want[id]; else want[id] = s; sync(); }
+  function dropWant(prefix) { Object.keys(want).forEach(function (id) { if (id.indexOf(prefix) === 0) delete want[id]; }); }
+  function allOff() {
+    if (Object.keys(voices).length) dbg("सब बंद");
+    want = {}; if (typeof fingers === "object") { fingers = {}; orphans = {}; clearTimeout(orphanT); }
+    sync(); Object.keys(voices).forEach(function (s) { noteOff(+s); });
+  }
   function setDrone(on) {
     if (drone) { drone.forEach(function (v) { v.stop(); }); drone = null; }
     if (on && audio()) drone = [reed(freq(-12), 0.06, true), reed(freq(-5), 0.045, true)];
@@ -461,7 +476,10 @@
   navr.addEventListener("input", function () { wrap.scrollLeft = (wrap.scrollWidth - wrap.clientWidth) * this.value / 1000; });
   window.addEventListener("resize", syncNav);
   function zoom(d) { kw = Math.max(34, Math.min(90, kw + d)); userZoom = true; store.kw = kw; store.kwUser = true; save(); drawKeys(); }
-  function refit() { if (fitView()) drawKeys(); else centerSa(); }
+  function refit() {
+    if (typeof fingers === "object" && Object.keys(fingers).length) { refit.later = true; return; } // keys stay put under the fingers
+    refit.later = false; if (fitView()) drawKeys(); else centerSa();
+  }
   window.addEventListener("resize", function () { clearTimeout(refit._t); refit._t = setTimeout(refit, 150); });
   window.addEventListener("orientationchange", function () { setTimeout(refit, 350); });
   root.querySelector(".hm-zin").addEventListener("click", function () { zoom(8); });
@@ -524,43 +542,49 @@
 
   // pointer input: every finger is tracked on its own (chords), a finger sliding across keys changes the note,
   // and touching the keys never scrolls or zooms the page — the keyboard stays put.
-  var fingers = {}, held = {};
+  var fingers = {}, landed = {}, orphans = {}, orphanT = null;
   function sOf(el) { var k = el && el.closest && el.closest(".key"); return k ? +k.dataset.s : null; }
-  function press(s) { held[s] = (held[s] || 0) + 1; if (held[s] === 1) noteOn(s); }
-  function lift(s) { if (!held[s]) return; held[s]--; if (!held[s]) { delete held[s]; noteOff(s); } }
+  function fingersDown() { return Object.keys(fingers).length; }
   kbd.addEventListener("pointerdown", function (ev) {
     var s = sOf(ev.target); if (s === null) return;
-    ev.preventDefault();
-    if (!Object.keys(fingers).length) dropOrphans(); // a fresh touch after the phone took the last one: let those go
+    ev.preventDefault(); audio();
+    if (!fingersDown()) dropOrphans(); // a fresh touch: anything the phone took away earlier lets go
     try { kbd.setPointerCapture(ev.pointerId); } catch (e) {}
-    fingers[ev.pointerId] = s; press(s); dbg("↓ " + ev.pointerId + " " + plain(s));
+    fingers[ev.pointerId] = s; landed[ev.pointerId] = [ev.clientX, ev.clientY, ev.pointerType === "touch"];
+    setWant("f" + ev.pointerId, s); dbg("↓ " + ev.pointerId + " " + plain(s));
   });
   kbd.addEventListener("pointermove", function (ev) {
     var cur = fingers[ev.pointerId]; if (cur === undefined) return;
+    var L = landed[ev.pointerId];
+    // a resting finger wobbles a few pixels; on touch screens it has to really slide before the note changes,
+    // so a chord held near a black/white key edge doesn't flicker or cut
+    if (L && L[2] && Math.abs(ev.clientX - L[0]) < 14 && Math.abs(ev.clientY - L[1]) < 14) return;
     var s = sOf(document.elementFromPoint(ev.clientX, ev.clientY));
     if (s === null || s === cur) return;
-    lift(cur); fingers[ev.pointerId] = s; press(s);
+    fingers[ev.pointerId] = s; if (L) { L[0] = ev.clientX; L[1] = ev.clientY; }
+    setWant("f" + ev.pointerId, s);
   });
   function up(ev) {
-    var cur = fingers[ev.pointerId]; if (cur === undefined) return; delete fingers[ev.pointerId]; lift(cur);
-    if (!Object.keys(fingers).length) dropOrphans(); // last real finger lifted
+    var cur = fingers[ev.pointerId]; if (cur === undefined) return;
+    delete fingers[ev.pointerId]; delete landed[ev.pointerId]; delete want["f" + ev.pointerId];
+    if (!fingersDown()) { dropOrphans(); if (refit.later) setTimeout(refit, 0); } else sync(); // last real finger lifted
     dbg("↑ " + ev.pointerId + " " + plain(cur));
   }
-  // pointercancel is NOT a finger lifting. Android sends it for every finger when it decides a touch is a system
-  // gesture (3-finger screenshot / touch-and-hold, palm rejection) or when the view changes under the fingers —
-  // usually exactly when 3 or more fingers land together. Stopping the notes there cut the chord while the fingers
-  // were still on the keys (other harmonium apps simply ignore it). Now those notes keep sounding until the player
-  // touches the keys again, lifts the last other finger, the page is hidden, or 12 s pass.
-  var orphans = {}, orphanT = null;
+  // pointercancel: the phone took this touch away (3-finger gesture, palm rejection). No "finger lifted" will ever
+  // come for it. While other fingers are still playing, its note keeps sounding and stops with them; if the phone
+  // took every finger, the notes stop at once, so nothing is ever left ringing on its own.
   function dropOrphans() {
-    clearTimeout(orphanT);
-    Object.keys(orphans).forEach(function (id) { var s = orphans[id]; delete orphans[id]; lift(s); });
+    clearTimeout(orphanT); orphans = {}; dropWant("o"); sync();
   }
   function cancelTouch(ev) {
     var cur = fingers[ev.pointerId]; if (cur === undefined) return;
-    delete fingers[ev.pointerId]; orphans[ev.pointerId] = cur;
-    clearTimeout(orphanT); orphanT = setTimeout(dropOrphans, 12000);
-    dbg("✕ cancel " + ev.pointerId + " " + plain(cur) + " (सुर चालू)");
+    delete fingers[ev.pointerId]; delete landed[ev.pointerId]; delete want["f" + ev.pointerId];
+    orphans[ev.pointerId] = cur; want["o" + ev.pointerId] = cur;
+    clearTimeout(orphanT);
+    // cancels for several fingers arrive one after another; give them a moment, then decide
+    orphanT = setTimeout(function () { if (!fingersDown()) dropOrphans(); else orphanT = setTimeout(dropOrphans, 4000); }, 120);
+    sync(); dbg("✕ cancel " + ev.pointerId + " " + plain(cur));
+    if (!fingersDown() && refit.later) setTimeout(refit, 150);
   }
   // Many Android phones (Redmi/Xiaomi/POCO, Realme, Oppo, OnePlus, Vivo) keep a "3-finger screenshot" or
   // "3-finger touch and hold" gesture on. When 3 fingers land together the phone takes the touches away from the
@@ -591,13 +615,12 @@
     if (ev.repeat || ev.ctrlKey || ev.metaKey || ev.altKey || typing(ev)) return;
     var s = KEYMAP[ev.key.toLowerCase()]; if (s === undefined) return;
     if (ev.target.tagName === "SELECT") return;
-    ev.preventDefault(); noteOn(s);
+    ev.preventDefault(); audio(); setWant("k" + (ev.code || ev.key.toLowerCase()), s);
   });
-  document.addEventListener("keyup", function (ev) { var s = KEYMAP[ev.key.toLowerCase()]; if (s !== undefined) noteOff(s); });
-  // blur no longer stops notes held by fingers (an Android overlay can take focus while the fingers stay on the
-  // keys); it still stops computer-keyboard notes, whose keyup would never come. A hidden page stops everything.
-  window.addEventListener("blur", function () { dbg("blur"); if (!Object.keys(fingers).length && !Object.keys(orphans).length) allOff(); });
-  document.addEventListener("visibilitychange", function () { dbg("page " + document.visibilityState); if (document.hidden) { fingers = {}; held = {}; orphans = {}; clearTimeout(orphanT); allOff(); } });
+  document.addEventListener("keyup", function (ev) { if (want["k" + (ev.code || ev.key.toLowerCase())] !== undefined) setWant("k" + (ev.code || ev.key.toLowerCase()), null); });
+  // blur stops only computer-keyboard notes (their keyup would never come); fingers stay. A hidden page stops all.
+  window.addEventListener("blur", function () { dbg("blur"); dropWant("k"); sync(); });
+  document.addEventListener("visibilitychange", function () { dbg("page " + document.visibilityState); if (document.hidden) allOff(); });
 
   // controls
   root.querySelector(".hm-sa").addEventListener("change", function () {
@@ -615,8 +638,8 @@
   function midiMsg(ev) {
     var d = ev.data, cmd = d[0] & 0xf0, note = d[1], vel = d[2];
     var s = note - 60 - saPc; // middle C on the controller = मध्य सा when सा is सफ़ेद 1
-    if (cmd === 0x90 && vel > 0) { audio(); midiOn[note] = s; noteOn(s); }
-    else if (cmd === 0x80 || (cmd === 0x90 && vel === 0)) { if (note in midiOn) { noteOff(midiOn[note]); delete midiOn[note]; } }
+    if (cmd === 0x90 && vel > 0) { audio(); midiOn[note] = s; setWant("m" + note, s); }
+    else if (cmd === 0x80 || (cmd === 0x90 && vel === 0)) { if (note in midiOn) { delete midiOn[note]; setWant("m" + note, null); } }
   }
   midiBtn.addEventListener("click", function () {
     if (!navigator.requestMIDIAccess) { midiSt.textContent = "यह ब्राउज़र MIDI नहीं चलाता — कंप्यूटर पर Chrome या Edge में खोलें।"; return; }
@@ -797,17 +820,17 @@
   function step() {
     var n = lines[cur.l].notes[cur.i], beat = 60000 / ((song.bpm || 120) * speed / 100), now = performance.now();
     if (!due || now - due > 250) due = now;
-    mark(); if (n.s !== null) noteOn(n.s);
+    mark(); if (n.s !== null) setWant("p", n.s);
     var end = due + n.dur * beat, gapMs = n.last ? beat * 0.35 : Math.min(60, beat * 0.12); // lift before the next note; a breath at line end
     timer = setTimeout(function () {
-      if (n.s !== null) noteOff(n.s);
+      setWant("p", null);
       if (mode !== "play") return;
       due = end;
       if (advance()) timer = setTimeout(step, Math.max(0, due - performance.now()));
     }, Math.max(0, end - gapMs - now));
   }
   function stop() {
-    clearTimeout(timer); timer = null; mode = null; allOff();
+    clearTimeout(timer); timer = null; mode = null; setWant("p", null);
     playBtn.textContent = "▶ बजाएँ"; pracBtn.textContent = "✋ अभ्यास मोड";
     playBtn.classList.remove("on"); pracBtn.classList.remove("on");
   }
