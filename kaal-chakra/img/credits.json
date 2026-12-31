@@ -6644,7 +6644,7 @@
   "desc": "https://commons.wikimedia.org/wiki/File:Sarv%C4%81nukrama%E1%B9%87%C4%AB._-_btv1b10083254s_(079_of_103).jpg",
   "lic": "Public domain",
   "licurl": "",
-  "artist": "Bibliothèque nationale de France. Département des Manuscrits. Sanscrit 323\n{{ARK-BNF{{|}}ark:/12148/btv1b10083254s}}",
+  "artist": "Bibliothèque nationale de France",
   "kb": 32
  },
  "bharata-muni-natyashastra-treatise": {
@@ -7436,7 +7436,7 @@
   "desc": "https://commons.wikimedia.org/wiki/File:Recueil._-_btv1b10082996n_(132_of_173).jpg",
   "lic": "Public domain",
   "licurl": "",
-  "artist": "Bibliothèque nationale de France. Département des Manuscrits. Sanscrit 169\n{{ARK-BNF{{|}}ark:/12148/btv1b10082996n}}",
+  "artist": "Bibliothèque nationale de France",
   "kb": 28
  },
  "jivaka-physician-of-magadha": {
@@ -8052,7 +8052,7 @@
   "desc": "https://commons.wikimedia.org/wiki/File:Nirukta._-_btv1b10083173s_(088_of_143).jpg",
   "lic": "Public domain",
   "licurl": "",
-  "artist": "Bibliothèque nationale de France. Département des Manuscrits. Sanscrit 257\n{{ARK-BNF{{|}}ark:/12148/btv1b10083173s}}",
+  "artist": "Bibliothèque nationale de France",
   "kb": 31
  },
  "yaska-nirukta-etymology": {
@@ -12294,5 +12294,189 @@
   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
   "artist": "G.M.D Sufi",
   "kb": 13
+ },
+ "suryavansh-vanshavali-vivasvan-to-rama": {
+  "file": "File:Coronation of Rama, National Museum, New Delhi (cropped).jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Coronation_of_Rama,_National_Museum,_New_Delhi_(cropped).jpg",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Nomu420",
+  "kb": 30
+ },
+ "paurava-vanshavali-puru-to-kuru": {
+  "file": "File:Dashyanta and Shakuntala in a Landscape.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Dashyanta_and_Shakuntala_in_a_Landscape.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "India, Himachal Pradesh, Kangra Valley, South Asia",
+  "kb": 33
+ },
+ "yayati-five-sons-yadu-turvasu-druhyu-anu-puru": {
+  "file": "File:Puru enthroned by yayati.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Puru_enthroned_by_yayati.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "http://collections.rom.on.ca/objects/355162/painting-from-a-razmnama-manuscript-of-prince-puru;jsessionid=B1CFBCCA545D2E",
+  "kb": 19
+ },
+ "rohitashva-harishchandra-son-sagara-ancestors": {
+  "file": "File:Harishchadra Taramati.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Harishchadra_Taramati.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Raja Ravi Varma",
+  "kb": 29
+ },
+ "lakshmana-sons-angada-chandraketu-karupatha": {
+  "file": "File:Urmila and lakshmana marriage.webp",
+  "desc": "https://commons.wikimedia.org/wiki/File:Urmila_and_lakshmana_marriage.webp",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Unknown authorUnknown author",
+  "kb": 28
+ },
+ "shatrughna-sons-subahu-shatrughati-mathura-vidisha": {
+  "file": "File:Rama and Sita, Hanuman, and Rama's three brothers Lakshmana, Bharata, and Shatrughna.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Rama_and_Sita,_Hanuman,_and_Rama%27s_three_brothers_Lakshmana,_Bharata,_and_Shatrughna.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Raja Ravi Varma",
+  "kb": 52
+ },
+ "ahuka-sons-ugrasena-devaka-mathura": {
+  "file": "File:Ugrasena holds court (6124596343).jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Ugrasena_holds_court_(6124596343).jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "thesandiegomuseumofartcollection",
+  "kb": 40
+ },
+ "shura-father-of-vasudeva-kunti-pritha": {
+  "file": "File:Anonymous - \"Vasudeva Meets Nanda\" from a Bhagavata Purana - 2013.365 - Cleveland Museum of Art.tiff",
+  "desc": "https://commons.wikimedia.org/wiki/File:Anonymous_-_%22Vasudeva_Meets_Nanda%22_from_a_Bhagavata_Purana_-_2013.365_-_Cleveland_Museum_of_Art.tiff",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "anonymous",
+  "kb": 20
+ },
+ "vasudeva-family-rohini-devaki-children": {
+  "file": "File:Raja Ravi Varma, Birth of Krishna (1890).jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma,_Birth_of_Krishna_(1890).jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Raja Ravi Varma",
+  "kb": 17
+ },
+ "ugrasena-restored-king-mathura-yayati-curse": {
+  "file": "File:Rama and Krishna being received at the Court of the King Ugrasena at Mathura.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Rama_and_Krishna_being_received_at_the_Court_of_the_King_Ugrasena_at_Mathura.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Unknown authorUnknown author",
+  "kb": 29
+ },
+ "brihadbala-kosala-abhimanyu-ikshvaku": {
+  "file": "File:Abhimanyu kill in Chakra-vyuha of karvas , made by mughal artists Daswanth and tara.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Abhimanyu_kill_in_Chakra-vyuha_of_karvas_,_made_by_mughal_artists_Daswanth_and_tara.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Mughal artists Daswanth (died 1584) & tara",
+  "kb": 48
+ },
+ "maharaja-agrasen-agroha-founding": {
+  "file": "File:Stamp of India - 1976 - Colnect 327901 - Maharaja Agrasen Commemoration.jpeg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Stamp_of_India_-_1976_-_Colnect_327901_-_Maharaja_Agrasen_Commemoration.jpeg",
+  "lic": "GODL-India",
+  "licurl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+  "artist": "Post of India",
+  "kb": 18
+ },
+ "agrasen-yajna-agrawal-gotra": {
+  "file": "File:Agroha Temple.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Agroha_Temple.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Manojtasid",
+  "kb": 24
+ },
+ "ek-eent-ek-rupaya-agroha-tradition": {
+  "file": "File:Sheela Mata Temple Agroha.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Sheela_Mata_Temple_Agroha.jpg",
+  "lic": "CC BY 2.0",
+  "licurl": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Archit Ratan",
+  "kb": 17
+ },
+ "after-janamejaya-shatanika-kshemaka-paurava": {
+  "file": "File:Hastinapur-Draupadi-Ghat-1.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Hastinapur-Draupadi-Ghat-1.jpg",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Giridharmamidi",
+  "kb": 46
+ },
+ "sumitra-last-ikshvaku-king-puranas": {
+  "file": "File:Ayodhya seen from the river Ghaghara, Uttar Pradesh. Coloure Wellcome V0050436.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Ayodhya_seen_from_the_river_Ghaghara,_Uttar_Pradesh._Coloure_Wellcome_V0050436.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "William Hodges",
+  "kb": 32
+ },
+ "agrasen-ki-baoli-delhi-stepwell": {
+  "file": "File:Agrasen ki Baoli, New Delhi.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Agrasen_ki_Baoli,_New_Delhi.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Slyronit",
+  "kb": 29
+ },
+ "agroha-mound-excavation-agrodaka-coins": {
+  "file": "File:Standing Vishnu, circa 9th century, from Agroha, Haryana , Governmment Museum and Art Gallery,Chandigarh,.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Standing_Vishnu,_circa_9th_century,_from_Agroha,_Haryana_,_Governmment_Museum_and_Art_Gallery,Chandigarh,.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "SpeakingArch",
+  "kb": 10
+ },
+ "chandravansh-vanshavali-atri-to-krishna": {
+  "file": "File:Chandra graha.JPG",
+  "desc": "https://commons.wikimedia.org/wiki/File:Chandra_graha.JPG",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "E. A. Rodrigues",
+  "kb": 39
+ },
+ "asamanja-exile-sagara-son-anshuman": {
+  "file": "File:The sons of Sagara discover the stolen sacrificial horse grazing near Vasudeva, who had assumed the form of Kapila.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:The_sons_of_Sagara_discover_the_stolen_sacrificial_horse_grazing_near_Vasudeva,_who_had_assumed_the_form_of_Kapila.jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Fazi\n\nMughal dynasty",
+  "kb": 27
+ },
+ "kusha-kumudvati-naga-marriage-raghuvamsha": {
+  "file": "File:Kusa, one of Rāma’s sons..jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Kusa,_one_of_R%C4%81ma%E2%80%99s_sons..jpg",
+  "lic": "Public domain",
+  "licurl": "",
+  "artist": "Company School",
+  "kb": 14
+ },
+ "satyaki-yuyudhana-vrishni-shini": {
+  "file": "File:Drona attack on satyaki at fifth day battle.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Drona_attack_on_satyaki_at_fifth_day_battle.jpg",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "IBRAHIM KAHAR , a mughal artist",
+  "kb": 16
+ },
+ "vajranabha-braj-resettled-skanda-purana": {
+  "file": "File:Govind Dev Ji Temple.jpg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Govind_Dev_Ji_Temple.jpg",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Aliva Sahoo",
+  "kb": 28
  }
 }
