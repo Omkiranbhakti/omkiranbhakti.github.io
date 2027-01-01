@@ -62,11 +62,10 @@
   var WET = touchy ? 0.12 : 0.28, REL = touchy ? 0.028 : 0.05;
   var showKeys = typeof store.keys === "boolean" ? store.keys : !touchy; // A S D… letters only help on a computer keyboard
   var names = store.names || "sargam";
-  // "धौंकनी ख़ुद चलाएँ" (sound needs air you pump in) is an opt-in under एडवांस्ड, for this visit only.
-  // Every visit starts like a normal harmonium app: a key press sounds at once. Old saved "pump" choices are dropped.
-  var pumpMode = false, airLvl = 1;
+  // a key press always sounds at once, like every harmonium app (the old "pump the bellows yourself" mode is gone)
   if ("pump" in store) { delete store.pump; save(); }
   var mech = typeof store.mech === "number" ? store.mech : 0.3; // key clatter + bellows air, 0..1
+  var skin = ["teak", "sheesham", "safed"].indexOf(store.skin) >= 0 ? store.skin : "teak", dualPref = store.dual !== false;
   var bassOn = store.bass !== false, highOn = !!store.high, coupOn = !!store.coup, echoOn = store.echo !== false;
   var SCALES = ["सफ़ेद 1 (C)", "काली 1 (C#)", "सफ़ेद 2 (D)", "काली 2 (D#)", "सफ़ेद 3 (E)", "सफ़ेद 4 (F)",
     "काली 3 (F#)", "सफ़ेद 5 (G)", "काली 4 (G#)", "सफ़ेद 6 (A)", "काली 5 (A#)", "सफ़ेद 7 (B)"];
@@ -86,7 +85,7 @@
       var AC = window.AudioContext || window.webkitAudioContext;
       if (!AC) return null;
       try { ac = new AC({ latencyHint: "interactive" }); } catch (e) { ac = new AC(); }
-      master = ac.createGain(); master.gain.value = LOUD * vol * (typeof airGain === "function" ? airGain() : 1);
+      master = ac.createGain(); master.gain.value = LOUD * vol;
       bus = ac.createGain(); bus.gain.value = 1;
       var hp = ac.createBiquadFilter(); hp.type = "highpass"; hp.frequency.value = 70;
       var f1 = ac.createBiquadFilter(); f1.type = "peaking"; f1.frequency.value = 1150; f1.Q.value = 1.1; f1.gain.value = 5;
@@ -103,15 +102,28 @@
       bus.connect(hp); hp.connect(f1); f1.connect(f2); f2.connect(lp); lp.connect(bellows); bellows.connect(poly);
       dry = ac.createGain(); dry.connect(poly);
       // a small Indian room: generated impulse response (no files), mixed under the dry reed
-      room = ac.createConvolver(); roomIn = ac.createGain(); roomWet = ac.createGain();
-      var len = Math.round(ac.sampleRate * 1.5), ir = ac.createBuffer(2, len, ac.sampleRate);
-      for (var c = 0; c < 2; c++) { var dd = ir.getChannelData(c); for (var j = 0; j < len; j++) dd[j] = (Math.random() * 2 - 1) * Math.pow(1 - j / len, 3.2) * (j < 400 ? j / 400 : 1); }
-      room.buffer = ir; roomWet.gain.value = echoOn ? WET : 0;
-      roomIn.connect(room); room.connect(roomWet); roomWet.connect(poly);
+      roomIn = ac.createGain(); roomWet = ac.createGain(); roomWet.gain.value = echoOn ? WET : 0;
+      if (touchy) {
+        // phones: a 1.5 s stereo convolver is the heaviest thing in the chain and makes slower phones stutter and
+        // lag on chords. Two short feedback echoes (a few multiplies per sample) give the same small-room feel.
+        room = ac.createGain();
+        [[0.037, 0.32], [0.053, 0.27]].forEach(function (e) {
+          var dl = ac.createDelay(0.2), lpf = ac.createBiquadFilter(), fb = ac.createGain();
+          dl.delayTime.value = e[0]; lpf.type = "lowpass"; lpf.frequency.value = 2400; fb.gain.value = e[1];
+          roomIn.connect(dl); dl.connect(lpf); lpf.connect(fb); fb.connect(dl); lpf.connect(room);
+        });
+        room.connect(roomWet);
+      } else {
+        room = ac.createConvolver();
+        var len = Math.round(ac.sampleRate * 1.5), ir = ac.createBuffer(2, len, ac.sampleRate);
+        for (var c = 0; c < 2; c++) { var dd = ir.getChannelData(c); for (var j = 0; j < len; j++) dd[j] = (Math.random() * 2 - 1) * Math.pow(1 - j / len, 3.2) * (j < 400 ? j / 400 : 1); }
+        room.buffer = ir; roomIn.connect(room); room.connect(roomWet);
+      }
+      roomWet.connect(poly);
       // last safety: a soft clipper, straight below 0.7, rounding off smoothly to 1 (never a hard digital clip)
       var clip = ac.createWaveShaper(), cv = new Float32Array(2049);
       for (var q = 0; q < cv.length; q++) { var xv = q / 1024 - 1, ax = Math.abs(xv); cv[q] = ax < 0.7 ? xv : (xv < 0 ? -1 : 1) * (0.7 + 0.3 * Math.tanh((ax - 0.7) / 0.3)); }
-      clip.curve = cv; clip.oversample = "2x";
+      clip.curve = cv; clip.oversample = touchy ? "none" : "2x";
       master.connect(comp); comp.connect(clip); clip.connect(ac.destination);
       waves.mid = reedWave(0.23, 0.72); waves.bass = reedWave(0.38, 0.95);
       noiseBuf = ac.createBuffer(1, ac.sampleRate, ac.sampleRate);
@@ -180,7 +192,7 @@
     var m = Math.round(12 * Math.log(f / 440) / Math.LN2) + 69;
     if (nearest(m) === null) return synthReed(f, level * 0.9);
     var t = ac.currentTime, out = ac.createGain(), srcs = [];
-    out.gain.setValueAtTime(0, t); out.gain.setTargetAtTime(level * 2.2, t, 0.012);
+    out.gain.setValueAtTime(0, t); out.gain.setTargetAtTime(level * 2.2, t, 0.006);
     srcs.push(sampleSrc(m, 1, out, t));
     if (!plain && bassOn) srcs.push(sampleSrc(m - 12, 0.55, out, t));   // खरज — the lower reed set
     if (!plain && highOn) srcs.push(sampleSrc(m + 12, 0.32, out, t));   // ऊँची रीड — octave coupler
@@ -247,9 +259,9 @@
       if (ck) ck.classList.add("coupled");
       v.stop = function () { st(); c.stop(); if (ck) ck.classList.remove("coupled"); };
     }
-    voices[s] = v; clack(true);
+    voices[s] = v; if (!touchy || Object.keys(voices).length < 2) clack(true);
     var k = keyEls[s]; if (k) k.classList.add("down");
-    breathe(); requestAnimationFrame(function () { floatNote(s); });
+    breathe(); if (!touchy) requestAnimationFrame(function () { floatNote(s); });
     onPlayed(s);
   }
   function noteOff(s) {
@@ -262,7 +274,7 @@
   function floatNote(s) {
     var air = root.querySelector(".hm-air"), k = keyEls[s];
     if (!air || !k || flying > 14) return;
-    var aw = air.offsetWidth || 600, kx = k.offsetLeft + k.offsetWidth / 2 - wrap.scrollLeft + (wrap.offsetLeft || 0);
+    var aw = air.offsetWidth || 600, kr = k.getBoundingClientRect(), ar = air.getBoundingClientRect(), kx = kr.left + kr.width / 2 - ar.left;
     var x = Math.max(24, Math.min(aw - 24, kx)), dx = (25 + Math.random() * 30) + "px"; // always drifts the same way, like air leaving the reeds
     var el = document.createElement("span");
     el.className = "hm-fly" + (k.classList.contains("blk") ? " blk" : "");
@@ -287,7 +299,7 @@
     var on = Object.keys(voices).length > 0 || !!drone;
     polyTo(Object.keys(voices).length + (drone ? 1 : 0) > (breathe.n || 0)); breathe.n = Object.keys(voices).length + (drone ? 1 : 0);
     root.classList.toggle("playing", on); air(on);
-    root.style.setProperty("--pump", (1.6 - Math.min(3, Object.keys(voices).length) * 0.3) + "s");
+    var pv = (1.6 - Math.min(3, Object.keys(voices).length) * 0.3) + "s"; if (pv !== breathe.pv) { breathe.pv = pv; root.style.setProperty("--pump", pv); }
   }
   // Every note that sounds is wanted by someone: a finger ("f"+id), a computer key ("k"+code), a MIDI key ("m"+note),
   // the song player ("p") or a touch the phone cancelled ("o"+id). sync() makes the reeds match that list exactly,
@@ -334,13 +346,14 @@
   root.innerHTML =
     (songs.length && !data.app ? '<div class="hm-now" hidden aria-hidden="true"><p class="hm-now-t"></p><div class="hm-now-win"><p class="hm-notes hm-now-n"></p></div></div>' : "") +
     '<div class="hm-inst">' +
-    '<div class="hm-bellows" aria-hidden="true"><div class="hm-pleats"></div><span class="hm-pumphint">↕ धौंकनी चलाएँ</span></div>' +
+    '<div class="hm-bellows" aria-hidden="true"><div class="hm-pleats"></div></div>' +
     '<i class="screw tl"></i><i class="screw tr"></i><i class="screw bl"></i><i class="screw br"></i>' +
-    '<div class="hm-top wood" aria-hidden="true"><div class="hm-cover"></div><div class="hm-ad" hidden><small>विज्ञापन</small><div class="hm-ad-slot"></div></div><div class="hm-air"></div></div>' +
+    '<div class="hm-top wood" aria-hidden="true"><div class="hm-cover"></div><span class="hm-plate">ओमकिरण भक्ति</span><div class="hm-ad" hidden><small>विज्ञापन</small><div class="hm-ad-slot"></div></div><div class="hm-air"></div></div>' +
     '<div class="hm-rail wood">' +
     '<button type="button" class="rbtn hm-menu" aria-label="हारमोनियम सेटिंग्स खोलें" aria-expanded="false"><span class="bars"></span></button>' +
     '<button type="button" class="rbtn hm-dronebtn" aria-pressed="false" title="सा-प ड्रोन">सा·प</button>' +
-    '<span class="hm-airmeter" hidden title="धौंकनी में हवा"><i></i></span>' +
+    '<button type="button" class="rbtn hm-chip hm-qcoup" aria-pressed="' + coupOn + '" title="कपलर: साथ में एक सप्तक नीचे वाली पट्टी">कपलर</button>' +
+    '<button type="button" class="rbtn hm-chip hm-qecho" aria-pressed="' + echoOn + '" title="गूँज (कमरे जैसी आवाज़)">गूँज</button>' +
     (data.app ? "" : '<button type="button" class="rbtn hm-fullbtn" aria-label="फ़ुल स्क्रीन बजाएँ" title="फ़ुल स्क्रीन — सिर्फ़ हारमोनियम">⛶</button>') +
     (data.app ? '<button type="button" class="rbtn hm-songsbtn" aria-expanded="false">♪ गाने</button>' : "") +
     '<div class="hm-nav"><input type="range" class="hm-navr" min="0" max="1000" value="0" aria-label="पट्टियाँ खिसकाएँ (सप्तक)"><div class="hm-navnums" aria-hidden="true"></div></div>' +
@@ -348,9 +361,10 @@
     '<button type="button" class="rbtn hm-zin" aria-label="पट्टियाँ बड़ी करें">+</button>' +
     "</div>" +
     '<div class="hm-felt" aria-hidden="true"></div>' +
-    '<div class="hm-keybed"><div class="hm-cheek" aria-hidden="true"><span class="brand-v">OmKiran</span></div>' +
-    '<div class="hm-kbd-wrap"><div class="hm-kbd" role="group" aria-label="हारमोनियम की पट्टियाँ"></div></div>' +
-    '<div class="hm-cheek" aria-hidden="true"><span class="brand-v">OmKiran</span></div></div>' +
+    '<div class="hm-keybed"><div class="hm-cheek" aria-hidden="true"></div><div class="hm-rows">' +
+    '<div class="hm-kbd-wrap r2" hidden><div class="hm-kbd r2" role="group" aria-label="ऊपर वाली लाइन की पट्टियाँ"></div></div>' +
+    '<div class="hm-kbd-wrap r1"><div class="hm-kbd r1" role="group" aria-label="हारमोनियम की पट्टियाँ"></div></div>' +
+    '</div><div class="hm-cheek" aria-hidden="true"></div></div>' +
     '<div class="hm-drawer wood" hidden>' +
     '<div class="dr-head"><b>हारमोनियम</b><button type="button" class="rbtn sm hm-close" aria-label="सेटिंग्स बंद करें">×</button></div>' +
     '<div class="dr-grid"><div class="dr-col">' +
@@ -358,13 +372,15 @@
     '<div class="dr-row">सा का सुर<div class="dr-scale"><button type="button" class="rbtn sm hm-sdown" aria-label="सुर नीचे">−</button>' +
     '<select class="hm-sa" aria-label="सा किस पट्टी पर">' + opts + '</select><button type="button" class="rbtn sm hm-sup" aria-label="सुर ऊपर">+</button></div></div>' +
     '<div class="dr-row">पट्टी पर नाम' + seg("hm-names", names, [["sargam", "रे ग"], ["west", "C D E"], ["both", "दोनों"]]) + "</div>" +
+    '<div class="dr-row">लकड़ी का रंग' + seg("hm-skin", skin, [["teak", "सागौन"], ["sheesham", "शीशम"], ["safed", "सफ़ेद"]]) + "</div>" +
+    '<label class="dr-inline dr-row"><input type="checkbox" class="hm-dual"' + (dualPref ? " checked" : "") + '> खड़े फ़ोन पर पट्टियाँ दो लाइन में</label>' +
     '<label class="dr-row" title="पट्टी की खट और धौंकनी की हवा — असली हारमोनियम जैसा एहसास">खटके की आवाज़ <input type="range" class="hm-mech" min="0" max="1" step="0.05" value="' + mech + '" aria-label="खटके की आवाज़"></label>' +
     '</div><div class="dr-col">' +
     '<div class="dr-row">स्टॉप<div class="dr-stops">' +
     stopKnob("hm-bass", "खरज", bassOn) + stopKnob("hm-coup", "कपलर", coupOn) + stopKnob("hm-high", "ऊँची रीड", highOn) +
     stopKnob("hm-echo", "गूँज", echoOn) + stopKnob("hm-drone", "ड्रोन", false) + stopKnob("hm-showkeys", "अक्षर", showKeys) + "</div></div>" +
     '<div class="dr-row dr-adv">एडवांस्ड' +
-    '<label class="dr-inline" title="ऊपर की धौंकनी को उँगली/माउस से ऊपर-नीचे खींचें, या कंप्यूटर पर Space दबाते रहें। हवा ख़त्म तो आवाज़ भी बंद।"><input type="checkbox" class="hm-pump"' + (pumpMode ? " checked" : "") + '> धौंकनी ख़ुद चलाएँ</label>' +
+    '<label class="dr-inline" title="सुर कटे या देर से बजे तो इसे चालू करके बजाएँ: नीचे हर छूने और सुर का हिसाब दिखेगा। उसकी फ़ोटो भेज दें।"><input type="checkbox" class="hm-dbgchk"> जाँच लॉग</label>' +
     '<div class="dr-inline"><button type="button" class="hm-midi hm-mini">MIDI कीबोर्ड जोड़ें</button><small class="hm-midist">Chrome / Edge में</small></div>' +
     '</div></div></div>' +
     '<p class="dr-note"><button type="button" class="hm-mini hm-gtip-open">3 उँगली से आवाज़ कटे तो?</button></p>' +
@@ -389,7 +405,8 @@
       '<div class="hm-bar"><label class="hm-tempo">रफ़्तार <input type="range" min="40" max="150" step="5" value="100" aria-label="रफ़्तार (असली का प्रतिशत)"><span class="hm-bpm"></span></label>' +
       '<button type="button" class="hm-mini hm-reset">असली रफ़्तार</button>' +
       '<label class="hm-chk"><input type="checkbox" class="hm-loop"> चुनी पंक्ति दोहराएँ</label></div>' +
-      '<p class="hm-status" aria-live="polite"></p><ol class="hm-lines"></ol></div>' : "");
+      '<p class="hm-status" aria-live="polite"></p><div class="hm-adbox hm-ad-end" hidden><small>विज्ञापन</small><div class="hm-adbox-slot"></div></div><ol class="hm-lines"></ol></div>' : "") +
+    (data.app ? "" : '<div class="hm-adbox hm-ad-below" hidden><small>विज्ञापन</small><div class="hm-adbox-slot"></div></div>');
 
   // ---------- procedural textures: teak grain and ivory (drawn once, no image files) ----------
   (function textures() {
@@ -418,12 +435,17 @@
       root.style.setProperty("--ivory-tex", "url(" + iv.toDataURL("image/jpeg", 0.9) + ")");
     } catch (e) {}
   })();
-  var kbd = root.querySelector(".hm-kbd"), keyEls = {};
-  function drawKeys() {
-    kbd.innerHTML = "";
-    keyEls = {};
-    var lo = isBlack(LO) ? LO - 1 : LO, hi = isBlack(HI) ? HI + 1 : HI, whites = 0, html = "";
-    for (var s = lo; s <= hi; s++) if (!isBlack(s)) whites++;
+  var kbd = root.querySelector(".hm-kbd.r1"), kbd2 = root.querySelector(".hm-kbd.r2"), pad = root.querySelector(".hm-rows"), keyEls = {};
+  var wrap = root.querySelector(".hm-kbd-wrap.r1"), wrap2 = root.querySelector(".hm-kbd-wrap.r2"), navr = root.querySelector(".hm-navr");
+  // upright phone: two rows of keys (मध्य below, तार above), each a full saptak with finger-sized keys
+  var dual = false, base = 0; // base = सा of the lower row: -12 मंद्र, 0 मध्य, 12 तार (upper row is base + 12)
+  function wantDual() {
+    return dualPref && !userZoom && pad.clientWidth > 0 && pad.clientWidth < 600 && window.innerHeight > window.innerWidth;
+  }
+  function rowHtml(lo, hi) {
+    lo = isBlack(lo) ? lo - 1 : lo; hi = isBlack(hi) ? hi + 1 : hi;
+    var whites = 0, html = "", s;
+    for (s = lo; s <= hi; s++) if (!isBlack(s)) whites++;
     var w = 100 / whites, wi = 0;
     for (s = lo; s <= hi; s++) {
       var b = isBlack(s), kb = KEYOF[s] ? '<i class="kk">' + KEYOF[s].toUpperCase() + "</i>" : "";
@@ -432,19 +454,36 @@
         '" style="' + style + '" aria-label="' + plain(s) + '">' + label(s) + kb + "</button>";
       if (!b) wi++;
     }
-    kbd.innerHTML = html;
-    kbd.style.width = (whites * kw) + "px";
-    Array.prototype.forEach.call(kbd.querySelectorAll(".key"), function (k) { keyEls[+k.dataset.s] = k; });
+    return { html: html, whites: whites };
+  }
+  function drawKeys() {
+    keyEls = {};
+    dual = wantDual();
+    root.classList.toggle("dual", dual); wrap2.hidden = !dual;
+    var nums = root.querySelector(".hm-navnums");
+    if (dual) {
+      var lowRow = rowHtml(base, base + 11), upRow = rowHtml(base + 12, base + 23);
+      kbd.innerHTML = lowRow.html; kbd2.innerHTML = upRow.html;
+      kbd.style.width = kbd2.style.width = "100%";
+      wrap.scrollLeft = 0;
+      Array.prototype.forEach.call(pad.querySelectorAll(".key"), function (k) { if (!keyEls[+k.dataset.s]) keyEls[+k.dataset.s] = k; });
+      nums.innerHTML = '<span style="left:0">मंद्र</span><span style="left:46%">मध्य</span><span style="left:88%">तार</span>';
+    } else {
+      kbd2.innerHTML = "";
+      var r = rowHtml(LO, HI);
+      kbd.innerHTML = r.html;
+      kbd.style.width = (r.whites * kw) + "px";
+      Array.prototype.forEach.call(kbd.querySelectorAll(".key"), function (k) { keyEls[+k.dataset.s] = k; });
+      var total = r.whites * kw;
+      nums.innerHTML = [[-12, "मंद्र"], [0, "मध्य"], [12, "तार"]].map(function (x) {
+        var k = keyEls[x[0]]; return k ? '<span style="left:' + (100 * k.offsetLeft / total) + '%">' + x[1] + "</span>" : "";
+      }).join("");
+    }
     root.classList.toggle("nokeys", !showKeys);
-    var nums = root.querySelector(".hm-navnums"), total = whites * kw;
-    nums.innerHTML = [[-12, "मंद्र"], [0, "मध्य"], [12, "तार"]].map(function (x) {
-      var k = keyEls[x[0]]; return k ? '<span style="left:' + (100 * k.offsetLeft / total) + '%">' + x[1] + "</span>" : "";
-    }).join("");
     centerSa();
   }
-  var wrap = root.querySelector(".hm-kbd-wrap"), navr = root.querySelector(".hm-navr");
   // default view by screen width: wide screen / phone on its side = two saptak (मंद्र म … तार प),
-  // medium = one saptak with a few keys either side, upright phone = just सा … सां, so each key is finger-sized
+  // medium = one saptak with a few keys either side, upright phone = two rows (or just सा … सां in one row)
   var VIEW_LO = -5, VIEW_HI = 14;
   function pickView() {
     var w = wrap.clientWidth;
@@ -452,28 +491,46 @@
   }
   function viewWhites() { var n = 0; for (var s = VIEW_LO; s <= VIEW_HI; s++) if (!isBlack(s)) n++; return n; }
   function fitView() {
-    if (userZoom || !wrap.clientWidth) return false;
+    var d = wantDual(), changed = d !== dual;
+    if (d || userZoom || !wrap.clientWidth) return changed;
     pickView();
     var want = Math.max(34, Math.floor(wrap.clientWidth / viewWhites()));
     if (want !== kw) { kw = want; return true; }
-    return false;
+    return changed;
   }
   function centerSa() {
+    if (dual) { syncNav(); return; }
     var k = keyEls[userZoom ? 0 : VIEW_LO] || keyEls[VIEW_LO + 1] || keyEls[0]; if (!k) return;
     wrap.scrollLeft = Math.max(0, userZoom ? k.offsetLeft - kw * 2.5 : k.offsetLeft); syncNav();
   }
+  function setBase(b, keep) {
+    b = Math.max(-12, Math.min(12, b));
+    if (b === base) { syncNav(); return; }
+    base = b; if (!keep) allOff(); drawKeys();
+  }
   // the glowing next key slides into view when it is off screen (only while no finger is on the keys)
-  function showKey(k) {
+  function showKey(k, s) {
     if (Object.keys(fingers).length) return;
+    if (dual) {
+      if (s === undefined || s === null || (s >= base && s <= base + 23)) return;
+      setBase(s < base ? base - 12 : base + 12, true);
+      if (keyEls[s]) keyEls[s].classList.add("next");
+      return;
+    }
     var l = k.offsetLeft, r = l + k.offsetWidth, a = wrap.scrollLeft, z = a + wrap.clientWidth;
     if (l < a || r > z) wrap.scrollLeft = Math.max(0, l - (wrap.clientWidth - k.offsetWidth) / 2);
   }
   function syncNav() {
+    if (dual) { navr.disabled = false; navr.value = String(Math.round((base + 12) / 24 * 1000)); return; }
     var max = wrap.scrollWidth - wrap.clientWidth;
     navr.disabled = max <= 0; navr.value = max > 0 ? Math.round(1000 * wrap.scrollLeft / max) : 0;
   }
   wrap.addEventListener("scroll", syncNav, { passive: true });
-  navr.addEventListener("input", function () { wrap.scrollLeft = (wrap.scrollWidth - wrap.clientWidth) * this.value / 1000; });
+  navr.addEventListener("input", function () {
+    if (dual) { setBase(this.value < 333 ? -12 : this.value > 666 ? 12 : 0); return; }
+    wrap.scrollLeft = (wrap.scrollWidth - wrap.clientWidth) * this.value / 1000;
+  });
+  navr.addEventListener("change", function () { if (dual) syncNav(); });
   window.addEventListener("resize", syncNav);
   function zoom(d) { kw = Math.max(34, Math.min(90, kw + d)); userZoom = true; store.kw = kw; store.kwUser = true; save(); drawKeys(); }
   function refit() {
@@ -545,45 +602,78 @@
   var fingers = {}, landed = {}, orphans = {}, orphanT = null;
   function sOf(el) { var k = el && el.closest && el.closest(".key"); return k ? +k.dataset.s : null; }
   function fingersDown() { return Object.keys(fingers).length; }
-  kbd.addEventListener("pointerdown", function (ev) {
-    var s = sOf(ev.target); if (s === null) return;
-    ev.preventDefault(); audio();
+  // Touch screens are read through touch events: with the default prevented on touchstart the browser never takes
+  // the fingers for scrolling/zooming, so each finger's note lasts exactly until that finger lifts. (Pointer events
+  // were cut by the browser's own gesture decisions: "pointercancel".) Mouse and pen still use pointer events.
+  var TOUCH = "ontouchstart" in window;
+  function fingerDown(id, s, x, y, isTouch) {
     if (!fingersDown()) dropOrphans(); // a fresh touch: anything the phone took away earlier lets go
-    try { kbd.setPointerCapture(ev.pointerId); } catch (e) {}
-    fingers[ev.pointerId] = s; landed[ev.pointerId] = [ev.clientX, ev.clientY, ev.pointerType === "touch"];
-    setWant("f" + ev.pointerId, s); dbg("↓ " + ev.pointerId + " " + plain(s));
-  });
-  kbd.addEventListener("pointermove", function (ev) {
-    var cur = fingers[ev.pointerId]; if (cur === undefined) return;
-    var L = landed[ev.pointerId];
+    fingers[id] = s; landed[id] = [x, y, isTouch];
+    want["f" + id] = s; dbg("↓ " + id + " " + plain(s));
+  }
+  function fingerMove(id, x, y) {
+    var cur = fingers[id]; if (cur === undefined) return;
+    var L = landed[id];
     // a resting finger wobbles a few pixels; on touch screens it has to really slide before the note changes,
     // so a chord held near a black/white key edge doesn't flicker or cut
-    if (L && L[2] && Math.abs(ev.clientX - L[0]) < 14 && Math.abs(ev.clientY - L[1]) < 14) return;
-    var s = sOf(document.elementFromPoint(ev.clientX, ev.clientY));
+    if (L && L[2] && Math.abs(x - L[0]) < 14 && Math.abs(y - L[1]) < 14) return;
+    var s = sOf(document.elementFromPoint(x, y));
     if (s === null || s === cur) return;
-    fingers[ev.pointerId] = s; if (L) { L[0] = ev.clientX; L[1] = ev.clientY; }
-    setWant("f" + ev.pointerId, s);
-  });
-  function up(ev) {
-    var cur = fingers[ev.pointerId]; if (cur === undefined) return;
-    delete fingers[ev.pointerId]; delete landed[ev.pointerId]; delete want["f" + ev.pointerId];
-    if (!fingersDown()) { dropOrphans(); if (refit.later) setTimeout(refit, 0); } else sync(); // last real finger lifted
-    dbg("↑ " + ev.pointerId + " " + plain(cur));
+    fingers[id] = s; if (L) { L[0] = x; L[1] = y; }
+    setWant("f" + id, s); dbg("→ " + id + " " + plain(s));
   }
+  function fingerUp(id) {
+    var cur = fingers[id]; if (cur === undefined) return;
+    delete fingers[id]; delete landed[id]; delete want["f" + id];
+    if (!fingersDown()) { dropOrphans(); if (refit.later) setTimeout(refit, 0); } else sync(); // last real finger lifted
+    dbg("↑ " + id + " " + plain(cur));
+  }
+  if (TOUCH) {
+    pad.addEventListener("touchstart", function (e) {
+      e.preventDefault(); audio();
+      Array.prototype.forEach.call(e.changedTouches, function (t) {
+        var s = sOf(t.target) !== null ? sOf(t.target) : sOf(document.elementFromPoint(t.clientX, t.clientY));
+        if (s !== null) fingerDown("t" + t.identifier, s, t.clientX, t.clientY, true);
+      });
+      sync();
+    }, { passive: false });
+    pad.addEventListener("touchmove", function (e) {
+      e.preventDefault();
+      Array.prototype.forEach.call(e.changedTouches, function (t) { fingerMove("t" + t.identifier, t.clientX, t.clientY); });
+    }, { passive: false });
+    pad.addEventListener("touchend", function (e) {
+      e.preventDefault();
+      Array.prototype.forEach.call(e.changedTouches, function (t) { fingerUp("t" + t.identifier); });
+    }, { passive: false });
+    pad.addEventListener("touchcancel", function (e) {
+      var ids = Array.prototype.map.call(e.changedTouches, function (t) { return "t" + t.identifier; }).filter(function (id) { return fingers[id] !== undefined; });
+      if (ids.length >= 3 || (ids.length >= 2 && ids.length === fingersDown())) gestureTip(false);
+      ids.forEach(function (id) { cancelTouch(id); });
+    }, { passive: false });
+  }
+  pad.addEventListener("pointerdown", function (ev) {
+    if (TOUCH && ev.pointerType === "touch") return; // handled by the touch events above
+    var s = sOf(ev.target); if (s === null) return;
+    ev.preventDefault(); audio();
+    try { pad.setPointerCapture(ev.pointerId); } catch (e) {}
+    fingerDown("p" + ev.pointerId, s, ev.clientX, ev.clientY, ev.pointerType === "touch"); sync();
+  });
+  pad.addEventListener("pointermove", function (ev) { if (TOUCH && ev.pointerType === "touch") return; fingerMove("p" + ev.pointerId, ev.clientX, ev.clientY); });
+  function up(ev) { if (TOUCH && ev.pointerType === "touch") return; fingerUp("p" + ev.pointerId); }
   // pointercancel: the phone took this touch away (3-finger gesture, palm rejection). No "finger lifted" will ever
   // come for it. While other fingers are still playing, its note keeps sounding and stops with them; if the phone
   // took every finger, the notes stop at once, so nothing is ever left ringing on its own.
   function dropOrphans() {
     clearTimeout(orphanT); orphans = {}; dropWant("o"); sync();
   }
-  function cancelTouch(ev) {
-    var cur = fingers[ev.pointerId]; if (cur === undefined) return;
-    delete fingers[ev.pointerId]; delete landed[ev.pointerId]; delete want["f" + ev.pointerId];
-    orphans[ev.pointerId] = cur; want["o" + ev.pointerId] = cur;
+  function cancelTouch(id) {
+    var cur = fingers[id]; if (cur === undefined) return;
+    delete fingers[id]; delete landed[id]; delete want["f" + id];
+    orphans[id] = cur; want["o" + id] = cur;
     clearTimeout(orphanT);
     // cancels for several fingers arrive one after another; give them a moment, then decide
     orphanT = setTimeout(function () { if (!fingersDown()) dropOrphans(); else orphanT = setTimeout(dropOrphans, 4000); }, 120);
-    sync(); dbg("✕ cancel " + ev.pointerId + " " + plain(cur));
+    sync(); dbg("✕ फ़ोन ने छूना रद्द किया " + id + " " + plain(cur));
     if (!fingersDown() && refit.later) setTimeout(refit, 150);
   }
   // Many Android phones (Redmi/Xiaomi/POCO, Realme, Oppo, OnePlus, Vivo) keep a "3-finger screenshot" or
@@ -594,20 +684,24 @@
   var dbgEl = null;
   function dbg(t) {
     if (!window.HM_DEBUG) return;
+    if (!dbgEl && ac) t += " | देरी: " + Math.round(1000 * ((ac.baseLatency || 0) + (ac.outputLatency || 0))) + " ms | " + (TOUCH ? "touch" : "pointer");
     if (!dbgEl) { dbgEl = document.createElement("pre"); dbgEl.className = "hm-dbg"; document.body.appendChild(dbgEl); }
     var line = (performance.now() / 1000).toFixed(2) + " " + t + " | बज रहे: " + Object.keys(voices).length + (ac ? " | " + ac.state : "");
     dbgEl.textContent = (line + "\n" + dbgEl.textContent).split("\n").slice(0, 14).join("\n");
   }
   var cancels = [];
-  kbd.addEventListener("pointercancel", function (ev) {
-    if (fingers[ev.pointerId] === undefined) return;
-    var now = Date.now(), n = Object.keys(fingers).length;
-    cancels = cancels.filter(function (x) { return now - x < 250; }); cancels.push(now);
-    if (n >= 3 || cancels.length >= 2) gestureTip(false);
+  pad.addEventListener("pointercancel", function (ev) {
+    if (TOUCH && ev.pointerType === "touch") return;
+    var id = "p" + ev.pointerId; if (fingers[id] === undefined) return;
+    var now = Date.now(); cancels = cancels.filter(function (x) { return now - x < 250; }); cancels.push(now);
+    if (fingersDown() >= 3 || cancels.length >= 2) gestureTip(false);
+    cancelTouch(id);
   });
-  kbd.addEventListener("pointerup", up); kbd.addEventListener("pointercancel", cancelTouch); kbd.addEventListener("lostpointercapture", function (ev) { if (fingers[ev.pointerId] !== undefined) dbg("lost capture " + ev.pointerId); up(ev); });
-  ["touchstart", "touchmove", "gesturestart"].forEach(function (t) { kbd.addEventListener(t, function (e) { e.preventDefault(); }, { passive: false }); });
-  kbd.addEventListener("contextmenu", function (ev) { ev.preventDefault(); });
+  pad.addEventListener("pointerup", up);
+  pad.addEventListener("lostpointercapture", function (ev) { up(ev); });
+  pad.addEventListener("gesturestart", function (e) { e.preventDefault(); }, { passive: false });
+  if (!TOUCH) ["touchstart", "touchmove"].forEach(function (t) { pad.addEventListener(t, function (e) { e.preventDefault(); }, { passive: false }); });
+  pad.addEventListener("contextmenu", function (ev) { ev.preventDefault(); });
 
   // computer keyboard
   function typing(ev) { var t = ev.target; return t && (t.tagName === "INPUT" && t.type !== "range" && t.type !== "checkbox" || t.tagName === "TEXTAREA" || t.isContentEditable); }
@@ -628,7 +722,7 @@
     var d = root.querySelector(".hm-drone"); if (d.checked) setDrone(true);
   });
   root.querySelector(".hm-volr").addEventListener("input", function () {
-    vol = +this.value; store.vol = vol; save(); if (master) master.gain.value = LOUD * vol * airGain();
+    vol = +this.value; store.vol = vol; save(); if (master) master.gain.value = LOUD * vol;
   });
   root.querySelector(".hm-mech").addEventListener("input", function () {
     mech = +this.value; store.mech = mech; save(); breathe();
@@ -673,50 +767,53 @@
   root.querySelector(".hm-echo").addEventListener("change", function () {
     echoOn = this.checked; store.echo = echoOn; save(); if (roomWet) roomWet.gain.value = echoOn ? WET : 0;
   });
+  // quick chips on the rail mirror the कपलर / गूँज stops in the drawer
+  [["hm-qcoup", "hm-coup"], ["hm-qecho", "hm-echo"]].forEach(function (p) {
+    var chip = root.querySelector("." + p[0]), box = root.querySelector("." + p[1]);
+    chip.addEventListener("click", function () { box.checked = !box.checked; box.dispatchEvent(new Event("change")); });
+    box.addEventListener("change", function () { chip.setAttribute("aria-pressed", box.checked); });
+  });
+  root.dataset.skin = skin;
+  root.querySelector(".hm-skin").addEventListener("click", function (ev) {
+    var b = ev.target.closest("button"); if (!b) return;
+    skin = b.dataset.v; store.skin = skin; save(); root.dataset.skin = skin;
+    Array.prototype.forEach.call(this.querySelectorAll("button"), function (x) { x.setAttribute("aria-pressed", x === b); });
+  });
+  root.querySelector(".hm-dual").addEventListener("change", function () {
+    dualPref = this.checked; store.dual = dualPref; save(); allOff(); fitView(); drawKeys();
+  });
   root.querySelector(".hm-showkeys").addEventListener("change", function () {
     showKeys = this.checked; store.keys = showKeys; save(); root.classList.toggle("nokeys", !showKeys);
   });
 
   // ---------- ad slot (only when the page turns ads on — after AdSense approval) ----------
-  var ad = root.querySelector(".hm-ad");
-  if (!(data.ads && data.adClient && data.adSlot)) { if (ad) ad.remove(); }
-  else {
-    ad.hidden = false;
-    ad.querySelector(".hm-ad-slot").innerHTML = '<ins class="adsbygoogle" style="display:inline-block;width:320px;height:50px" data-ad-client="' + data.adClient + '" data-ad-slot="' + data.adSlot + '"></ins>';
+  // A = thin strip in the grille (keys and buttons kept clear of it), B = below the harmonium on web pages
+  // (never in play mode), C = on the song panel once a song ends. Never over the keys, never mid-play full screen.
+  function adFill(box, slot, style) {
+    if (!box) return false;
+    if (!(data.ads && data.adClient && slot)) { box.remove(); return false; }
+    box.hidden = false;
+    box.querySelector("div").innerHTML = '<ins class="adsbygoogle" style="' + style + '" data-ad-client="' + data.adClient + '" data-ad-slot="' + slot + '"></ins>';
     try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (e) {}
-    root.classList.add("has-ad");
+    return true;
+  }
+  if (adFill(root.querySelector(".hm-ad"), data.adSlot, "display:inline-block;width:320px;height:50px")) root.classList.add("has-ad");
+  adFill(root.querySelector(".hm-ad-below"), data.adSlotBelow, "display:block");
+  var endAd = root.querySelector(".hm-ad-end"), endAdOn = !!(endAd && data.ads && data.adClient && data.adSlotEnd), endAdDone = false;
+  if (endAd && !endAdOn) { endAd.remove(); endAd = null; }
+  function showEndAd(on) {
+    if (!endAd) return;
+    if (on && !endAdDone) { endAdDone = adFill(endAd, data.adSlotEnd, "display:block"); }
+    endAd.hidden = !on;
   }
 
-  // ---------- bellows: pump-yourself mode ----------
-  var bel = root.querySelector(".hm-bellows"), meter = root.querySelector(".hm-airmeter"), meterBar = meter.querySelector("i");
-  function airGain() { return pumpMode ? Math.min(1, airLvl / 0.3) : 1; }
-  function applyAir() {
-    if (master) master.gain.setTargetAtTime(LOUD * vol * airGain(), ac.currentTime, 0.05);
-    meterBar.style.height = Math.round(airLvl * 100) + "%";
-    bel.style.setProperty("--open", pumpMode ? airLvl : 1);
-  }
-  function pumpIn(x) { airLvl = Math.min(1, airLvl + x); bel.classList.add("pumping"); clearTimeout(bel._t); bel._t = setTimeout(function () { bel.classList.remove("pumping"); }, 180); applyAir(); }
-  var last = performance.now();
-  (function leak(now) {
-    var dt = Math.min(0.1, (now - last) / 1000); last = now;
-    if (pumpMode) { var n = Object.keys(voices).length + (drone ? 1 : 0); airLvl = Math.max(0, airLvl - dt * (0.02 + 0.075 * n)); applyAir(); }
-    requestAnimationFrame(leak);
-  })(last);
-  var belY = null;
-  bel.addEventListener("pointerdown", function (ev) { if (!pumpMode) return; ev.preventDefault(); audio(); belY = ev.clientY; try { bel.setPointerCapture(ev.pointerId); } catch (e) {} });
-  bel.addEventListener("pointermove", function (ev) { if (belY === null) return; var d = Math.abs(ev.clientY - belY); belY = ev.clientY; if (d) pumpIn(d * 0.006); });
-  bel.addEventListener("pointerup", function () { belY = null; });
-  bel.addEventListener("pointercancel", function () { belY = null; });
-  document.addEventListener("keydown", function (ev) {
-    if (!pumpMode || ev.code !== "Space" || typing(ev) || ev.target.tagName === "BUTTON" || ev.target.tagName === "SELECT") return;
-    ev.preventDefault(); if (!ev.repeat) pumpIn(0.22); else pumpIn(0.05);
+  // जाँच लॉग: on-screen list of every touch, lift, phone-cancel and the audio delay, for this visit only
+  root.querySelector(".hm-dbgchk").addEventListener("change", function () {
+    window.HM_DEBUG = this.checked;
+    if (!this.checked) { if (dbgEl) { dbgEl.remove(); dbgEl = null; } return; }
+    audio(); dbg("जाँच चालू — अब chord बजाएँ");
   });
-  function setPump(on) {
-    pumpMode = on; airLvl = on ? 0.6 : 1;
-    root.classList.toggle("pumpmode", on); meter.hidden = !on; applyAir();
-  }
-  root.querySelector(".hm-pump").addEventListener("change", function () { setPump(this.checked); });
-  setPump(pumpMode);
+  if (touchy) root.classList.add("lite"); // phones: no flying notes while playing
 
   // start fetching the recorded sound at once (the context stays silent until the first tap)
   fetchSamples();
@@ -805,14 +902,15 @@
     var c = chipEls[cur.l] && chipEls[cur.l][cur.i]; if (c) c.classList.add("on");
     slideNow();
     var n = lines[cur.l] && lines[cur.l].notes[cur.i];
-    if (n && n.s !== null && keyEls[n.s]) { keyEls[n.s].classList.add("next"); showKey(keyEls[n.s]); }
+    if (n && n.s !== null && dual && !keyEls[n.s]) showKey(null, n.s);
+    else if (n && n.s !== null && keyEls[n.s]) { keyEls[n.s].classList.add("next"); showKey(keyEls[n.s], n.s); }
   }
   function advance() {
     cur.i++;
     if (cur.i >= lines[cur.l].notes.length) {
       cur.i = 0;
       if (!loopEl.checked) cur.l++;
-      if (cur.l >= lines.length) { cur.l = 0; mark(); stop(); status.textContent = "🙏 पूरा हुआ! फिर से बजाने के लिए ▶ दबाएँ।"; return false; }
+      if (cur.l >= lines.length) { cur.l = 0; mark(); stop(); status.textContent = "🙏 पूरा हुआ! फिर से बजाने के लिए ▶ दबाएँ।"; showEndAd(true); return false; }
     }
     return true;
   }
@@ -855,12 +953,14 @@
   playBtn.addEventListener("click", function () {
     if (mode === "play") { stop(); status.textContent = "रुका हुआ। ▶ से वहीं से आगे बजेगा।"; return; }
     stop(); if (!audio()) return;
+    showEndAd(false);
     mode = "play"; playBtn.textContent = "⏸ रोकें"; playBtn.classList.add("on");
     status.textContent = "धुन बज रही है — चमकती पट्टी देखते रहें।"; due = 0; step();
   });
   pracBtn.addEventListener("click", function () {
     if (mode === "practice") { stop(); status.textContent = "अभ्यास रोका।"; return; }
     stop(); audio();
+    showEndAd(false);
     mode = "practice"; pracBtn.textContent = "✋ अभ्यास बंद करें"; pracBtn.classList.add("on");
     mark(); prompt();
   });
