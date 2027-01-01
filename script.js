@@ -77,6 +77,29 @@
     if(mt) mt.addEventListener('click',function(){var on=mt.getAttribute('aria-pressed')==='true';
       mt.setAttribute('aria-pressed',!on);ly.classList.toggle('no-meaning',on)});
     var pr=document.querySelector('[data-print]'); if(pr) pr.addEventListener('click',function(){window.print()});
+    // Paath pragati: tap a shlok's number to mark it as read; kept per page in this browser
+    (function(){
+      var vs=[].slice.call(ly.querySelectorAll('.verse')).filter(function(v){var n=v.querySelector('.no');return n&&n.textContent.trim()});
+      if(vs.length<2) return;
+      var key='okb-read:'+location.pathname, done={};
+      (store.get(key)||'').split(',').forEach(function(i){if(i!=='')done[i]=1});
+      var bar=document.createElement('div'); bar.className='pp-bar no-print';
+      bar.innerHTML='<span class="pp-txt" aria-live="polite"></span><span class="pp-track"><span class="pp-fill"></span></span><button type="button" class="pp-reset">फिर से शुरू</button>';
+      ly.parentNode.insertBefore(bar,ly);
+      var txt=bar.querySelector('.pp-txt'),fill=bar.querySelector('.pp-fill');
+      var was=-1,petals=function(){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;for(var k=0;k<28;k++){var p=document.createElement('span');p.className='okb-petal'+(k%3?'':' r');p.style.left=Math.random()*100+'vw';p.style.setProperty('--d',(2.6+Math.random()*2)+'s');p.style.setProperty('--x',(Math.random()*160-80)+'px');p.style.setProperty('--r',(Math.random()*720)+'deg');p.style.animationDelay=(Math.random()*.8)+'s';document.body.appendChild(p);setTimeout(function(q){q.remove()},5200,p)}};
+      var draw=function(){var c=0;vs.forEach(function(v,i){var on=!!done[i];v.classList.toggle('read',on);if(on)c++;v.querySelector('.no').setAttribute('aria-pressed',on)});
+        txt.textContent=c===vs.length?'पाठ पूरा हुआ — '+c+' / '+vs.length+' श्लोक':'पाठ प्रगति: '+c+' / '+vs.length+' · श्लोक का नंबर छूकर पढ़ा हुआ चिह्नित करें';
+        fill.style.width=(100*c/vs.length)+'%';bar.classList.toggle('full',c===vs.length);if(was>=0&&c===vs.length&&was<c)petals();was=c};
+      vs.forEach(function(v,i){var n=v.querySelector('.no');n.setAttribute('role','button');n.tabIndex=0;n.title='पढ़ लिया';
+        var t=function(){if(done[i])delete done[i];else{done[i]=1;v.classList.remove('pop');void v.offsetWidth;v.classList.add('pop')}store.set(key,Object.keys(done).join(','));draw()};
+        n.addEventListener('click',t);n.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();t()}})});
+      [].forEach.call(ly.querySelectorAll('.verse'),function(v){var l=v.querySelector('.line');if(!l)return;var b=document.createElement('button');b.type='button';b.className='vcopy no-print';b.textContent='कॉपी';
+        b.addEventListener('click',function(){var done2=function(){b.textContent='कॉपी हुआ';b.classList.add('ok');setTimeout(function(){b.textContent='कॉपी';b.classList.remove('ok')},1600)};
+          try{navigator.clipboard.writeText(l.textContent.trim()+'\n— '+location.href).then(done2,function(){})}catch(e){}});v.appendChild(b)});
+      bar.querySelector('.pp-reset').addEventListener('click',function(){done={};store.set(key,'');draw()});
+      draw();
+    })();
   }
 
   // "Aaj" card on the home page: festival first, otherwise the weekday's traditional deity

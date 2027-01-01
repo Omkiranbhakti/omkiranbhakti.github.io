@@ -1478,6 +1478,119 @@ section.nx-tick{padding:0!important}
 .rf-jump a:hover,.rf-jump a:focus-visible{border-color:var(--c);background:color-mix(in srgb,var(--c) 18%,var(--paper))}
 .rf-full{max-width:760px;margin:1.25rem auto 0}
 .rf-full figcaption{text-align:center;margin-top:.5rem;font-size:.92rem}
+
+/* ---------- Paath cards v3 (Jan 2027): Ram Shalaka jaisi sajawat, site ke hi rang ---------- */
+.lyrics{display:grid;gap:1.1rem;max-width:48rem}
+.lyrics .verse{max-width:none;border:1px solid color-mix(in srgb,var(--gold) 70%,transparent);border-bottom:1px solid color-mix(in srgb,var(--gold) 70%,transparent);
+  border-radius:18px;padding:1.2rem 1.3rem 1.1rem;background:linear-gradient(180deg,color-mix(in srgb,var(--cream) 45%,var(--paper)),var(--paper));
+  box-shadow:0 1px 0 rgba(255,255,255,.5) inset,0 8px 24px -14px rgba(201,117,14,.45);position:relative;overflow:hidden}
+.lyrics .verse::after{content:"";position:absolute;left:1.3rem;right:1.3rem;top:0;height:3px;border-radius:0 0 3px 3px;
+  background:linear-gradient(90deg,transparent,var(--genda),var(--gold-hi),var(--genda),transparent);opacity:.85}
+.lyrics .verse .no{width:2.2rem;height:2.2rem;margin-top:.35rem;border:0;color:#2B120C;font-weight:700;font-size:.9rem;
+  background:radial-gradient(circle at 35% 30%,#FFF3CF,var(--gold-hi) 45%,var(--genda) 100%);box-shadow:0 0 0 3px color-mix(in srgb,var(--gold) 25%,transparent),0 0 14px rgba(246,210,122,.55)}
+.lyrics .verse .line{color:var(--ink);font-size:calc(var(--ls) * 1.04)}
+.lyrics .verse .mean{margin-top:.85rem;padding:.75rem .95rem .8rem;border-radius:12px;color:var(--ink);
+  background:color-mix(in srgb,var(--genda) 11%,var(--paper));border-left:3px solid var(--genda)}
+.lyrics .verse .mean::before{content:"अर्थ";display:block;font-weight:700;font-size:.82rem;color:var(--sindoor-deep);margin-bottom:.15rem}
+.lyrics .verse.pad .mean::before{content:none}
+.lyrics .verse.doha{padding-left:1.3rem;border-color:color-mix(in srgb,var(--gold-hi) 60%,transparent);
+  background:radial-gradient(120% 90% at 50% 0%,#3A1A0F,#1D0C09 75%);box-shadow:0 10px 30px -14px rgba(29,12,9,.8),0 0 0 1px rgba(246,210,122,.15) inset}
+.lyrics .verse.doha .line{color:var(--gold-hi)}
+.lyrics .verse.doha .no{background:radial-gradient(circle at 35% 30%,#FFF3CF,var(--gold-hi) 50%,#C9750E)}
+.lyrics .verse.doha .mean{background:rgba(246,210,122,.08);color:#F7EBD3;border-left-color:var(--gold-hi)}
+.lyrics .verse.doha .mean::before{color:var(--gold-hi)}
+.reader-tools .chip{border:0;color:#2B120C;font-weight:600;background:linear-gradient(180deg,#F8C95A,var(--genda));
+  box-shadow:0 2px 0 #C9750E,0 6px 14px -8px rgba(201,117,14,.8);padding:.45rem 1rem;min-height:40px;transition:transform .15s,box-shadow .15s}
+.reader-tools .chip:hover{transform:translateY(-1px);box-shadow:0 3px 0 #C9750E,0 0 18px rgba(246,210,122,.7)}
+.reader-tools .chip[aria-pressed="true"],.reader-tools .chip-paath[aria-pressed="true"]{background:linear-gradient(180deg,#3A1A0F,#1D0C09);color:var(--gold-hi);box-shadow:0 0 0 1px var(--gold) inset,0 0 14px rgba(246,210,122,.35)}
+.reader-tools .chip:focus-visible{outline:3px solid var(--sindoor-deep);outline-offset:2px}
+@media (prefers-reduced-motion:no-preference){
+  .lyrics .verse{animation:pc-rise .55s ease both}
+  .lyrics .verse:nth-child(2){animation-delay:.06s}.lyrics .verse:nth-child(3){animation-delay:.12s}.lyrics .verse:nth-child(4){animation-delay:.18s}
+  .lyrics .verse:nth-child(5){animation-delay:.24s}.lyrics .verse:nth-child(n+6){animation-delay:.3s}
+  .lyrics .verse::after{background-size:200% 100%;animation:pc-shine 4s linear infinite}
+}
+@keyframes pc-rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes pc-shine{from{background-position:0 0}to{background-position:200% 0}}
+@media (max-width:600px){.lyrics .verse{padding:1rem .9rem .95rem}.lyrics .verse .line,.lyrics .verse .mean{margin-left:2.7rem}}
+@media print{.lyrics .verse,.lyrics .verse.doha{background:#fff;box-shadow:none;border:1px solid #bbb;animation:none}.lyrics .verse.doha .line,.lyrics .verse.doha .mean{color:#000}.lyrics .verse::after{display:none}}
+.lyrics .verse .no:empty{background:none;box-shadow:none}
+/* Paath cards v3 — interactive numbers, progress bar, glowing title */
+.lyrics .verse .no{cursor:pointer;position:relative;transition:transform .2s}
+.lyrics .verse .no:hover{transform:scale(1.12) rotate(-6deg)}
+.lyrics .verse .no:focus-visible{outline:3px solid var(--sindoor-deep);outline-offset:3px}
+.lyrics .verse .no::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:2px solid var(--gold-hi);opacity:0;pointer-events:none}
+.lyrics .verse.read{border-color:var(--genda)}
+.lyrics .verse.read .no{background:radial-gradient(circle at 35% 30%,#5A2A14,#1D0C09);color:var(--gold-hi);box-shadow:0 0 0 2px var(--gold-hi),0 0 16px rgba(246,210,122,.7)}
+.pp-bar{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .8rem;max-width:48rem;margin:0 0 1rem;padding:.7rem 1rem;border-radius:14px;
+  background:linear-gradient(90deg,#2B120C,#1D0C09);color:#F7EBD3;border:1px solid rgba(246,210,122,.35);font-size:.95rem}
+.pp-txt{flex:1 1 16rem}
+.pp-track{flex:1 1 10rem;height:8px;border-radius:99px;background:rgba(246,210,122,.15);overflow:hidden}
+.pp-fill{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--genda),var(--gold-hi));box-shadow:0 0 12px rgba(246,210,122,.8);transition:width .5s ease}
+.pp-reset{font:inherit;font-size:.85rem;color:var(--gold-hi);background:transparent;border:1px solid rgba(246,210,122,.5);border-radius:99px;padding:.3rem .8rem;min-height:36px;cursor:pointer}
+.pp-bar.full{box-shadow:0 0 0 1px var(--gold-hi),0 0 24px rgba(246,210,122,.45)}
+@media (prefers-reduced-motion:no-preference){
+  .lyrics .verse .no{animation:no-glow 2.8s ease-in-out infinite alternate}
+  .lyrics .verse.pop .no{animation:no-pop .6s ease}
+  .lyrics .verse.pop .no::after{animation:no-ring .7s ease-out}
+  .page-band .gold-type{animation:title-glow 4s ease-in-out infinite alternate}
+}
+@keyframes no-glow{from{box-shadow:0 0 0 3px rgba(217,164,65,.2),0 0 8px rgba(246,210,122,.35)}to{box-shadow:0 0 0 3px rgba(217,164,65,.35),0 0 20px rgba(246,210,122,.8)}}
+@keyframes no-pop{0%{transform:scale(1)}40%{transform:scale(1.35) rotate(12deg)}100%{transform:scale(1)}}
+@keyframes no-ring{from{opacity:.9;transform:scale(1)}to{opacity:0;transform:scale(2.2)}}
+@keyframes title-glow{from{text-shadow:0 0 6px rgba(246,210,122,.15)}to{text-shadow:0 0 22px rgba(246,210,122,.55)}}
+@media print{.pp-bar{display:none}}
+/* Paath pages v3 — baaki hisse bhi usi roop mein (Jan 2027) */
+.paath-sec .lede a,.page-band .lede a{display:inline-block;margin:.15rem .1rem;padding:.2rem .75rem;border-radius:999px;text-decoration:none;font-size:.92rem;
+  border:1px solid rgba(246,210,122,.5);color:var(--gold-hi);background:rgba(246,210,122,.08);transition:background .2s,box-shadow .2s}
+.page-band .lede a:hover{background:rgba(246,210,122,.18);box-shadow:0 0 14px rgba(246,210,122,.45)}
+.section-label{display:flex;align-items:center;gap:.6rem;color:var(--sindoor-deep)}
+.section-label::before,.section-label::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.paath-end{text-align:center;max-width:48rem;margin:1.6rem 0 0;padding:1.6rem 1rem;border-radius:18px;background:radial-gradient(120% 100% at 50% 0%,#3A1A0F,#1D0C09 75%);color:#F7EBD3;border:1px solid rgba(246,210,122,.3)}
+.paath-end .pe-mark{font-family:var(--display);font-size:2rem;color:var(--gold-hi);margin:0;text-shadow:0 0 18px rgba(246,210,122,.55)}
+.paath-end .pe-text{margin:.3rem 0 1rem}
+.paath-end .pe-share{background:linear-gradient(180deg,#F8C95A,var(--genda));color:#2B120C;border:0;font-weight:600;box-shadow:0 2px 0 #C9750E}
+.rail-card{border-radius:18px;background:radial-gradient(120% 100% at 50% 0%,#3A1A0F,#1D0C09 75%);color:#F7EBD3;border:1px solid rgba(246,210,122,.35);box-shadow:0 10px 26px -14px rgba(29,12,9,.8)}
+.rail-card .rail-count{color:var(--gold-hi);font-weight:700}
+.rail-card .rail-btn{background:linear-gradient(180deg,#F8C95A,var(--genda));color:#2B120C;border:0;font-weight:600}
+.rail-rel li a{border-radius:12px;border:1px solid color-mix(in srgb,var(--gold) 45%,transparent);transition:transform .2s,box-shadow .2s,border-color .2s}
+.rail-rel li a:hover{transform:translateX(4px);border-color:var(--genda);box-shadow:0 0 16px rgba(246,210,122,.45)}
+.faq details{border:1px solid color-mix(in srgb,var(--gold) 55%,transparent);border-radius:14px;padding:0 1rem;margin:0 0 .7rem;background:color-mix(in srgb,var(--genda) 6%,var(--paper));transition:box-shadow .2s}
+.faq details[open]{box-shadow:0 0 0 1px var(--genda),0 8px 22px -14px rgba(201,117,14,.6)}
+.faq summary::after{width:1.6rem;height:1.6rem;display:grid;place-items:center;border-radius:50%;margin-top:-.15rem;color:#2B120C;background:linear-gradient(180deg,#F8C95A,var(--genda));font-size:1.1rem}
+.video .frame{border:1px solid color-mix(in srgb,var(--gold) 60%,transparent);box-shadow:0 10px 24px -14px rgba(201,117,14,.6);transition:transform .25s,box-shadow .25s}
+.video:hover .frame{transform:translateY(-3px);box-shadow:0 0 0 2px var(--gold-hi),0 0 26px rgba(246,210,122,.5)}
+.video .play::before{background:radial-gradient(circle at 35% 30%,#F8C95A,var(--genda) 60%,#C9750E);box-shadow:0 0 0 6px rgba(246,210,122,.3),0 0 24px rgba(246,210,122,.6)}
+.video .play:hover::before{background:radial-gradient(circle at 35% 30%,#FFF3CF,var(--gold-hi) 55%,var(--genda))}
+.video .play::after{border-color:transparent transparent transparent #2B120C}
+details.ro{border:1px solid color-mix(in srgb,var(--gold) 55%,transparent);border-radius:14px;padding:.2rem 1rem}
+.lyrics .verse .vcopy{position:absolute;right:.7rem;top:.6rem;font:inherit;font-size:.78rem;padding:.2rem .65rem;border-radius:999px;cursor:pointer;opacity:.75;
+  color:var(--sindoor-deep);background:transparent;border:1px solid color-mix(in srgb,var(--gold) 70%,transparent);min-height:30px;transition:opacity .2s,background .2s}
+.lyrics .verse:hover .vcopy,.lyrics .verse .vcopy:focus-visible{opacity:1}
+.lyrics .verse.doha .vcopy{color:var(--gold-hi)}
+.lyrics .verse .vcopy.ok{background:var(--genda);color:#2B120C;opacity:1}
+.pp-bar{position:sticky;top:.5rem;z-index:5}
+.okb-petal{position:fixed;top:-20px;width:14px;height:10px;border-radius:70% 0 70% 0;pointer-events:none;z-index:50;background:linear-gradient(135deg,#F8C95A,#E8A317);opacity:.9}
+.okb-petal.r{background:linear-gradient(135deg,#FF8E7A,#B8321F)}
+@media (prefers-reduced-motion:no-preference){.okb-petal{animation:okb-fall var(--d,3.2s) linear forwards}}
+@keyframes okb-fall{to{transform:translate(var(--x,40px),110vh) rotate(var(--r,540deg));opacity:.2}}
+@media print{.vcopy,.okb-petal{display:none}}
+.lyrics .verse{padding-bottom:2.7rem}.lyrics .verse .vcopy{top:auto;bottom:.6rem}
+/* Bhajan video pages (Jan 2027) */
+.bv-one{grid-template-columns:1fr;margin-top:0}
+.bv-player .video h3{font-size:1.1rem}
+.bv-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:.7rem;margin:1.3rem 0;max-width:48rem}
+.bv-fact{padding:.8rem 1rem;border-radius:14px;border:1px solid color-mix(in srgb,var(--gold) 60%,transparent);background:color-mix(in srgb,var(--genda) 8%,var(--paper));transition:transform .2s,box-shadow .2s}
+.bv-fact:hover{transform:translateY(-2px);box-shadow:0 0 18px rgba(246,210,122,.5)}
+.bv-fact span{display:block;font-size:.82rem;color:var(--sindoor-deep);font-weight:700}
+.bv-fact strong{font-weight:600}
+.bv-card{max-width:48rem;margin:0 0 1rem;padding:1.1rem 1.3rem;border-radius:18px;border:1px solid color-mix(in srgb,var(--gold) 70%,transparent);
+  background:linear-gradient(180deg,color-mix(in srgb,var(--cream) 45%,var(--paper)),var(--paper));box-shadow:0 8px 24px -14px rgba(201,117,14,.45)}
+.bv-card h2{font-size:1.25rem;margin:0 0 .4rem;color:var(--sindoor-deep)}
+.bv-card p{margin:0}
+.bv-katha{background:radial-gradient(120% 100% at 50% 0%,#3A1A0F,#1D0C09 75%);color:#F7EBD3;border-color:rgba(246,210,122,.4)}
+.bv-katha h2{color:var(--gold-hi)}
+.fu-note{max-width:48rem;font-size:.8rem;color:var(--ink-soft);margin:1rem 0 0;padding-top:.6rem;border-top:1px dashed color-mix(in srgb,var(--gold) 50%,transparent)}
 /* >>> okb-divya-v1 */
 /* ===== Divya shared look (1 Jan 2027): used on every page. Site colours only; gentle motion, off for reduced-motion ===== */
 .dv-breathe{animation:dvBreath 3.4s ease-in-out infinite;transform-origin:center}
