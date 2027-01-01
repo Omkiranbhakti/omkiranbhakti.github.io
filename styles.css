@@ -1701,7 +1701,7 @@ body:has(.hv2) .wa-float{display:none}
 .hv2 .also2 a{display:inline-flex;align-items:center;gap:6px;border:1px solid rgba(246,210,122,.55);border-bottom:1px solid rgba(246,210,122,.55);border-radius:12px;padding:6px 10px;font-size:.8rem;font-weight:600;color:var(--gold-hi);background:rgba(255,255,255,.05);animation:hv2lit 9.6s infinite;animation-delay:var(--d)}
 .hv2 .also2 a svg{width:16px;height:16px;color:var(--genda)}
 .hv2 .also2 a img{width:18px;height:18px;border-radius:5px}
-@keyframes hv2lit{0%,12%,100%{background:rgba(255,255,255,.05);box-shadow:none;transform:none}4%,8%{background:var(--gold-hi);color:var(--night);box-shadow:0 0 18px rgba(246,210,122,.7);transform:translateY(-2px)}}
+@keyframes hv2lit{0%,12%,100%{background:rgba(255,255,255,.05);color:var(--gold-hi);box-shadow:none;transform:none}4%,8%{background:var(--gold-hi);color:var(--night);box-shadow:0 0 18px rgba(246,210,122,.7);transform:translateY(-2px)}}
 .hv2 .also2 a:hover{background:var(--gold-hi);color:var(--night)}
 @media (min-width:760px){.hv2 .pill6{grid-template-columns:repeat(4,minmax(0,1fr))}.hv2 .pl{flex-direction:row;align-items:center}}
 @media(prefers-reduced-motion:reduce){.hv2 .also2 a{animation:none}}
@@ -1747,4 +1747,5 @@ body:has(.hv2) .wa-float{display:none}
 .hv2 .sh p a{color:var(--sindoor);text-decoration:underline}
 :root[data-theme="dark"] .hv2 .pi,:root[data-theme="dark"] .hv2 .mtools a,:root[data-theme="dark"] .hv2 .fbox,:root[data-theme="dark"] .hv2 .tabs button{background:var(--paper-2);color:var(--ink)}
 
+.hv2 .plist[hidden]{display:none}
 /* <<< okb-divya-v1 */
