@@ -146,7 +146,7 @@ TEMPLE_TRACKS = {
  "siddhivinayak-mumbai": _GAN, "dagdusheth-ganpati-pune": _first(["oiQLsZFwU7I","ZZcOOWNvFg8","Qpe4rrfzWhk"], _GAN),
  "vaishno-devi": _first(["PHNyA0VlAI8"], _MATA), "ambaji-mata": _first(["dJAZTUkHcBs"], _MATA), "naina-devi": _first(["PSKXIFYrtcU","PHNyA0VlAI8"], _MATA),
  "pavagadh-mahakali": _first(["jAdixB5m0Zo","nFvgYHuqZt0"], _MATA),
- "banke-bihari-vrindavan": _KRI, "khatu-shyam": _first(["EE2zjTPyHaI"], _KRI), "iskcon-vrindavan": _first(["GtRRHlLc5gQ","P9N1XQzw8CI"], _KRI),
+ "banke-bihari-vrindavan": _KRI, "khatu-shyam": _first(["EE2zjTPyHaI","06PufdlzZaE"], _KRI), "iskcon-vrindavan": _first(["GtRRHlLc5gQ","P9N1XQzw8CI"], _KRI),
  "iskcon-mayapur": _first(["GtRRHlLc5gQ","P9N1XQzw8CI"], _KRI), "tirupati-balaji": _first(["P9N1XQzw8CI","GtRRHlLc5gQ"], _KRI),
  "guruvayur": _KRI, "dwarkadhish": _KRI, "shrinathji-nathdwara": _first(["TVdX5XbbjHs"], _KRI), "sanwaliya-seth": _first(["EE2zjTPyHaI"], _KRI), "govind-dev-ji-jaipur": _KRI,
  "radha-rani-barsana": _first(["R1PiCmntXIM"], _KRI), "pandharpur-vitthal": _first(["GtRRHlLc5gQ"], _KRI), "jagannath-puri": _KRI, "annavaram-satyanarayan": _KRI, "simhachalam-narasimha": _KRI,
