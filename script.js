@@ -411,3 +411,13 @@ window.okbLiveMsg=function(after,show){if(!after)return;var m=after.parentNode.q
       picks.parentNode.insertBefore(bar,picks);}
   }).catch(function(){});
 })();
+// >>> okb-divya-v1
+// Numbers count up from 0 when they come into view (class dv-count; keeps any words after the number)
+(function(){var E=document.querySelectorAll('.dv-count');if(!E.length)return;
+var R=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function go(el){var m=el.textContent.match(/^(\d+)(.*)$/);if(!m||R)return;var n=+m[1],t=m[2],i=0,st=Math.max(1,Math.round(n/30));
+el.textContent='0'+t;var h=setInterval(function(){i=Math.min(n,i+st);el.textContent=i+t;if(i>=n)clearInterval(h)},30)}
+if(!('IntersectionObserver' in window)){return}
+var o=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){go(x.target);o.unobserve(x.target)}})},{threshold:.6});
+E.forEach(function(el){o.observe(el)});})();
+// <<< okb-divya-v1
