@@ -1885,3 +1885,28 @@ body:has(.hv2) .wa-float{display:none}
 .hv2 .tabs button span{color:inherit}
 :root[data-theme="dark"] .hv2 .tabs button[aria-pressed=true]{background:linear-gradient(180deg,var(--sindoor),#B8321F);color:#fff;border-color:var(--sindoor)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hv2 .tabs button[aria-pressed=true]{background:linear-gradient(180deg,var(--sindoor),#B8321F);color:#fff;border-color:var(--sindoor)}}
+
+/* ===== Home v2 "आज की झलक" strip (2 Jan 2027, src/home_v2.py _hv2_strip): one slim line above the hero ===== */
+.hv2 .tk{height:42px;overflow:hidden;contain:layout paint;background:linear-gradient(180deg,#2C140E,#1D0C09);border-bottom:1px solid rgba(246,210,122,.35);color:var(--cream)}
+.hv2 .tk-in{display:flex;align-items:center;gap:10px;height:100%}
+.hv2 .tk-om{flex:none;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;border:1px solid rgba(246,210,122,.6);background:radial-gradient(circle,rgba(232,163,23,.28),transparent 70%);color:var(--gold-hi);font-size:1.05rem;line-height:1;text-shadow:0 0 8px rgba(232,163,23,.9),0 0 16px rgba(232,163,23,.5)}
+.hv2 .tk-run{flex:1;min-width:0;height:100%;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent);mask-image:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent)}
+.hv2 .tk-track{display:flex;width:max-content;height:100%;animation:hv2tk var(--dur,60s) linear infinite;will-change:transform}
+.hv2 .tk-set{display:flex;flex:none}
+@keyframes hv2tk{to{transform:translateX(-50%)}}
+.hv2 .tk a{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;font-size:.9rem;line-height:42px;color:#F7EBD3}
+.hv2 .tk a::after{content:"";width:5px;height:5px;border-radius:50%;background:#E8A317;opacity:.75;margin:0 18px 0 10px}
+.hv2 .tk em{font-style:normal;font-size:.72rem;font-weight:700;line-height:1.5;padding:1px 8px;border-radius:999px;border:1px solid rgba(246,210,122,.5);color:var(--gold-hi);background:rgba(246,210,122,.1)}
+.hv2 .tk .k-news em{background:#8E2414;border-color:#C2452B;color:#FFE9C7}
+.hv2 .tk .k-fest em{background:#E8A317;border-color:#E8A317;color:#1D0C09}
+.hv2 .tk .k-feat em{background:transparent}
+.hv2 .tk a:hover span,.hv2 .tk a:focus-visible span{color:var(--gold-hi);text-decoration:underline;text-underline-offset:3px}
+.hv2 .tk-run:hover .tk-track,.hv2 .tk-run:focus-within .tk-track,.hv2 .tk.paused .tk-track,.hv2 .tk.hold .tk-track,.hv2 .tk.off .tk-track{animation-play-state:paused}
+.hv2 .tk-pause{flex:none;display:grid;place-items:center;width:30px;height:30px;padding:0;border-radius:50%;border:1px solid rgba(246,210,122,.5);background:rgba(255,255,255,.06);color:var(--gold-hi);cursor:pointer}
+.hv2 .tk-pause[hidden]{display:none}
+.hv2 .tk-pause svg{width:14px;height:14px}
+.hv2 .tk-pause .i-r,.hv2 .tk.paused .tk-pause .i-p{display:none}
+.hv2 .tk.paused .tk-pause .i-r{display:block}
+@media (max-width:759px){.hv2 .tk{height:40px}.hv2 .tk a{font-size:.85rem;line-height:40px}.hv2 .tk-om{width:26px;height:26px;font-size:.95rem}}
+@media (prefers-reduced-motion:reduce){.hv2 .tk-track{animation:none;will-change:auto}.hv2 .tk-run{overflow-x:auto;scrollbar-width:none;-webkit-mask-image:none;mask-image:none}.hv2 .tk-run::-webkit-scrollbar{display:none}.hv2 .tk-set[aria-hidden]{display:none}.hv2 .tk-pause{display:none!important}}
+@media print{.hv2 .tk{display:none}}
