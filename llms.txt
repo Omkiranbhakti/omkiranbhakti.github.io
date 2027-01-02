@@ -1,6 +1,6 @@
 # OmKiran Bhakti
 
-> Hindi devotional website of the OmKiran Bhakti YouTube channel: 242 traditional aartis, chalisas, stotras, mantras and vrat kathas with line-by-line plain-Hindi meanings; a daily Hindu panchang (New Delhi); festival dates computed from tithi rules; city-wise festival timings for 65+ Indian cities and the diaspora; and a free online jaap mala.
+> Hindi devotional website of the OmKiran Bhakti YouTube channel: 257 traditional aartis, chalisas, stotras, mantras and vrat kathas with line-by-line plain-Hindi meanings; a daily Hindu panchang (New Delhi); festival dates computed from tithi rules; city-wise festival timings for 65+ Indian cities and the diaspora; and a free online jaap mala.
 
 Official YouTube channel: https://www.youtube.com/@OmKiranBhakti
 Panchang method: sidereal (Lahiri ayanamsa) positions from PyEphem, udaya tithi, purnimanta months; festivals follow their traditional kaal rule (sunrise, pradosh, moonrise, nishita).
@@ -305,6 +305,21 @@ Panchang method: sidereal (Lahiri ayanamsa) positions from PyEphem, udaya tithi,
 - [गीता अध्याय 15 Lyrics | Gita Chapter 15 (अर्थ सहित)](https://omkiranbhakti.com/gita-adhyay-15-purushottam-yoga.html)
 - [पुरुष सूक्त Lyrics | Purush Suktam (अर्थ सहित)](https://omkiranbhakti.com/purush-suktam.html)
 - [नाम कीर्तन धुन Lyrics | Naam Kirtan Dhun (अर्थ सहित)](https://omkiranbhakti.com/naam-kirtan-dhun.html)
+- [स्थितप्रज्ञ के लक्षण Lyrics | Sthitaprajna Ke Lakshan (अर्थ सहित)](https://omkiranbhakti.com/sthitaprajna-ke-lakshan.html)
+- [वर दे वीणावादिनि Lyrics | Saraswati Vandana (अर्थ सहित)](https://omkiranbhakti.com/var-de-veena-vadini.html)
+- [वृंद के दोहे Lyrics | Vrind Ke Dohe (अर्थ सहित)](https://omkiranbhakti.com/vrind-ke-dohe.html)
+- [गिरिधर की कुंडलियाँ Lyrics | Giridhar Kavirai Kundaliyan](https://omkiranbhakti.com/giridhar-kavirai-ki-kundaliyan.html)
+- [मानस मंगलाचरण Lyrics | Ramcharitmanas Mangalacharan](https://omkiranbhakti.com/ramcharitmanas-mangalacharan.html)
+- [प्रातः स्मरण स्तोत्र Lyrics | Pratah Smaran Stotram (अर्थ सहित)](https://omkiranbhakti.com/pratah-smaran-stotram.html)
+- [शिव प्रातः स्मरण Lyrics | Shiv Pratah Smaran (अर्थ सहित)](https://omkiranbhakti.com/shiv-pratah-smaran.html)
+- [संस्कृत श्लोक | Sanskrit Shlok in Hindi (अर्थ सहित)](https://omkiranbhakti.com/sanskrit-shlok-arth-sahit.html)
+- [गगन मै थाल आरती Lyrics | Gagan Mai Thal (अर्थ सहित)](https://omkiranbhakti.com/gagan-mai-thal-aarti.html)
+- [गुरु तेग बहादुर जी के शबद | Guru Tegh Bahadur Shabad (अर्थ)](https://omkiranbhakti.com/guru-tegh-bahadur-ke-shabad.html)
+- [जाके प्रिय न राम बैदेही Lyrics | Jake Priya Na Ram (अर्थ सहित)](https://omkiranbhakti.com/jake-priya-na-ram-baidehi.html)
+- [श्रीकृष्ण स्तुति श्लोक | Krishna Stuti Shlok in Hindi](https://omkiranbhakti.com/krishna-stuti-shlok.html)
+- [विष्णु षोडश नाम स्तोत्र Lyrics | Vishnu Shodash Naam Stotra](https://omkiranbhakti.com/vishnu-shodash-naam-stotra.html)
+- [पूजा के मंत्र | Puja Ke Mantra in Hindi (अर्थ सहित)](https://omkiranbhakti.com/puja-ke-mantra.html)
+- [तुलसी मंत्र | Tulsi Mantra in Hindi (अर्थ सहित)](https://omkiranbhakti.com/tulsi-mantra.html)
 - [करवा चौथ व्रत कथा — वीरावती की कहानी, पूजा विधि और चाँद का समय | OmKiran Bhakti](https://omkiranbhakti.com/karwa-chauth-vrat-katha.html)
 - [अहोई अष्टमी व्रत कथा — साहूकारनी और स्याहू की कहानी, पूजा विधि | OmKiran Bhakti](https://omkiranbhakti.com/ahoi-ashtami-vrat-katha.html)
 - [सोमवार व्रत कथा — शिव जी की कथा, पूजा विधि और नियम | OmKiran Bhakti](https://omkiranbhakti.com/somvar-vrat-katha.html)
