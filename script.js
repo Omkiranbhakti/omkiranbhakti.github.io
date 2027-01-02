@@ -216,6 +216,7 @@
       var q=lq.value.trim().toLowerCase(); var qq=alias[q]||q; var n=0;
       items.forEach(function(li){var t=li.textContent.toLowerCase()+' '+(li.querySelector('a').getAttribute('href')||'');
         var ok=(!q||t.indexOf(qq)>-1||t.indexOf(q)>-1)&&(!dsel||li.getAttribute('data-deity')===dsel);li.hidden=!ok;if(ok)n++;});
+      [].forEach.call(document.querySelectorAll('.plist'),function(u){ if(q||dsel){ if(u.getAttribute('data-c')==='1'){u.setAttribute('data-c','2');} } else if(u.getAttribute('data-c')==='2'){u.setAttribute('data-c','1');} var b=u.nextElementSibling; if(b&&b.classList.contains('plist-more')) b.hidden=(u.getAttribute('data-c')!=='1'); });
       secs.forEach(function(s){s.hidden=!s.querySelector('.paath li:not([hidden])');});
       cnt.textContent=(q||dsel)?(n+' पाठ मिले'+(dsel?' — '+DN[dsel]:'')):'';
     }
@@ -229,6 +230,7 @@
       today.hidden=false;
       today.querySelector('button').addEventListener('click',function(){pick(W[1])});
     }
+    [].forEach.call(document.querySelectorAll('[data-plist-more]'),function(b){b.addEventListener('click',function(){var u=b.parentNode.previousElementSibling; if(u){u.removeAttribute('data-c');} b.parentNode.hidden=true;});});
     lq.addEventListener('input',run);
   }
 

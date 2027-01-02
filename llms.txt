@@ -1,6 +1,6 @@
 # OmKiran Bhakti
 
-> Hindi devotional website of the OmKiran Bhakti YouTube channel: 257 traditional aartis, chalisas, stotras, mantras and vrat kathas with line-by-line plain-Hindi meanings; a daily Hindu panchang (New Delhi); festival dates computed from tithi rules; city-wise festival timings for 65+ Indian cities and the diaspora; and a free online jaap mala.
+> Hindi devotional website of the OmKiran Bhakti YouTube channel: 269 traditional aartis, chalisas, stotras, mantras and vrat kathas with line-by-line plain-Hindi meanings; a daily Hindu panchang (New Delhi); festival dates computed from tithi rules; city-wise festival timings for 65+ Indian cities and the diaspora; and a free online jaap mala.
 
 Official YouTube channel: https://www.youtube.com/@OmKiranBhakti
 Panchang method: sidereal (Lahiri ayanamsa) positions from PyEphem, udaya tithi, purnimanta months; festivals follow their traditional kaal rule (sunrise, pradosh, moonrise, nishita).
@@ -320,6 +320,18 @@ Panchang method: sidereal (Lahiri ayanamsa) positions from PyEphem, udaya tithi,
 - [विष्णु षोडश नाम स्तोत्र Lyrics | Vishnu Shodash Naam Stotra](https://omkiranbhakti.com/vishnu-shodash-naam-stotra.html)
 - [पूजा के मंत्र | Puja Ke Mantra in Hindi (अर्थ सहित)](https://omkiranbhakti.com/puja-ke-mantra.html)
 - [तुलसी मंत्र | Tulsi Mantra in Hindi (अर्थ सहित)](https://omkiranbhakti.com/tulsi-mantra.html)
+- [जोगी मत जा मत जा Lyrics | Jogi Mat Ja Mat Ja (अर्थ सहित)](https://omkiranbhakti.com/jogi-mat-ja-mat-ja.html)
+- [म्हारो प्रणाम बाँके बिहारी जी Lyrics | Mharo Pranam Banke Bihari](https://omkiranbhakti.com/mharo-pranam-banke-bihari-ji.html)
+- [दरस बिन दूखण लागे नैण Lyrics | Daras Bin Dukhan Lage Nain](https://omkiranbhakti.com/daras-bin-dukhan-lage-nain.html)
+- [मैं गिरधर के घर जाऊँ Lyrics | Main Girdhar Ke Ghar Jaun (अर्थ सहित)](https://omkiranbhakti.com/main-girdhar-ke-ghar-jaun.html)
+- [भज मन चरण कँवल अविनासी Lyrics | Bhaj Man Charan Kanwal Avinashi](https://omkiranbhakti.com/bhaj-man-charan-kanwal-avinasi.html)
+- [करम गति टारे नाहिं टरी Lyrics | Karam Gati Tare Nahi Tari](https://omkiranbhakti.com/karam-gati-tare-nahi-tari.html)
+- [माया महा ठगिनि हम जानी Lyrics | Maya Maha Thagni Hum Jani](https://omkiranbhakti.com/maya-maha-thagni-hum-jani.html)
+- [पानी बिच मीन पियासी Lyrics | Pani Bich Meen Piyasi (अर्थ सहित)](https://omkiranbhakti.com/pani-bich-meen-piyasi.html)
+- [हमन है इश्क मस्ताना Lyrics | Haman Hai Ishq Mastana (अर्थ सहित)](https://omkiranbhakti.com/haman-hai-ishq-mastana.html)
+- [नृसिंह मंत्र | Narsingh Mantra in Hindi (अर्थ सहित)](https://omkiranbhakti.com/narsingh-mantra.html)
+- [सोभित कर नवनीत लिए Lyrics | Sobhit Kar Navneet Liye (अर्थ)](https://omkiranbhakti.com/sobhit-kar-navneet-liye.html)
+- [ऊधौ मोहिं ब्रज बिसरत नाहीं Lyrics | Udho Mohi Braj Bisrat Nahi](https://omkiranbhakti.com/udho-mohi-braj-bisrat-nahi.html)
 - [करवा चौथ व्रत कथा — वीरावती की कहानी, पूजा विधि और चाँद का समय | OmKiran Bhakti](https://omkiranbhakti.com/karwa-chauth-vrat-katha.html)
 - [अहोई अष्टमी व्रत कथा — साहूकारनी और स्याहू की कहानी, पूजा विधि | OmKiran Bhakti](https://omkiranbhakti.com/ahoi-ashtami-vrat-katha.html)
 - [सोमवार व्रत कथा — शिव जी की कथा, पूजा विधि और नियम | OmKiran Bhakti](https://omkiranbhakti.com/somvar-vrat-katha.html)
